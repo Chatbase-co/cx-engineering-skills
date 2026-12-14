@@ -34,8 +34,10 @@ Skills that only analyse never change anything. Skills that act (send a reply, c
   ```
 
 - **Claude (claude.ai or Desktop):** zip a skill's folder and upload it in the Skills section of your settings.
+- **ChatGPT:** zip a skill's folder, then go to Plugins → Skills → Add → Upload from your computer.
 - **Codex:** copy the skill folders into `~/.agents/skills/` (or `.agents/skills/` in a repo).
-- **Grok Bot, ChatGPT and other tools:** each skill is one Markdown file. Add a skill's `SKILL.md` to your project, or paste it in as instructions.
+- **Grok Bot:** give your Bot a skill's link and ask it to save it, for example: "Save the instructions at https://github.com/Chatbase-co/cx-engineering-skills/blob/main/skills/bug-cluster/SKILL.md as a skill called bug-cluster." Saved skills work in all your Bots, and you can publish them to your team.
+- **Any other tool:** each skill is one Markdown file (`skills/<name>/SKILL.md`). Add it wherever your tool takes skills or instructions: a skills folder, a project file or the system prompt.
 
 Get the files with `git clone https://github.com/Chatbase-co/cx-engineering-skills`, or download everything: [all-cx-skills.zip](https://github.com/Chatbase-co/cx-engineering-skills/blob/main/all-cx-skills.zip).
 
