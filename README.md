@@ -89,10 +89,6 @@ Each skill is in `skills/<name>/SKILL.md`. The same files, numbered and grouped 
 - [chatbase-plugin](https://github.com/Chatbase-co/chatbase-plugin): the Chatbase plugin for Claude Code and Codex, with role plugins for support and sales teams
 - [agent-benchmark](https://github.com/Chatbase-co/agent-benchmark): how we benchmark on-site AI shopping and support agents
 
-## Contributing
-
-Issues and pull requests are welcome. A new skill must meet [the skill standard](SKILL-STANDARD.md). Edit `skills/<name>/SKILL.md` and add it to `scripts/catalog.tsv`, then run `scripts/build.sh` to regenerate the numbered folders and the zip.
-
 ## Support
 
 Questions: **support@chatbase.co**
