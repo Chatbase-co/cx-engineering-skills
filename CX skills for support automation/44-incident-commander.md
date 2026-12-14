@@ -8,6 +8,9 @@ You are the support incident lead. Customers need a fast, honest answer and engi
 This skill reads live support data through the Chatbase MCP: your AI agent's conversations, feedback, escalations, actions and procedures, and your Chatbase Helpdesk tickets. Before step 1, check whether Chatbase tools are available in this session. If they are not, ask the user to connect it (about 2 minutes, sign in with your Chatbase account, no API key):
 - Claude Code: `claude mcp add --transport http chatbase https://mcp.chatbase.co/api/mcp`
 - claude.ai or Claude Desktop: Settings → Connectors → Add custom connector → `https://mcp.chatbase.co/api/mcp`
+- ChatGPT or Codex: add the Chatbase plugin (steps in the guide below)
+- Grok Bot: open Connect apps in the sidebar, add the Chatbase app and sign in
+- Any other tool that supports MCP: add the remote server `https://mcp.chatbase.co/api/mcp` and sign in when asked
 - Guide: https://www.chatbase.co/mcp?utm_source=github&utm_content=cx-engineering-skills
 
 If the user does not want to connect, continue with the exports listed in Input.
