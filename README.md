@@ -1,5 +1,7 @@
 # CX Engineering Skills: 45 Claude skills for customer support that run the same way every time
 
+[![Claude skills for customer support by Chatbase: connect the Chatbase MCP](assets/header.png)](https://www.chatbase.com/mcp?utm_source=github&utm_content=cx-engineering-skills)
+
 Skip the exports: connect the Chatbase MCP and Claude reads your AI agent's conversations and your Chatbase Helpdesk tickets live. Sign in with your Chatbase account; no API key.
 
 **[Connect Chatbase in one click →](https://www.chatbase.co/mcp?utm_source=github&utm_content=cx-engineering-skills)**
@@ -34,7 +36,7 @@ Analysis skills are read-only. Skills that write something (a reply, an article,
 claude mcp add --transport http chatbase https://mcp.chatbase.co/api/mcp
 ```
 
-In claude.ai or Claude Desktop: Settings → Connectors → Add custom connector → paste `https://mcp.chatbase.co/api/mcp`. You sign in with your Chatbase account; there is no API key. Works in Codex and ChatGPT too. [Setup guide →](https://www.chatbase.co/docs/developer-guides/mcp?utm_source=github&utm_content=cx-engineering-skills)
+In claude.ai or Claude Desktop: Settings → Connectors → Add custom connector → paste `https://mcp.chatbase.co/api/mcp`. You sign in with your Chatbase account; there is no API key. Works in Codex, ChatGPT and Grok too. [Setup guide →](https://www.chatbase.co/docs/developer-guides/mcp?utm_source=github&utm_content=cx-engineering-skills)
 
 Every skill checks for the Chatbase MCP before it starts and asks you to connect it if it is missing. Skills read the same fields from the MCP or from an export (Zendesk, Intercom, Freshdesk, Gorgias, HubSpot, Help Scout); the input contract is identical.
 
@@ -87,7 +89,7 @@ Each skill is in `skills/<name>/SKILL.md`. The same files, numbered and grouped 
 
 **Will a skill change my help desk or AI agent?** Analysis skills never do. Skills that act (queue-clearer, order-issue-resolver, bot-fix-loop, incident-commander, policy-change-rollout and others) show the full change and wait for your explicit yes; refunds and reships need a yes per item, and every result is checked after it is applied.
 
-**Do they work in Codex, ChatGPT or Claude Desktop?** Yes. The skills are plain Markdown and the MCP URL is the same in every client.
+**Do they work in Codex, ChatGPT, Grok or Claude Desktop?** Yes. The skills are plain Markdown and the MCP URL is the same in every client.
 
 **Can I change a threshold?** Yes, edit the number in the SKILL.md. That is the point: the rule is in the file, versioned in git.
 
@@ -97,7 +99,7 @@ Each skill is in `skills/<name>/SKILL.md`. The same files, numbered and grouped 
 
 ## Requirements
 
-- Claude Pro, Max, Team or Enterprise at [claude.ai](https://claude.ai), or Claude Code or Codex
+- Claude Pro, Max, Team or Enterprise at [claude.ai](https://claude.ai), or Claude Code, Codex or Grok
 - The [Chatbase MCP](https://www.chatbase.co/mcp?utm_source=github&utm_content=cx-engineering-skills) for live AI agent and help desk data (skills also run on exports)
 
 ## More from Chatbase
