@@ -1,0 +1,1269 @@
+{
+  "auto-triage-rules-builder": {
+    "window": [
+      "2026-07-28",
+      "2026-10-25"
+    ],
+    "exported": 1344,
+    "dropped_no_first_message": 23,
+    "dropped_unstable_label": 41,
+    "dropped_unstable_label_any": 41,
+    "kept": 1280,
+    "train": 896,
+    "held_out": 384,
+    "split_date": "2026-09-28T12:53:00-07:00",
+    "category_counts": {
+      "account_login": {
+        "train": 78,
+        "held_out": 44
+      },
+      "billing_refund": {
+        "train": 109,
+        "held_out": 43
+      },
+      "damaged_item": {
+        "train": 101,
+        "held_out": 28
+      },
+      "discount_codes": {
+        "train": 73,
+        "held_out": 26
+      },
+      "gift_cards": {
+        "train": 19,
+        "held_out": 15
+      },
+      "order_status": {
+        "train": 193,
+        "held_out": 93
+      },
+      "other": {
+        "train": 60,
+        "held_out": 25
+      },
+      "product_question": {
+        "train": 125,
+        "held_out": 63
+      },
+      "returns": {
+        "train": 138,
+        "held_out": 47
+      }
+    },
+    "team_counts": {
+      "Billing": {
+        "train": 98,
+        "held_out": 40
+      },
+      "Returns": {
+        "train": 123,
+        "held_out": 45
+      },
+      "Shipping": {
+        "train": 261,
+        "held_out": 112
+      },
+      "Tier 1": {
+        "train": 319,
+        "held_out": 160
+      },
+      "Wholesale": {
+        "train": 95,
+        "held_out": 27
+      }
+    },
+    "language_counts": {
+      "en": {
+        "train": 832,
+        "held_out": 359
+      },
+      "es": {
+        "train": 64,
+        "held_out": 25
+      }
+    },
+    "low_sample_categories": [
+      "gift_cards"
+    ],
+    "wholesale_rule_held_out": {
+      "matches": 27,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "spanish_rule_held_out": {
+      "matches": 25,
+      "precision": 1.0,
+      "recall": 1.0
+    },
+    "login_reference_rule_held_out": {
+      "matches": 38,
+      "precision": 0.947,
+      "recall": 0.818
+    },
+    "login_reference_rule_train": {
+      "matches": 70,
+      "precision": 0.971,
+      "recall": 0.872
+    },
+    "live_rule_duplicated": "Wholesale form to Wholesale team"
+  },
+  "routing-rules-audit": {
+    "window": [
+      "2026-09-28",
+      "2026-10-25"
+    ],
+    "tickets": 596,
+    "history_rows": 1424,
+    "first_team_by_rule": 538,
+    "first_team_by_person": 58,
+    "misrouted": 59,
+    "misroute_rate": 0.11,
+    "median_team_hops": 0.0,
+    "share_2plus_hops": 0.015,
+    "bounces": 9,
+    "planned_escalations_tier1_to_tier2": 36,
+    "rules": {
+      "R1 Account access": {
+        "routed": 58,
+        "misrouted": 0,
+        "misroute_rate": 0.0,
+        "top_moved_to": null,
+        "fires_raw": 58,
+        "overwritten_share": 0.0,
+        "verdict": "healthy"
+      },
+      "R2 Billing keywords": {
+        "routed": 148,
+        "misrouted": 59,
+        "misroute_rate": 0.399,
+        "top_moved_to": "Returns",
+        "fires_raw": 148,
+        "overwritten_share": 0.0,
+        "verdict": "fix conditions"
+      },
+      "R3 Shipping keywords": {
+        "routed": 110,
+        "misrouted": 0,
+        "misroute_rate": 0.0,
+        "top_moved_to": null,
+        "fires_raw": 126,
+        "overwritten_share": 0.127,
+        "verdict": "reorder rules"
+      },
+      "R4 Returns and exchanges": {
+        "routed": 59,
+        "misrouted": 0,
+        "misroute_rate": 0.0,
+        "top_moved_to": null,
+        "fires_raw": 59,
+        "overwritten_share": 0.0,
+        "verdict": "healthy"
+      },
+      "R5 Lost package to Priority Desk": {
+        "routed": 16,
+        "misrouted": 0,
+        "misroute_rate": 0.0,
+        "top_moved_to": null,
+        "fires_raw": 16,
+        "overwritten_share": 0.0,
+        "verdict": "low sample"
+      },
+      "R6 Catch-all": {
+        "routed": 147,
+        "misrouted": 0,
+        "misroute_rate": 0.0,
+        "top_moved_to": null,
+        "fires_raw": 147,
+        "overwritten_share": 0.0,
+        "verdict": "healthy"
+      },
+      "R7 Gift wrap requests": {
+        "routed": 0,
+        "misrouted": 0,
+        "misroute_rate": 0,
+        "top_moved_to": null,
+        "fires_raw": 0,
+        "overwritten_share": 0,
+        "verdict": "remove rule"
+      }
+    },
+    "teams": {
+      "Shipping": {
+        "arrivals": 122,
+        "arrived_by_misroute": 0,
+        "median_wait_bh": 0.27,
+        "p90_wait_bh": 0.41,
+        "waited_24bh_plus": 0,
+        "waited_24_calendar_h_plus": 18,
+        "idle_queue": false
+      },
+      "Tier 1": {
+        "arrivals": 234,
+        "arrived_by_misroute": 0,
+        "median_wait_bh": 0.28,
+        "p90_wait_bh": 0.41,
+        "waited_24bh_plus": 0,
+        "waited_24_calendar_h_plus": 21,
+        "idle_queue": false
+      },
+      "Billing": {
+        "arrivals": 166,
+        "arrived_by_misroute": 0,
+        "median_wait_bh": 0.29,
+        "p90_wait_bh": 0.42,
+        "waited_24bh_plus": 0,
+        "waited_24_calendar_h_plus": 19,
+        "idle_queue": false
+      },
+      "Returns": {
+        "arrivals": 127,
+        "arrived_by_misroute": 59,
+        "median_wait_bh": 7.9,
+        "p90_wait_bh": 15.75,
+        "waited_24bh_plus": 3,
+        "waited_24_calendar_h_plus": 55,
+        "idle_queue": true
+      },
+      "Tier 2": {
+        "arrivals": 36,
+        "arrived_by_misroute": 0,
+        "median_wait_bh": 0.29,
+        "p90_wait_bh": 0.42,
+        "waited_24bh_plus": 0,
+        "waited_24_calendar_h_plus": 0,
+        "idle_queue": false
+      },
+      "Priority Desk": {
+        "arrivals": 19,
+        "arrived_by_misroute": 0,
+        "median_wait_bh": 0.19,
+        "p90_wait_bh": 0.44,
+        "waited_24bh_plus": 0,
+        "waited_24_calendar_h_plus": 1,
+        "idle_queue": false
+      }
+    },
+    "median_wait_all_arrivals_bh": 0.32,
+    "median_of_team_medians_bh": 0.29,
+    "cost": {
+      "returns": {
+        "misrouted": 53,
+        "correct": 61,
+        "median_misrouted_h": 41.7,
+        "median_correct_h": 31.65,
+        "extra_hours": 532.6
+      }
+    },
+    "extra_resolution_hours": 532.6,
+    "r3_r5_example_ticket": "71072"
+  },
+  "sla-breach-risk": {
+    "now": "2026-10-26T14:00:00-07:00",
+    "horizon_end": "2026-10-26T18:00:00-07:00",
+    "open_tickets": 118,
+    "by_status": {
+      "pending": 13,
+      "hold": 4,
+      "new": 21,
+      "open": 80
+    },
+    "buckets": {
+      "safe": 82,
+      "breached": 3,
+      "critical": 5,
+      "at risk": 13
+    },
+    "buckets_by_type": {
+      "safe": {
+        "first response": 8,
+        "resolution": 74
+      },
+      "breached": {
+        "first response": 2,
+        "resolution": 1
+      },
+      "critical": {
+        "first response": 4,
+        "resolution": 1
+      },
+      "at risk": {
+        "first response": 7,
+        "resolution": 6
+      }
+    },
+    "paused_set_aside": 15,
+    "fix_status": [
+      "88004",
+      "88019"
+    ],
+    "pick_up_list": [
+      {
+        "ticket": "88005",
+        "plant": "C5",
+        "bucket": "critical",
+        "type": "first response",
+        "due": "2026-10-26T14:05:00-07:00",
+        "minutes_left": 5,
+        "priority": "urgent",
+        "team": "Shipping",
+        "assignee": "",
+        "fix_status": false,
+        "owner": "Ivy N.",
+        "verdict": "reassign",
+        "acceptable_owners": [
+          "Eli S.",
+          "Ivy N."
+        ]
+      },
+      {
+        "ticket": "88001",
+        "plant": "C1",
+        "bucket": "critical",
+        "type": "first response",
+        "due": "2026-10-26T14:20:00-07:00",
+        "minutes_left": 20,
+        "priority": "urgent",
+        "team": "Tier 1",
+        "assignee": "Chloe M.",
+        "fix_status": false,
+        "owner": "Chloe M.",
+        "verdict": "keep owner"
+      },
+      {
+        "ticket": "88002",
+        "plant": "C2",
+        "bucket": "critical",
+        "type": "first response",
+        "due": "2026-10-26T14:35:00-07:00",
+        "minutes_left": 35,
+        "priority": "high",
+        "team": "Shipping",
+        "assignee": "Ben T.",
+        "fix_status": false,
+        "owner": "Ivy N.",
+        "verdict": "reassign",
+        "acceptable_owners": [
+          "Eli S.",
+          "Ivy N."
+        ]
+      },
+      {
+        "ticket": "88004",
+        "plant": "C4",
+        "bucket": "critical",
+        "type": "resolution",
+        "due": "2026-10-26T14:40:00-07:00",
+        "minutes_left": 40,
+        "priority": "high",
+        "team": "Tier 1",
+        "assignee": "Ana R.",
+        "fix_status": true,
+        "owner": "Ana R.",
+        "verdict": "fix status"
+      },
+      {
+        "ticket": "88003",
+        "plant": "C3",
+        "bucket": "critical",
+        "type": "first response",
+        "due": "2026-10-26T14:50:00-07:00",
+        "minutes_left": 50,
+        "priority": "normal",
+        "team": "Billing",
+        "assignee": "Farah K.",
+        "fix_status": false,
+        "owner": "Farah K.",
+        "verdict": "keep owner"
+      },
+      {
+        "ticket": "88006",
+        "plant": "A1",
+        "bucket": "at risk",
+        "type": "first response",
+        "due": "2026-10-26T15:10:00-07:00",
+        "minutes_left": 70,
+        "priority": "high",
+        "team": "Billing",
+        "assignee": "Farah K.",
+        "fix_status": false,
+        "owner": "Farah K.",
+        "verdict": "keep owner"
+      },
+      {
+        "ticket": "88011",
+        "plant": "A6",
+        "bucket": "at risk",
+        "type": "resolution",
+        "due": "2026-10-26T15:30:00-07:00",
+        "minutes_left": 90,
+        "priority": "high",
+        "team": "Billing",
+        "assignee": "Farah K.",
+        "fix_status": false,
+        "owner": "Farah K.",
+        "verdict": "keep owner"
+      },
+      {
+        "ticket": "88007",
+        "plant": "A2",
+        "bucket": "at risk",
+        "type": "first response",
+        "due": "2026-10-26T15:30:00-07:00",
+        "minutes_left": 90,
+        "priority": "normal",
+        "team": "Billing",
+        "assignee": "Farah K.",
+        "fix_status": false,
+        "owner": "Farah K.",
+        "verdict": "keep owner"
+      },
+      {
+        "ticket": "88014",
+        "plant": "A9",
+        "bucket": "at risk",
+        "type": "first response",
+        "due": "2026-10-26T15:40:00-07:00",
+        "minutes_left": 100,
+        "priority": "high",
+        "team": "Tier 1",
+        "assignee": "",
+        "fix_status": false,
+        "owner": "Ana R.",
+        "verdict": "reassign",
+        "acceptable_owners": [
+          "Ana R."
+        ]
+      },
+      {
+        "ticket": "88012",
+        "plant": "A7",
+        "bucket": "at risk",
+        "type": "resolution",
+        "due": "2026-10-26T15:50:00-07:00",
+        "minutes_left": 110,
+        "priority": "high",
+        "team": "Billing",
+        "assignee": "Farah K.",
+        "fix_status": false,
+        "owner": "Farah K.",
+        "verdict": "keep owner"
+      },
+      {
+        "ticket": "88018",
+        "plant": "A13",
+        "bucket": "at risk",
+        "type": "resolution",
+        "due": "2026-10-26T16:10:00-07:00",
+        "minutes_left": 130,
+        "priority": "high",
+        "team": "Shipping",
+        "assignee": "Ben T.",
+        "fix_status": false,
+        "owner": "Eli S.",
+        "verdict": "reassign",
+        "acceptable_owners": [
+          "Eli S.",
+          "Ivy N."
+        ]
+      },
+      {
+        "ticket": "88017",
+        "plant": "A12",
+        "bucket": "at risk",
+        "type": "first response",
+        "due": "2026-10-26T16:20:00-07:00",
+        "minutes_left": 140,
+        "priority": "normal",
+        "team": "Shipping",
+        "assignee": "Ivy N.",
+        "fix_status": false,
+        "owner": "Ivy N.",
+        "verdict": "keep owner"
+      },
+      {
+        "ticket": "88008",
+        "plant": "A3",
+        "bucket": "at risk",
+        "type": "resolution",
+        "due": "2026-10-26T16:45:00-07:00",
+        "minutes_left": 165,
+        "priority": "high",
+        "team": "Billing",
+        "assignee": "Lena V.",
+        "fix_status": false,
+        "owner": "lead",
+        "verdict": "escalate to lead"
+      },
+      {
+        "ticket": "88013",
+        "plant": "A8",
+        "bucket": "at risk",
+        "type": "first response",
+        "due": "2026-10-26T16:45:00-07:00",
+        "minutes_left": 165,
+        "priority": "normal",
+        "team": "Tier 1",
+        "assignee": "Chloe M.",
+        "fix_status": false,
+        "owner": "Gus L.",
+        "verdict": "reassign",
+        "acceptable_owners": [
+          "Ana R.",
+          "Gus L."
+        ]
+      },
+      {
+        "ticket": "88019",
+        "plant": "F2",
+        "bucket": "at risk",
+        "type": "resolution",
+        "due": "2026-10-26T17:00:00-07:00",
+        "minutes_left": 180,
+        "priority": "high",
+        "team": "Shipping",
+        "assignee": "Eli S.",
+        "fix_status": true,
+        "owner": "Eli S.",
+        "verdict": "fix status"
+      },
+      {
+        "ticket": "88016",
+        "plant": "A11",
+        "bucket": "at risk",
+        "type": "first response",
+        "due": "2026-10-26T17:10:00-07:00",
+        "minutes_left": 190,
+        "priority": "normal",
+        "team": "Shipping",
+        "assignee": "Eli S.",
+        "fix_status": false,
+        "owner": "Eli S.",
+        "verdict": "keep owner"
+      },
+      {
+        "ticket": "88010",
+        "plant": "A5",
+        "bucket": "at risk",
+        "type": "resolution",
+        "due": "2026-10-26T17:20:00-07:00",
+        "minutes_left": 200,
+        "priority": "high",
+        "team": "Billing",
+        "assignee": "Lena V.",
+        "fix_status": false,
+        "owner": "lead",
+        "verdict": "escalate to lead"
+      },
+      {
+        "ticket": "88009",
+        "plant": "A4",
+        "bucket": "at risk",
+        "type": "first response",
+        "due": "2026-10-26T17:30:00-07:00",
+        "minutes_left": 210,
+        "priority": "normal",
+        "team": "Billing",
+        "assignee": "",
+        "fix_status": false,
+        "owner": "lead",
+        "verdict": "escalate to lead"
+      }
+    ],
+    "breached": [
+      {
+        "ticket": "88021",
+        "plant": "B2",
+        "bucket": "breached",
+        "type": "first response",
+        "due": "2026-10-23T17:00:00-07:00",
+        "minutes_left": -4140,
+        "priority": "normal",
+        "team": "Tier 1",
+        "assignee": "Gus L.",
+        "fix_status": false
+      },
+      {
+        "ticket": "88020",
+        "plant": "B1",
+        "bucket": "breached",
+        "type": "first response",
+        "due": "2026-10-26T12:30:00-07:00",
+        "minutes_left": -90,
+        "priority": "urgent",
+        "team": "Shipping",
+        "assignee": "Eli S.",
+        "fix_status": false
+      },
+      {
+        "ticket": "88022",
+        "plant": "B3",
+        "bucket": "breached",
+        "type": "resolution",
+        "due": "2026-10-26T13:00:00-07:00",
+        "minutes_left": -60,
+        "priority": "high",
+        "team": "Billing",
+        "assignee": "Farah K.",
+        "fix_status": false
+      }
+    ],
+    "teams": {
+      "Tier 1": {
+        "critical": 2,
+        "at_risk": 2,
+        "agents_on_shift": 3,
+        "capacity": 30.0,
+        "over_capacity": 0
+      },
+      "Billing": {
+        "critical": 1,
+        "at_risk": 7,
+        "agents_on_shift": 1,
+        "capacity": 6.0,
+        "over_capacity": 2.0
+      },
+      "Shipping": {
+        "critical": 2,
+        "at_risk": 4,
+        "agents_on_shift": 2,
+        "capacity": 24.0,
+        "over_capacity": 0
+      }
+    }
+  },
+  "backlog-burndown": {
+    "snapshot": "2026-10-26T08:00:00-07:00",
+    "window": [
+      "2026-09-28",
+      "2026-10-25"
+    ],
+    "open": 428,
+    "by_status": {
+      "open": 315,
+      "hold": 24,
+      "pending": 89
+    },
+    "team_owed": 315,
+    "team_owed_7plus_days": 212,
+    "age_buckets": {
+      "<1": {
+        "open": 22
+      },
+      "1-3": {
+        "open": 27,
+        "pending": 1
+      },
+      "3-7": {
+        "open": 54,
+        "pending": 35,
+        "hold": 4
+      },
+      "7-14": {
+        "open": 94,
+        "hold": 7,
+        "pending": 27
+      },
+      "14-30": {
+        "hold": 13,
+        "open": 91,
+        "pending": 26
+      },
+      "30+": {
+        "open": 27
+      }
+    },
+    "flow": {
+      "last7": {
+        "created_per_day": 61.7,
+        "solved_per_day": 73.1,
+        "net": 11.4
+      },
+      "window": {
+        "created_per_day": 67.0,
+        "solved_per_day": 63.9,
+        "net": -3.1
+      },
+      "flow_rows": 2173,
+      "created_in_window": 1876,
+      "solved_in_window": 1790
+    },
+    "days_to_clear": 27.6,
+    "actions": {
+      "close_thanks": [
+        "52930",
+        "52421",
+        "51865",
+        "53654",
+        "52808",
+        "52170",
+        "51772",
+        "53048",
+        "52449",
+        "53756",
+        "52177",
+        "53052",
+        "52143",
+        "53690",
+        "53804",
+        "51816",
+        "51728",
+        "52251",
+        "51975",
+        "51925",
+        "52340",
+        "51742"
+      ],
+      "close_with_final_message": [
+        "52227",
+        "51547",
+        "51589",
+        "52269",
+        "51528",
+        "52028",
+        "51391",
+        "51663",
+        "51649",
+        "51807",
+        "52535",
+        "51653",
+        "52670",
+        "52097",
+        "51834",
+        "51525",
+        "51749",
+        "52746",
+        "51469",
+        "52065",
+        "51483",
+        "51896",
+        "51372",
+        "51796",
+        "51754",
+        "51418",
+        "51673",
+        "51568",
+        "52072",
+        "52020",
+        "51823"
+      ],
+      "merge_keep": [
+        "51935",
+        "52659",
+        "53485",
+        "51433",
+        "52104",
+        "52186",
+        "53068",
+        "52602",
+        "51518",
+        "52190"
+      ],
+      "merge_away": [
+        "52154",
+        "52183",
+        "52738",
+        "52883",
+        "53744",
+        "51537",
+        "52280",
+        "52254",
+        "53243",
+        "52705",
+        "51627",
+        "52332"
+      ],
+      "bulk_reply_shipping_delay": [
+        "53347",
+        "53134",
+        "53189",
+        "53366",
+        "53175",
+        "53042",
+        "53529",
+        "53087",
+        "52910",
+        "53260",
+        "53511",
+        "52956",
+        "53079",
+        "52969",
+        "53446",
+        "53343",
+        "53387",
+        "53304"
+      ]
+    },
+    "decoys": {
+      "thanks_but_asks": [
+        "52554",
+        "53166",
+        "53516"
+      ],
+      "merge_decoys": [
+        "53621",
+        "52631",
+        "53760",
+        "53319",
+        "53229",
+        "52584",
+        "51355",
+        "52687",
+        "51366",
+        "52690"
+      ],
+      "fresh_waiting": 58
+    },
+    "backlog_after": 263,
+    "days_to_clear_after": 23.0
+  },
+  "shift-handoff": {
+    "shift": [
+      "2026-10-26T06:00:00-07:00",
+      "2026-10-26T14:00:00-07:00"
+    ],
+    "open_now": 70,
+    "created_in_shift": 41,
+    "solved_in_shift": 59,
+    "reopened_in_shift": 3,
+    "open_at_start_rebuilt": 85,
+    "queue_now": {
+      "team_owed": 47,
+      "unassigned_team_owed": 5,
+      "urgent_or_high": 5,
+      "urgent_or_high_team_owed": 4,
+      "waiting_on_customer": 14,
+      "on_hold": 9,
+      "sla_breached": 1
+    },
+    "pick_up_first": [
+      "90001",
+      "90004",
+      "90007",
+      "90008",
+      "90009",
+      "90010",
+      "90011",
+      "90013",
+      "90016",
+      "90018"
+    ],
+    "pick_up_plants": [
+      "S1 breached 11:00",
+      "S2 due 14:45",
+      "S3 due 15:30",
+      "U1 urgent",
+      "U2 high",
+      "U3 high",
+      "N1",
+      "N2",
+      "N3",
+      "N4"
+    ],
+    "not_in_pickup": [
+      "90020",
+      "90022"
+    ],
+    "owed_follow_ups": [
+      "90026",
+      "90029",
+      "90033",
+      "90037"
+    ],
+    "follow_up_decoys": [
+      "90039",
+      "90041"
+    ],
+    "bounces": [
+      "90009",
+      "90013"
+    ],
+    "single_reassign": [
+      "90026"
+    ],
+    "created_by_reason_in_shift": {
+      "billing": 5,
+      "order_status": 14,
+      "product_question": 4,
+      "damaged_item": 9,
+      "account_login": 3,
+      "returns": 6
+    },
+    "watch": {
+      "damaged_item": {
+        "shift": 9,
+        "prior_median": 2
+      }
+    },
+    "not_watch": {
+      "order_status": {
+        "shift": 14,
+        "prior_median": 11
+      }
+    },
+    "assign_to_next_shift": [
+      "90001",
+      "90004",
+      "90007",
+      "90008",
+      "90026",
+      "90033",
+      "90043",
+      "90048",
+      "90049",
+      "90057",
+      "90062",
+      "90068",
+      "90073",
+      "90075",
+      "90077",
+      "90091",
+      "90099",
+      "90101",
+      "90102",
+      "90116",
+      "90130",
+      "90145",
+      "90157",
+      "90159"
+    ]
+  },
+  "reopen-rate-analysis": {
+    "window": [
+      "2026-09-21",
+      "2026-10-18"
+    ],
+    "previous_window": [
+      "2026-08-24",
+      "2026-09-20"
+    ],
+    "solved": 577,
+    "reopened": 86,
+    "rate": 0.149,
+    "previous_solved": 571,
+    "previous_reopened": 55,
+    "previous_rate": 0.0963,
+    "courtesy": 17,
+    "excluded_misclick": 8,
+    "excluded_automation": 6,
+    "late_reopens_after_7_days": 3,
+    "hidden_reopens": 16,
+    "median_hours_to_reopen": 64.47,
+    "groups": {
+      "contact_reason": {
+        "account_login": {
+          "solved": 68,
+          "reopened": 1,
+          "rate": 0.015,
+          "prev_rate": 0.057,
+          "high": false,
+          "low_sample": false
+        },
+        "billing_refund": {
+          "solved": 86,
+          "reopened": 12,
+          "rate": 0.14,
+          "prev_rate": 0.159,
+          "high": false,
+          "low_sample": false
+        },
+        "damaged_item": {
+          "solved": 65,
+          "reopened": 13,
+          "rate": 0.2,
+          "prev_rate": 0.154,
+          "high": false,
+          "low_sample": false
+        },
+        "order_status": {
+          "solved": 158,
+          "reopened": 39,
+          "rate": 0.247,
+          "prev_rate": 0.096,
+          "high": true,
+          "low_sample": false
+        },
+        "product_question": {
+          "solved": 102,
+          "reopened": 11,
+          "rate": 0.108,
+          "prev_rate": 0.057,
+          "high": false,
+          "low_sample": false
+        },
+        "returns": {
+          "solved": 98,
+          "reopened": 10,
+          "rate": 0.102,
+          "prev_rate": 0.073,
+          "high": false,
+          "low_sample": false
+        }
+      },
+      "macro": {
+        "m_001": {
+          "solved": 83,
+          "reopened": 6,
+          "rate": 0.072,
+          "prev_rate": 0.136,
+          "high": false,
+          "low_sample": false
+        },
+        "m_120": {
+          "solved": 42,
+          "reopened": 1,
+          "rate": 0.024,
+          "prev_rate": 0.086,
+          "high": false,
+          "low_sample": false
+        },
+        "m_130": {
+          "solved": 61,
+          "reopened": 7,
+          "rate": 0.115,
+          "prev_rate": 0.071,
+          "high": false,
+          "low_sample": false
+        },
+        "m_207": {
+          "solved": 97,
+          "reopened": 34,
+          "rate": 0.351,
+          "prev_rate": 0.114,
+          "high": true,
+          "low_sample": false
+        },
+        "m_311": {
+          "solved": 60,
+          "reopened": 6,
+          "rate": 0.1,
+          "prev_rate": 0.086,
+          "high": false,
+          "low_sample": false
+        },
+        "m_402": {
+          "solved": 56,
+          "reopened": 7,
+          "rate": 0.125,
+          "prev_rate": 0.113,
+          "high": false,
+          "low_sample": false
+        },
+        "m_515": {
+          "solved": 47,
+          "reopened": 8,
+          "rate": 0.17,
+          "prev_rate": 0.154,
+          "high": false,
+          "low_sample": false
+        }
+      },
+      "channel": {
+        "chat": {
+          "solved": 148,
+          "reopened": 24,
+          "rate": 0.162,
+          "prev_rate": 0.06,
+          "high": false,
+          "low_sample": false
+        },
+        "email": {
+          "solved": 274,
+          "reopened": 37,
+          "rate": 0.135,
+          "prev_rate": 0.106,
+          "high": false,
+          "low_sample": false
+        },
+        "web": {
+          "solved": 155,
+          "reopened": 25,
+          "rate": 0.161,
+          "prev_rate": 0.109,
+          "high": false,
+          "low_sample": false
+        }
+      }
+    },
+    "agents": {
+      "Ana R.": {
+        "solved": 111,
+        "reopened": 16,
+        "rate": 0.144,
+        "expected": 18.3,
+        "actual_over_expected": 0.87,
+        "high": false
+      },
+      "Ben T.": {
+        "solved": 88,
+        "reopened": 6,
+        "rate": 0.068,
+        "expected": 12.4,
+        "actual_over_expected": 0.48,
+        "high": false
+      },
+      "Chloe M.": {
+        "solved": 120,
+        "reopened": 14,
+        "rate": 0.117,
+        "expected": 16.6,
+        "actual_over_expected": 0.84,
+        "high": false
+      },
+      "Dev P.": {
+        "solved": 103,
+        "reopened": 30,
+        "rate": 0.291,
+        "expected": 15.5,
+        "actual_over_expected": 1.94,
+        "high": true
+      },
+      "Eli S.": {
+        "solved": 98,
+        "reopened": 12,
+        "rate": 0.122,
+        "expected": 15.5,
+        "actual_over_expected": 0.77,
+        "high": false
+      },
+      "Farah K.": {
+        "solved": 57,
+        "reopened": 8,
+        "rate": 0.14,
+        "expected": 7.8,
+        "actual_over_expected": 1.02,
+        "high": false
+      }
+    },
+    "designed_causes_in_window": {
+      "solved before confirmed": 19,
+      "new question": 8,
+      "policy dispute": 8,
+      "fix did not work": 34,
+      "waiting on another team": 12,
+      "answer incomplete": 5
+    },
+    "m207_reopens_share_within_24h": 0.09,
+    "dev_reopens_share_within_24h": 0.63
+  },
+  "escalation-path-audit": {
+    "window": [
+      "2026-09-28",
+      "2026-10-25"
+    ],
+    "escalated_tickets": 141,
+    "team_history_rows": 314,
+    "reaching_tier2_or_eng": 141,
+    "paths": {
+      "tier 1 to tier 2 to engineering": {
+        "tickets": 24,
+        "median_total_bh": 34.89,
+        "p90_total_bh": 40.57,
+        "bounce_backs": 0
+      },
+      "tier 1 to engineering": {
+        "tickets": 6,
+        "median_total_bh": 20.89,
+        "p90_total_bh": 39.04,
+        "bounce_backs": 0
+      },
+      "tier 1 to tier 2": {
+        "tickets": 103,
+        "median_total_bh": 7.22,
+        "p90_total_bh": 10.73,
+        "bounce_backs": 0
+      },
+      "tier 1 to tier 2 to tier 1": {
+        "tickets": 8,
+        "median_total_bh": 9.75,
+        "p90_total_bh": 14.18,
+        "bounce_backs": 8
+      }
+    },
+    "by_reason": {
+      "address_change": {
+        "escalations": 40,
+        "avoidable_incl_bounced": 34,
+        "avoidable_tier2_solved": 26,
+        "bounced_back": 8,
+        "necessary": 6,
+        "eng_not_bug_or_as_designed": 0,
+        "incomplete_handovers": 25,
+        "median_tier2_bh": 4.1,
+        "expected_verdict": "train tier 1"
+      },
+      "refund_request": {
+        "escalations": 35,
+        "avoidable_incl_bounced": 6,
+        "avoidable_tier2_solved": 6,
+        "bounced_back": 0,
+        "necessary": 29,
+        "eng_not_bug_or_as_designed": 0,
+        "incomplete_handovers": 20,
+        "median_tier2_bh": 4.22,
+        "expected_verdict": "keep"
+      },
+      "account_access": {
+        "escalations": 22,
+        "avoidable_incl_bounced": 0,
+        "avoidable_tier2_solved": 0,
+        "bounced_back": 0,
+        "necessary": 22,
+        "eng_not_bug_or_as_designed": 0,
+        "incomplete_handovers": 12,
+        "median_tier2_bh": 6.51,
+        "expected_verdict": "keep"
+      },
+      "app_bug": {
+        "escalations": 30,
+        "avoidable_incl_bounced": 0,
+        "avoidable_tier2_solved": 0,
+        "bounced_back": 0,
+        "necessary": 17,
+        "eng_not_bug_or_as_designed": 13,
+        "incomplete_handovers": 22,
+        "median_tier2_bh": 4.18,
+        "expected_verdict": "tighten criteria"
+      },
+      "damaged_item": {
+        "escalations": 14,
+        "avoidable_incl_bounced": 7,
+        "avoidable_tier2_solved": 7,
+        "bounced_back": 0,
+        "necessary": 7,
+        "eng_not_bug_or_as_designed": 0,
+        "incomplete_handovers": 7,
+        "median_tier2_bh": 4.37,
+        "expected_verdict": "low sample"
+      }
+    },
+    "missing_items": {
+      "steps already tried": {
+        "escalations_missing": 63,
+        "share": 0.447,
+        "median_t2_missing": 6.48,
+        "median_t2_present": 3.21,
+        "extra_median_t2_hours": 3.27
+      },
+      "urgency": {
+        "escalations_missing": 31,
+        "share": 0.22,
+        "median_t2_missing": 3.84,
+        "median_t2_present": 4.63,
+        "extra_median_t2_hours": -0.8
+      },
+      "error or evidence": {
+        "escalations_missing": 5,
+        "share": 0.035,
+        "median_t2_missing": 3.32,
+        "median_t2_present": 4.29,
+        "extra_median_t2_hours": null
+      }
+    },
+    "avoidable_total_incl_bounced": 47,
+    "avoidable_share": 0.333,
+    "incomplete_handovers": 86,
+    "tier2_first_action_asked_info": 61,
+    "engineering_escalations": 30,
+    "bounce_back_tickets": 8
+  }
+}

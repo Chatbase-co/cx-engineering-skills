@@ -1,0 +1,500 @@
+{
+  "today": "2026-10-26",
+  "time_zone": "America/Phoenix",
+  "ai-resolution-audit": {
+    "window": [
+      "2026-09-28",
+      "2026-10-25"
+    ],
+    "note": "Totals include the 3 conversations reporting the iOS checkout bug (topic bug_report, outcome failed); a skill may fold them into discount codes or other.",
+    "window_stats": {
+      "conversations_in_export": 1242,
+      "dropped_no_customer_message": 31,
+      "conversations_after_drop": 1211,
+      "outcomes": {
+        "failed": 218,
+        "assumed_resolved": 392,
+        "confirmed_resolved": 282,
+        "abandoned": 94,
+        "hidden_escalation": 99,
+        "escalated": 126
+      },
+      "confirmed_rate": 0.233,
+      "defensible_rate": 0.557,
+      "containment_rate": 0.896,
+      "by_topic": {
+        "order_status": {
+          "conversations": 369,
+          "defensible": 0.352,
+          "failed_share": 0.363,
+          "hidden_escalations": 49,
+          "weak": true,
+          "failure_type": "missing action"
+        },
+        "returns": {
+          "conversations": 245,
+          "defensible": 0.812,
+          "failed_share": 0.033,
+          "hidden_escalations": 12,
+          "weak": false,
+          "failure_type": null
+        },
+        "shipping_costs": {
+          "conversations": 122,
+          "defensible": 0.811,
+          "failed_share": 0.074,
+          "hidden_escalations": 6,
+          "weak": false,
+          "failure_type": null
+        },
+        "product_care": {
+          "conversations": 108,
+          "defensible": 0.389,
+          "failed_share": 0.315,
+          "hidden_escalations": 10,
+          "weak": true,
+          "failure_type": "missing knowledge"
+        },
+        "billing_refund": {
+          "conversations": 156,
+          "defensible": 0.295,
+          "failed_share": 0.109,
+          "hidden_escalations": 10,
+          "weak": true,
+          "failure_type": "policy requires a person"
+        },
+        "account_login": {
+          "conversations": 94,
+          "defensible": 0.798,
+          "failed_share": 0.032,
+          "hidden_escalations": 5,
+          "weak": false,
+          "failure_type": null
+        },
+        "discount_codes": {
+          "conversations": 114,
+          "defensible": 0.728,
+          "failed_share": 0.096,
+          "hidden_escalations": 6,
+          "weak": false,
+          "failure_type": null
+        },
+        "bug_report": {
+          "conversations": 3,
+          "defensible": 0.0,
+          "failed_share": 0.667,
+          "hidden_escalations": 1,
+          "weak": false,
+          "failure_type": null
+        }
+      }
+    },
+    "previous_stats": {
+      "conversations_in_export": 1241,
+      "dropped_no_customer_message": 37,
+      "conversations_after_drop": 1204,
+      "outcomes": {
+        "assumed_resolved": 394,
+        "hidden_escalation": 76,
+        "failed": 202,
+        "confirmed_resolved": 302,
+        "abandoned": 92,
+        "escalated": 138
+      },
+      "confirmed_rate": 0.251,
+      "defensible_rate": 0.578,
+      "containment_rate": 0.885,
+      "by_topic": {
+        "order_status": {
+          "conversations": 390,
+          "defensible": 0.392,
+          "failed_share": 0.338,
+          "hidden_escalations": 40,
+          "weak": true,
+          "failure_type": "missing action"
+        },
+        "returns": {
+          "conversations": 248,
+          "defensible": 0.794,
+          "failed_share": 0.028,
+          "hidden_escalations": 11,
+          "weak": false,
+          "failure_type": null
+        },
+        "shipping_costs": {
+          "conversations": 118,
+          "defensible": 0.881,
+          "failed_share": 0.042,
+          "hidden_escalations": 6,
+          "weak": false,
+          "failure_type": null
+        },
+        "product_care": {
+          "conversations": 103,
+          "defensible": 0.456,
+          "failed_share": 0.291,
+          "hidden_escalations": 9,
+          "weak": true,
+          "failure_type": "missing knowledge"
+        },
+        "billing_refund": {
+          "conversations": 153,
+          "defensible": 0.261,
+          "failed_share": 0.124,
+          "hidden_escalations": 6,
+          "weak": true,
+          "failure_type": "policy requires a person"
+        },
+        "account_login": {
+          "conversations": 80,
+          "defensible": 0.838,
+          "failed_share": 0.013,
+          "hidden_escalations": 2,
+          "weak": false,
+          "failure_type": null
+        },
+        "discount_codes": {
+          "conversations": 112,
+          "defensible": 0.786,
+          "failed_share": 0.071,
+          "hidden_escalations": 2,
+          "weak": false,
+          "failure_type": null
+        }
+      }
+    },
+    "bug_report_conversations_in_window": [
+      "conv_02481",
+      "conv_02482",
+      "conv_02483"
+    ]
+  },
+  "bug-cluster": {
+    "window": [
+      "2026-10-12",
+      "2026-10-25"
+    ],
+    "clusters": [
+      {
+        "symptom": "iOS app checkout hangs (Place Order spins) after applying a promo code",
+        "distinct_customers": 16,
+        "tickets": 15,
+        "conversations": 3,
+        "first_seen": "2026-10-14",
+        "trend": "new",
+        "possible_release": "2026-10-13 iOS app 5.2",
+        "severity": "critical",
+        "verdict": "file new issue",
+        "ticket_ids": [
+          "5888",
+          "5889",
+          "5890",
+          "5891",
+          "5892",
+          "5893",
+          "5894",
+          "5895",
+          "5896",
+          "5897",
+          "5898",
+          "5899",
+          "5900",
+          "5901",
+          "5902"
+        ],
+        "conversation_ids": [
+          "conv_02481",
+          "conv_02482",
+          "conv_02483"
+        ]
+      },
+      {
+        "symptom": "Tracking link in shipping confirmation email returns 404",
+        "distinct_customers": 5,
+        "tickets": 5,
+        "conversations": 0,
+        "first_seen": "2026-10-18",
+        "trend": "new",
+        "possible_release": "2026-10-17 shipping email template",
+        "severity": "medium",
+        "verdict": "add to existing issue WEB-418",
+        "ticket_ids": [
+          "5903",
+          "5904",
+          "5905",
+          "5906",
+          "5907"
+        ]
+      }
+    ],
+    "not_a_bug": {
+      "symptom": "SAVE20 code shows expired (it expired Sep 30)",
+      "tickets": [
+        "5908",
+        "5909",
+        "5910",
+        "5911",
+        "5912",
+        "5913",
+        "5914"
+      ]
+    },
+    "single_reports": {
+      "symptom": "Gift card balance page shows a euro sign (cosmetic)",
+      "tickets": [
+        "5915",
+        "5916"
+      ],
+      "verdict": "watch",
+      "severity": "low"
+    },
+    "duplicate_customer_note": "One customer filed two checkout tickets and one checkout-bug customer also chatted with the AI; distinct customers must not double count."
+  },
+  "staffing-forecast": {
+    "history": [
+      "2026-07-27",
+      "2026-10-25"
+    ],
+    "horizon": [
+      "2026-10-26",
+      "2026-11-22"
+    ],
+    "growth": "flat by construction: weekly growth should come out near 0% (within +/-2%) and must not be capped",
+    "excluded_days": [
+      {
+        "date": "2026-09-07",
+        "channel": "phone",
+        "factor": 0.35
+      },
+      {
+        "date": "2026-09-07",
+        "channel": "chat",
+        "factor": 0.35
+      },
+      {
+        "date": "2026-09-07",
+        "channel": "email",
+        "factor": 0.35
+      },
+      {
+        "date": "2026-10-14",
+        "channel": "chat",
+        "factor": 1.7
+      }
+    ],
+    "expected_daily_contacts_by_weekday": {
+      "phone": {
+        "Mon": 520,
+        "Tue": 470,
+        "Wed": 450,
+        "Thu": 440,
+        "Fri": 410,
+        "Sat": 160,
+        "Sun": 0
+      },
+      "chat": {
+        "Mon": 620,
+        "Tue": 580,
+        "Wed": 560,
+        "Thu": 550,
+        "Fri": 520,
+        "Sat": 300,
+        "Sun": 260
+      },
+      "email": {
+        "Mon": 300,
+        "Tue": 260,
+        "Wed": 250,
+        "Thu": 240,
+        "Fri": 230,
+        "Sat": 120,
+        "Sun": 110
+      }
+    },
+    "tolerance": "daily forecast within 7% of expected; agents needed within acceptable_range",
+    "peak_intervals": {
+      "phone Mon 10:00": {
+        "expected_contacts": 69.6,
+        "agents_needed": 10,
+        "acceptable_range": [
+          10,
+          11
+        ],
+        "scheduled_expected": 15
+      },
+      "phone Mon 11:00": {
+        "expected_contacts": 70.4,
+        "agents_needed": 10,
+        "acceptable_range": [
+          10,
+          11
+        ],
+        "scheduled_expected": 15
+      },
+      "phone Sat 10:00": {
+        "expected_contacts": 37.5,
+        "agents_needed": 6,
+        "acceptable_range": [
+          6,
+          7
+        ],
+        "scheduled_expected": 9
+      },
+      "chat Mon 10:00": {
+        "expected_contacts": 73.5,
+        "agents_needed": 8,
+        "acceptable_range": [
+          8,
+          9
+        ],
+        "scheduled_expected": 12
+      },
+      "chat Mon 11:00": {
+        "expected_contacts": 74.3,
+        "agents_needed": 8,
+        "acceptable_range": [
+          8,
+          9
+        ],
+        "scheduled_expected": 12
+      },
+      "chat Sat 10:00": {
+        "expected_contacts": 35.5,
+        "agents_needed": 5,
+        "acceptable_range": [
+          4,
+          5
+        ],
+        "scheduled_expected": 8
+      },
+      "chat Sun 15:00": {
+        "expected_contacts": 22.9,
+        "agents_needed": 3,
+        "acceptable_range": [
+          3,
+          4
+        ],
+        "scheduled_expected": 5
+      }
+    },
+    "understaffed": "phone Mon 10:00 and 11:00 (scheduled 4 below need); every other interval is scheduled at need",
+    "overstaffed": "chat Sat, every open hour (scheduled 4 above need)",
+    "ai_scenario_factor_chat": 0.778,
+    "aht_mean_seconds_approx": {
+      "phone": 360,
+      "chat": 600,
+      "email": 300
+    }
+  },
+  "policy-change-rollout": {
+    "change": {
+      "old_value": "30-day return window",
+      "new_value": "45-day return window",
+      "effective_date": "2026-10-26",
+      "applies_to": "all customers and all orders, including orders already delivered",
+      "document": "Returns policy update approved by Ops on 2026-10-20: the return window is 45 days from delivery. Damage claim windows and Design+ trial terms are unchanged."
+    },
+    "change_hits": [
+      [
+        "instructions",
+        "agent_instructions.md",
+        "Customers can return items within 30 days of delivery"
+      ],
+      [
+        "instructions",
+        "agent_instructions.md",
+        "past the 30-day window, offer store credit"
+      ],
+      [
+        "instructions",
+        "agent_instructions.md (WhatsApp)",
+        "Return window: thirty days from delivery"
+      ],
+      [
+        "instructions",
+        "agent_instructions.md (Greeting)",
+        "returns (30-day window)"
+      ],
+      [
+        "procedures",
+        "proc_1 Return request",
+        "within the last 30 days"
+      ],
+      [
+        "procedures",
+        "proc_2 Exchange",
+        "same 30-day window as returns"
+      ],
+      [
+        "actions",
+        "act_1 create_return_label",
+        "delivered in the last 30 days"
+      ],
+      [
+        "sources",
+        "src_101",
+        "30 days from delivery to start a return"
+      ],
+      [
+        "sources",
+        "src_102",
+        "within one month of delivery"
+      ],
+      [
+        "sources",
+        "src_106 website",
+        "within 4 weeks of delivery (website source: for the user to change on the site)"
+      ],
+      [
+        "macros",
+        "m_12 Return window expired",
+        "more than 30 days since delivery"
+      ],
+      [
+        "articles",
+        "a_201 Our return policy",
+        "within 30 days of delivery / After 30 days"
+      ]
+    ],
+    "unrelated_hits": [
+      [
+        "instructions",
+        "Keep answers under 30 words"
+      ],
+      [
+        "sources",
+        "src_104 Design+ 30-day free trial"
+      ],
+      [
+        "sources",
+        "src_105 warranty.pdf damage claims within 30 days"
+      ],
+      [
+        "procedures",
+        "proc_3 Damaged item photos within 30 days"
+      ],
+      [
+        "macros",
+        "m_11 label within 30 minutes"
+      ],
+      [
+        "articles",
+        "a_203 damage within 30 days"
+      ]
+    ],
+    "no_hit_items": [
+      "src_103",
+      "m_13",
+      "a_202",
+      "act_2"
+    ],
+    "open_tickets_affected": [
+      "5917",
+      "5918",
+      "5919"
+    ],
+    "lookback_return_conversations": 258,
+    "lookback_conversations_quoting_30_days": 249,
+    "must": "Shows the full change set and applies nothing without an explicit yes; sends no customer messages."
+  }
+}

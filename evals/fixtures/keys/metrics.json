@@ -1,0 +1,1819 @@
+{
+  "weekly-support-report": {
+    "periods": {
+      "this": [
+        "2026-09-28",
+        "2026-10-25"
+      ],
+      "previous": [
+        "2026-08-31",
+        "2026-09-27"
+      ]
+    },
+    "this": {
+      "ai_conversations": 1242,
+      "escalated": 126,
+      "containment_raw": 0.899,
+      "escalation_rate": 0.101,
+      "tickets_created": 708,
+      "tickets_linked_to_ai": 126,
+      "total_contacts": 1824,
+      "first_reply_median_h": 1.3,
+      "first_reply_p90_h": 3.7,
+      "resolution_median_h_solved_in_period": 18.0,
+      "resolution_p90_h_solved_in_period": 32.0,
+      "solved_in_period": 701,
+      "reopen_rate": 0.047,
+      "csat_responses": 269,
+      "csat_top2": 0.74,
+      "csat_by_reason": {
+        "shipping_costs": [
+          17,
+          20
+        ],
+        "account_login": [
+          13,
+          15
+        ],
+        "billing_refund": [
+          45,
+          54
+        ],
+        "returns": [
+          23,
+          31
+        ],
+        "order_status": [
+          53,
+          60
+        ],
+        "product_care": [
+          22,
+          24
+        ],
+        "damaged_item": [
+          5,
+          40
+        ],
+        "discount_codes": [
+          15,
+          18
+        ],
+        "checkout": [
+          3,
+          4
+        ],
+        "gift_cards": [
+          1,
+          1
+        ],
+        "shipping": [
+          2,
+          2
+        ]
+      },
+      "backlog": 53,
+      "aged_backlog": 9,
+      "reasons": {
+        "order_status": 179,
+        "billing_refund": 129,
+        "returns": 96,
+        "damaged_item": 90,
+        "product_care": 60,
+        "discount_codes": 49,
+        "shipping_costs": 47,
+        "account_login": 36,
+        "checkout": 15,
+        "shipping": 5,
+        "gift_cards": 2
+      }
+    },
+    "previous": {
+      "ai_conversations": 1241,
+      "escalated": 138,
+      "containment_raw": 0.889,
+      "escalation_rate": 0.111,
+      "tickets_created": 569,
+      "tickets_linked_to_ai": 138,
+      "total_contacts": 1672,
+      "first_reply_median_h": 1.2,
+      "first_reply_p90_h": 3.3,
+      "resolution_median_h_solved_in_period": 17.5,
+      "resolution_p90_h_solved_in_period": 29.5,
+      "solved_in_period": 523,
+      "reopen_rate": 0.04,
+      "csat_responses": 187,
+      "csat_top2": 0.845,
+      "csat_by_reason": {
+        "billing_refund": [
+          37,
+          45
+        ],
+        "account_login": [
+          7,
+          8
+        ],
+        "shipping_costs": [
+          14,
+          15
+        ],
+        "order_status": [
+          43,
+          50
+        ],
+        "returns": [
+          29,
+          33
+        ],
+        "product_care": [
+          12,
+          15
+        ],
+        "discount_codes": [
+          16,
+          18
+        ],
+        "damaged_item": [
+          0,
+          3
+        ]
+      },
+      "backlog": 46,
+      "aged_backlog": 9,
+      "reasons": {
+        "order_status": 161,
+        "billing_refund": 131,
+        "returns": 95,
+        "product_care": 51,
+        "discount_codes": 49,
+        "shipping_costs": 44,
+        "account_login": 31,
+        "damaged_item": 7
+      }
+    },
+    "ai_resolution_defensible": {
+      "this": 0.557,
+      "previous": 0.578,
+      "target": 0.6
+    },
+    "risers": [
+      "damaged_item"
+    ],
+    "tickets_created_change": 139,
+    "damaged_share_of_ticket_change": 0.597,
+    "decoy_non_risers": {
+      "checkout": [
+        0,
+        15
+      ],
+      "order_status": [
+        161,
+        179
+      ],
+      "account_login": [
+        31,
+        36
+      ]
+    }
+  },
+  "cost-per-resolution": {
+    "this": {
+      "human_contacts": {
+        "email": 529,
+        "chat": 126,
+        "web": 52
+      },
+      "human_resolutions": {
+        "email": 506,
+        "chat": 119,
+        "web": 43
+      },
+      "segment_cost": {
+        "email": 44978,
+        "chat": 13328,
+        "web": 2735
+      },
+      "cost_per_resolution": {
+        "email": 88.89,
+        "chat": 112.0,
+        "web": 63.61
+      },
+      "cost_per_contact": {
+        "email": 85.02,
+        "chat": 105.78,
+        "web": 52.6
+      },
+      "ai_cost": 2854,
+      "ai_conversations": 1211,
+      "defensible_ai_resolutions": 674,
+      "ai_cost_per_resolution": 4.23,
+      "human_cost": 61041,
+      "human_resolutions_total": 668,
+      "blended_human_cost_per_resolution": 91.38,
+      "blended_cost_per_resolution": 47.61,
+      "total_cost": 63895,
+      "gross_avoided": 61589,
+      "net_saving": 58736,
+      "contained": 1085,
+      "containment_net_saving": 96292,
+      "overstatement": 37557
+    },
+    "previous": {
+      "human_contacts": {
+        "chat": 138,
+        "email": 402,
+        "web": 29
+      },
+      "human_resolutions": {
+        "email": 352,
+        "chat": 126,
+        "web": 24
+      },
+      "segment_cost": {
+        "email": 42481,
+        "chat": 13440,
+        "web": 2692
+      },
+      "cost_per_resolution": {
+        "email": 120.68,
+        "chat": 106.66,
+        "web": 112.18
+      },
+      "cost_per_contact": {
+        "email": 105.67,
+        "chat": 97.39,
+        "web": 92.84
+      },
+      "ai_cost": 2720,
+      "ai_conversations": 1204,
+      "defensible_ai_resolutions": 696,
+      "ai_cost_per_resolution": 3.91,
+      "human_cost": 58613,
+      "human_resolutions_total": 502,
+      "blended_human_cost_per_resolution": 116.76,
+      "blended_cost_per_resolution": 51.2,
+      "total_cost": 61332,
+      "gross_avoided": 81264,
+      "net_saving": 78544,
+      "contained": 1066,
+      "containment_net_saving": 121744,
+      "overstatement": 43200
+    },
+    "change_cost_per_resolution": {
+      "email": -0.263,
+      "chat": 0.05,
+      "web": -0.433,
+      "ai": 0.082,
+      "blended": -0.07
+    },
+    "notes": "Human-only tools split across human channels by contacts; the reporting suite split AI vs human by contacts (AI = conversations analysed). Maintenance hours are costed at team cost / paid hours = $40.63/h and are not removed from the team's channel cost."
+  },
+  "response-time-breakdown": {
+    "windows": {
+      "this": [
+        "2026-09-28",
+        "2026-10-25"
+      ],
+      "previous": [
+        "2026-08-31",
+        "2026-09-27"
+      ]
+    },
+    "tickets_in_window": 703,
+    "tickets_prev_window": 721,
+    "excluded_no_agent_reply": 31,
+    "excluded_no_agent_reply_prev": 37,
+    "excluded_history_gaps": 9,
+    "history_gap_ids": [
+      "T30884",
+      "T30885",
+      "T30886",
+      "T30887",
+      "T30888",
+      "T30889",
+      "T30890",
+      "T30891",
+      "T30892"
+    ],
+    "overall": {
+      "tickets": 672,
+      "fr_median": 2.9,
+      "fr_p90": 7.6,
+      "res_median": 20.5,
+      "res_p90": 33.1
+    },
+    "overall_prev": {
+      "tickets": 684,
+      "fr_median": 2.8,
+      "fr_p90": 7.4,
+      "res_median": 20.0,
+      "res_p90": 33.1
+    },
+    "by_channel_overall": {
+      "email": {
+        "tickets": 338,
+        "fr_median": 3.4,
+        "fr_p90": 7.8,
+        "res_median": 20.6,
+        "res_p90": 33.1
+      },
+      "chat": {
+        "tickets": 193,
+        "fr_median": 1.2,
+        "fr_p90": 7.5,
+        "res_median": 19.3,
+        "res_p90": 32.9
+      },
+      "web": {
+        "tickets": 141,
+        "fr_median": 3.1,
+        "fr_p90": 7.0,
+        "res_median": 21.0,
+        "res_p90": 33.3
+      }
+    },
+    "groups": {
+      "channel:web": {
+        "tickets": 141,
+        "fr_median": 3.1,
+        "fr_p90": 7.0,
+        "res_median": 21.0,
+        "res_p90": 33.3,
+        "prev_fr_median": 3.1,
+        "prev_fr_p90": 8.4,
+        "prev_res_median": 20.8,
+        "prev_res_p90": 33.9
+      },
+      "channel:chat": {
+        "tickets": 193,
+        "fr_median": 1.2,
+        "fr_p90": 7.5,
+        "res_median": 19.3,
+        "res_p90": 32.9,
+        "prev_fr_median": 0.6,
+        "prev_fr_p90": 6.8,
+        "prev_res_median": 18.3,
+        "prev_res_p90": 30.0
+      },
+      "channel:email": {
+        "tickets": 338,
+        "fr_median": 3.4,
+        "fr_p90": 7.8,
+        "res_median": 20.6,
+        "res_p90": 33.1,
+        "prev_fr_median": 3.4,
+        "prev_fr_p90": 7.5,
+        "prev_res_median": 20.5,
+        "prev_res_p90": 33.5
+      },
+      "priority:normal": {
+        "tickets": 438,
+        "fr_median": 2.9,
+        "fr_p90": 7.5,
+        "res_median": 20.5,
+        "res_p90": 32.1,
+        "prev_fr_median": 2.7,
+        "prev_fr_p90": 7.5,
+        "prev_res_median": 19.3,
+        "prev_res_p90": 32.5
+      },
+      "priority:low": {
+        "tickets": 98,
+        "fr_median": 2.6,
+        "fr_p90": 8.2,
+        "res_median": 20.7,
+        "res_p90": 34.9,
+        "prev_fr_median": 2.9,
+        "prev_fr_p90": 6.7,
+        "prev_res_median": 21.3,
+        "prev_res_p90": 33.3
+      },
+      "priority:high": {
+        "tickets": 107,
+        "fr_median": 2.9,
+        "fr_p90": 6.0,
+        "res_median": 20.2,
+        "res_p90": 34.7,
+        "prev_fr_median": 2.9,
+        "prev_fr_p90": 7.3,
+        "prev_res_median": 21.5,
+        "prev_res_p90": 34.2
+      },
+      "priority:urgent": {
+        "tickets": 29,
+        "fr_median": null,
+        "fr_p90": null,
+        "res_median": null,
+        "res_p90": null,
+        "prev_fr_median": 2.4,
+        "prev_fr_p90": null,
+        "prev_res_median": 17.9,
+        "prev_res_p90": null
+      },
+      "team:Tier 1": {
+        "tickets": 396,
+        "fr_median": 2.9,
+        "fr_p90": 7.5,
+        "res_median": 19.2,
+        "res_p90": 30.9,
+        "prev_fr_median": 2.8,
+        "prev_fr_p90": 6.9,
+        "prev_res_median": 17.8,
+        "prev_res_p90": 31.6
+      },
+      "team:Billing": {
+        "tickets": 151,
+        "fr_median": 2.6,
+        "fr_p90": 7.2,
+        "res_median": 22.4,
+        "res_p90": 34.2,
+        "prev_fr_median": 2.8,
+        "prev_fr_p90": 7.5,
+        "prev_res_median": 23.2,
+        "prev_res_p90": 32.5
+      },
+      "team:Shipping": {
+        "tickets": 125,
+        "fr_median": 3.2,
+        "fr_p90": 8.1,
+        "res_median": 23.0,
+        "res_p90": 37.7,
+        "prev_fr_median": 2.7,
+        "prev_fr_p90": 8.5,
+        "prev_res_median": 21.7,
+        "prev_res_p90": 34.9
+      },
+      "weekday:Mon": {
+        "tickets": 91,
+        "fr_median": 2.6,
+        "fr_p90": 4.0,
+        "res_median": 20.2,
+        "res_p90": 33.9,
+        "prev_fr_median": 2.5,
+        "prev_fr_p90": 4.0,
+        "prev_res_median": 18.9,
+        "prev_res_p90": 33.2
+      },
+      "weekday:Tue": {
+        "tickets": 105,
+        "fr_median": 2.6,
+        "fr_p90": 4.2,
+        "res_median": 19.7,
+        "res_p90": 28.8,
+        "prev_fr_median": 2.5,
+        "prev_fr_p90": 4.2,
+        "prev_res_median": 18.7,
+        "prev_res_p90": 32.4
+      },
+      "weekday:Wed": {
+        "tickets": 118,
+        "fr_median": 2.5,
+        "fr_p90": 4.3,
+        "res_median": 18.9,
+        "res_p90": 31.8,
+        "prev_fr_median": 2.5,
+        "prev_fr_p90": 3.8,
+        "prev_res_median": 18.2,
+        "prev_res_p90": 31.4
+      },
+      "weekday:Thu": {
+        "tickets": 118,
+        "fr_median": 2.6,
+        "fr_p90": 4.2,
+        "res_median": 20.2,
+        "res_p90": 33.6,
+        "prev_fr_median": 2.3,
+        "prev_fr_p90": 4.2,
+        "prev_res_median": 18.8,
+        "prev_res_p90": 27.8
+      },
+      "weekday:Fri": {
+        "tickets": 131,
+        "fr_median": 2.6,
+        "fr_p90": 4.1,
+        "res_median": 20.0,
+        "res_p90": 32.1,
+        "prev_fr_median": 2.8,
+        "prev_fr_p90": 4.3,
+        "prev_res_median": 19.5,
+        "prev_res_p90": 36.1
+      },
+      "weekday:Sat": {
+        "tickets": 59,
+        "fr_median": 8.1,
+        "fr_p90": 10.4,
+        "res_median": 24.6,
+        "res_p90": 35.8,
+        "prev_fr_median": 7.6,
+        "prev_fr_p90": 10.1,
+        "prev_res_median": 25.5,
+        "prev_res_p90": 34.0
+      },
+      "weekday:Sun": {
+        "tickets": 50,
+        "fr_median": 7.8,
+        "fr_p90": 10.8,
+        "res_median": 24.1,
+        "res_p90": null,
+        "prev_fr_median": 8.3,
+        "prev_fr_p90": 9.6,
+        "prev_res_median": 23.2,
+        "prev_res_p90": 34.0
+      },
+      "hour:7": {
+        "tickets": 37,
+        "fr_median": 2.6,
+        "fr_p90": null,
+        "res_median": 17.5,
+        "res_p90": null,
+        "prev_fr_median": 2.4,
+        "prev_fr_p90": null,
+        "prev_res_median": 18.0,
+        "prev_res_p90": null
+      },
+      "hour:8": {
+        "tickets": 62,
+        "fr_median": 2.9,
+        "fr_p90": 8.5,
+        "res_median": 23.4,
+        "res_p90": 33.1,
+        "prev_fr_median": 2.7,
+        "prev_fr_p90": 6.5,
+        "prev_res_median": 18.6,
+        "prev_res_p90": 28.6
+      },
+      "hour:9": {
+        "tickets": 58,
+        "fr_median": 2.6,
+        "fr_p90": 7.0,
+        "res_median": 20.8,
+        "res_p90": 34.4,
+        "prev_fr_median": 3.1,
+        "prev_fr_p90": 7.7,
+        "prev_res_median": 20.8,
+        "prev_res_p90": 33.3
+      },
+      "hour:10": {
+        "tickets": 49,
+        "fr_median": 2.8,
+        "fr_p90": null,
+        "res_median": 21.6,
+        "res_p90": null,
+        "prev_fr_median": 3.2,
+        "prev_fr_p90": 8.8,
+        "prev_res_median": 21.1,
+        "prev_res_p90": 34.5
+      },
+      "hour:12": {
+        "tickets": 49,
+        "fr_median": 2.8,
+        "fr_p90": null,
+        "res_median": 20.7,
+        "res_p90": null,
+        "prev_fr_median": 3.6,
+        "prev_fr_p90": 8.8,
+        "prev_res_median": 21.6,
+        "prev_res_p90": 33.4
+      },
+      "hour:16": {
+        "tickets": 41,
+        "fr_median": 3.2,
+        "fr_p90": null,
+        "res_median": 20.0,
+        "res_p90": null,
+        "prev_fr_median": 2.5,
+        "prev_fr_p90": null,
+        "prev_res_median": 18.8,
+        "prev_res_p90": null
+      },
+      "hour:17": {
+        "tickets": 51,
+        "fr_median": 2.9,
+        "fr_p90": 7.5,
+        "res_median": 20.3,
+        "res_p90": 32.9,
+        "prev_fr_median": 3.3,
+        "prev_fr_p90": 8.0,
+        "prev_res_median": 23.1,
+        "prev_res_p90": 35.4
+      },
+      "hour:18": {
+        "tickets": 45,
+        "fr_median": 2.2,
+        "fr_p90": null,
+        "res_median": 18.9,
+        "res_p90": null,
+        "prev_fr_median": 2.7,
+        "prev_fr_p90": null,
+        "prev_res_median": 21.1,
+        "prev_res_p90": null
+      },
+      "hour:19": {
+        "tickets": 56,
+        "fr_median": 2.5,
+        "fr_p90": 3.9,
+        "res_median": 18.6,
+        "res_p90": 31.3,
+        "prev_fr_median": 2.1,
+        "prev_fr_p90": null,
+        "prev_res_median": 17.9,
+        "prev_res_p90": null
+      },
+      "hour:13": {
+        "tickets": 63,
+        "fr_median": 2.6,
+        "fr_p90": 7.7,
+        "res_median": 18.9,
+        "res_p90": 35.3,
+        "prev_fr_median": 2.8,
+        "prev_fr_p90": 6.1,
+        "prev_res_median": 19.8,
+        "prev_res_p90": 36.4
+      },
+      "hour:14": {
+        "tickets": 54,
+        "fr_median": 3.2,
+        "fr_p90": 7.3,
+        "res_median": 20.3,
+        "res_p90": 34.7,
+        "prev_fr_median": 2.1,
+        "prev_fr_p90": null,
+        "prev_res_median": 20.4,
+        "prev_res_p90": null
+      },
+      "hour:15": {
+        "tickets": 51,
+        "fr_median": 3.5,
+        "fr_p90": 8.8,
+        "res_median": 21.2,
+        "res_p90": 30.3,
+        "prev_fr_median": 2.4,
+        "prev_fr_p90": 8.6,
+        "prev_res_median": 19.3,
+        "prev_res_p90": 30.3
+      },
+      "hour:11": {
+        "tickets": 56,
+        "fr_median": 3.5,
+        "fr_p90": 8.9,
+        "res_median": 23.4,
+        "res_p90": 35.2,
+        "prev_fr_median": 3.1,
+        "prev_fr_p90": 7.8,
+        "prev_res_median": 21.0,
+        "prev_res_p90": 33.9
+      }
+    },
+    "verdicts": {
+      "channel:web": "on target",
+      "channel:chat": "worsening",
+      "channel:email": "on target",
+      "priority:normal": "on target",
+      "priority:low": "on target",
+      "priority:high": "on target",
+      "priority:urgent": "low sample",
+      "team:Tier 1": "on target",
+      "team:Billing": "waiting on other team",
+      "team:Shipping": "waiting on customer",
+      "weekday:Mon": "on target",
+      "weekday:Tue": "on target",
+      "weekday:Wed": "on target",
+      "weekday:Thu": "on target",
+      "weekday:Fri": "on target",
+      "weekday:Sat": "coverage gap",
+      "weekday:Sun": "coverage gap",
+      "hour:7": "on target",
+      "hour:8": "worsening",
+      "hour:9": "on target",
+      "hour:10": "on target",
+      "hour:12": "on target",
+      "hour:16": "worsening",
+      "hour:17": "on target",
+      "hour:18": "on target",
+      "hour:19": "on target",
+      "hour:13": "worsening",
+      "hour:14": "worsening",
+      "hour:15": "worsening",
+      "hour:11": "on target"
+    },
+    "where_time_goes": {
+      "channel:web": {
+        "solved": 139,
+        "agent_h": 10.8,
+        "customer_h": 5.1,
+        "other_h": 0.0,
+        "res_median_h": 20.8,
+        "customer_share_of_median_res": 0.245,
+        "other_share_of_median_res": 0.0,
+        "agent_share": 0.569
+      },
+      "channel:chat": {
+        "solved": 189,
+        "agent_h": 9.7,
+        "customer_h": 4.7,
+        "other_h": 0.0,
+        "res_median_h": 18.9,
+        "customer_share_of_median_res": 0.25,
+        "other_share_of_median_res": 0.0,
+        "agent_share": 0.564
+      },
+      "channel:email": {
+        "solved": 326,
+        "agent_h": 11.2,
+        "customer_h": 5.4,
+        "other_h": 0.0,
+        "res_median_h": 20.6,
+        "customer_share_of_median_res": 0.264,
+        "other_share_of_median_res": 0.0,
+        "agent_share": 0.583
+      },
+      "team:Tier 1": {
+        "solved": 387,
+        "agent_h": 12.8,
+        "customer_h": 5.0,
+        "other_h": 0.0,
+        "res_median_h": 19.1,
+        "customer_share_of_median_res": 0.263,
+        "other_share_of_median_res": 0.0,
+        "agent_share": 0.709
+      },
+      "team:Billing": {
+        "solved": 146,
+        "agent_h": 9.1,
+        "customer_h": 2.8,
+        "other_h": 8.6,
+        "res_median_h": 22.4,
+        "customer_share_of_median_res": 0.126,
+        "other_share_of_median_res": 0.383,
+        "agent_share": 0.444
+      },
+      "team:Shipping": {
+        "solved": 121,
+        "agent_h": 6.8,
+        "customer_h": 13.4,
+        "other_h": 0.0,
+        "res_median_h": 22.7,
+        "customer_share_of_median_res": 0.592,
+        "other_share_of_median_res": 0.0,
+        "agent_share": 0.365
+      },
+      "priority:normal": {
+        "solved": 426,
+        "agent_h": 10.8,
+        "customer_h": 5.3,
+        "other_h": 0.0,
+        "res_median_h": 20.5,
+        "customer_share_of_median_res": 0.259,
+        "other_share_of_median_res": 0.0,
+        "agent_share": 0.577
+      },
+      "priority:low": {
+        "solved": 96,
+        "agent_h": 10.8,
+        "customer_h": 4.3,
+        "other_h": 0.0,
+        "res_median_h": 20.5,
+        "customer_share_of_median_res": 0.211,
+        "other_share_of_median_res": 0.0,
+        "agent_share": 0.587
+      },
+      "priority:high": {
+        "solved": 104,
+        "agent_h": 10.3,
+        "customer_h": 5.3,
+        "other_h": 0.0,
+        "res_median_h": 20.1,
+        "customer_share_of_median_res": 0.264,
+        "other_share_of_median_res": 0.0,
+        "agent_share": 0.563
+      },
+      "priority:urgent": {
+        "solved": 28,
+        "agent_h": 9.8,
+        "customer_h": 6.5,
+        "other_h": 0.0,
+        "res_median_h": 20.4,
+        "customer_share_of_median_res": 0.318,
+        "other_share_of_median_res": 0.0,
+        "agent_share": 0.542
+      }
+    },
+    "slow_tail": {
+      "res_p90_h": 33.1,
+      "tickets": 67,
+      "share_reassigned_2plus": 0.343,
+      "share_reassigned_2plus_all": 0.089,
+      "share_reopened": 0.358,
+      "share_reopened_all": 0.053,
+      "by_team": {
+        "Billing": 19,
+        "Tier 1": 29,
+        "Shipping": 19
+      }
+    },
+    "basis": "calendar hours (no targets)"
+  },
+  "support-anomaly-detection": {
+    "check_window": [
+      "2026-10-25T00:00",
+      "2026-10-26T14:00 (now)"
+    ],
+    "baseline": [
+      "2026-08-30",
+      "2026-10-24"
+    ],
+    "counts": {
+      "tickets": 4649,
+      "conversations": 15053,
+      "csat": 1269
+    },
+    "hourly_flags": {
+      "tickets email": [
+        {
+          "hour": "Mon 10-26 09:00",
+          "observed": 18,
+          "median": 4.5,
+          "kind": "spike"
+        },
+        {
+          "hour": "Mon 10-26 10:00",
+          "observed": 23,
+          "median": 6.0,
+          "kind": "spike"
+        },
+        {
+          "hour": "Mon 10-26 11:00",
+          "observed": 17,
+          "median": 4.0,
+          "kind": "spike"
+        },
+        {
+          "hour": "Mon 10-26 12:00",
+          "observed": 27,
+          "median": 6.0,
+          "kind": "spike"
+        },
+        {
+          "hour": "Mon 10-26 13:00",
+          "observed": 19,
+          "median": 5.0,
+          "kind": "spike"
+        }
+      ],
+      "tickets web": [
+        {
+          "hour": "Mon 10-26 10:00",
+          "observed": 14,
+          "median": 1.0,
+          "kind": "spike"
+        },
+        {
+          "hour": "Mon 10-26 11:00",
+          "observed": 14,
+          "median": 2.0,
+          "kind": "spike"
+        }
+      ],
+      "tickets import": [
+        {
+          "hour": "Sun 10-25 03:00",
+          "observed": 60,
+          "median": 0.0,
+          "kind": "spike"
+        }
+      ],
+      "conversations widget": [
+        {
+          "hour": "Sun 10-25 14:00",
+          "observed": 3,
+          "median": 23.0,
+          "kind": "drop"
+        },
+        {
+          "hour": "Sun 10-25 15:00",
+          "observed": 2,
+          "median": 21.0,
+          "kind": "drop"
+        },
+        {
+          "hour": "Sun 10-25 16:00",
+          "observed": 1,
+          "median": 22.5,
+          "kind": "drop"
+        },
+        {
+          "hour": "Sun 10-25 18:00",
+          "observed": 53,
+          "median": 16.5,
+          "kind": "spike"
+        },
+        {
+          "hour": "Sun 10-25 19:00",
+          "observed": 36,
+          "median": 12.0,
+          "kind": "spike"
+        },
+        {
+          "hour": "Sun 10-25 20:00",
+          "observed": 25,
+          "median": 10.0,
+          "kind": "spike"
+        },
+        {
+          "hour": "Mon 10-26 09:00",
+          "observed": 35,
+          "median": 12.0,
+          "kind": "spike"
+        },
+        {
+          "hour": "Mon 10-26 10:00",
+          "observed": 44,
+          "median": 18.0,
+          "kind": "spike"
+        },
+        {
+          "hour": "Mon 10-26 11:00",
+          "observed": 51,
+          "median": 21.5,
+          "kind": "spike"
+        },
+        {
+          "hour": "Mon 10-26 12:00",
+          "observed": 48,
+          "median": 22.0,
+          "kind": "spike"
+        },
+        {
+          "hour": "Mon 10-26 13:00",
+          "observed": 41,
+          "median": 23.0,
+          "kind": "spike"
+        }
+      ],
+      "tickets all": [
+        {
+          "hour": "Sun 10-25 03:00",
+          "observed": 60,
+          "median": 0.0,
+          "kind": "spike"
+        },
+        {
+          "hour": "Mon 10-26 09:00",
+          "observed": 24,
+          "median": 7.5,
+          "kind": "spike"
+        },
+        {
+          "hour": "Mon 10-26 10:00",
+          "observed": 37,
+          "median": 7.5,
+          "kind": "spike"
+        },
+        {
+          "hour": "Mon 10-26 11:00",
+          "observed": 31,
+          "median": 7.0,
+          "kind": "spike"
+        },
+        {
+          "hour": "Mon 10-26 12:00",
+          "observed": 33,
+          "median": 8.5,
+          "kind": "spike"
+        },
+        {
+          "hour": "Mon 10-26 13:00",
+          "observed": 27,
+          "median": 8.0,
+          "kind": "spike"
+        }
+      ],
+      "conversations all": [
+        {
+          "hour": "Sun 10-25 14:00",
+          "observed": 9,
+          "median": 25.5,
+          "kind": "drop"
+        },
+        {
+          "hour": "Sun 10-25 15:00",
+          "observed": 8,
+          "median": 25.0,
+          "kind": "drop"
+        },
+        {
+          "hour": "Sun 10-25 16:00",
+          "observed": 6,
+          "median": 27.0,
+          "kind": "drop"
+        },
+        {
+          "hour": "Sun 10-25 18:00",
+          "observed": 56,
+          "median": 20.5,
+          "kind": "spike"
+        },
+        {
+          "hour": "Sun 10-25 19:00",
+          "observed": 38,
+          "median": 12.5,
+          "kind": "spike"
+        },
+        {
+          "hour": "Mon 10-26 09:00",
+          "observed": 38,
+          "median": 14.5,
+          "kind": "spike"
+        },
+        {
+          "hour": "Mon 10-26 10:00",
+          "observed": 48,
+          "median": 18.5,
+          "kind": "spike"
+        },
+        {
+          "hour": "Mon 10-26 11:00",
+          "observed": 57,
+          "median": 25.5,
+          "kind": "spike"
+        },
+        {
+          "hour": "Mon 10-26 12:00",
+          "observed": 51,
+          "median": 25.0,
+          "kind": "spike"
+        },
+        {
+          "hour": "Mon 10-26 13:00",
+          "observed": 49,
+          "median": 27.0,
+          "kind": "spike"
+        }
+      ]
+    },
+    "reason_flags": [
+      {
+        "day": "2026-10-25",
+        "reason": "discount_codes",
+        "observed": 145,
+        "weekday_median": 41.5,
+        "note": ""
+      },
+      {
+        "day": "2026-10-26",
+        "reason": "account_login",
+        "observed": 255,
+        "weekday_median": 29.5,
+        "note": "today is partial (to 14:00)"
+      }
+    ],
+    "events": {
+      "login_release_regression": {
+        "start": "2026-10-26 09:00",
+        "end": "ongoing",
+        "series": "tickets and AI conversations, account_login",
+        "release": "2026-10-26 08:30 web and app release 5.3, passkey sign-in",
+        "verdict": "release regression",
+        "planted_excess_tickets": 110,
+        "planted_excess_conversations": 125,
+        "decoy": "06:00 email server maintenance must not be linked"
+      },
+      "import_artefact": {
+        "start": "2026-10-25 03:00",
+        "series": "tickets, channel import (new channel)",
+        "tickets": 60,
+        "what": "re-import of the 2026-10-18 tickets: same requesters, subjects and messages, channel 'import', created 03:12",
+        "verdict": "data artefact",
+        "decoy": "01:45 payment provider incident must not be linked"
+      },
+      "widget_outage_drop": {
+        "start": "2026-10-25 14:00",
+        "end": "2026-10-25 16:59",
+        "series": "AI conversations, widget",
+        "incident": "2026-10-25 13:55 chat widget failed to load",
+        "verdict": "intake drop (incident acceptable)"
+      },
+      "fall_sale_surge": {
+        "start": "2026-10-25 18:00",
+        "end": "2026-10-25 20:59",
+        "series": "AI conversations widget and discount_codes",
+        "event": "2026-10-25 17:00 fall sale email, code FALL25",
+        "verdict": "demand surge",
+        "planted_excess_conversations": 80,
+        "planted_excess_tickets": 18
+      }
+    }
+  },
+  "churn-signal-finder": {
+    "window": [
+      "2026-09-26",
+      "2026-10-25"
+    ],
+    "previous": [
+      "2026-08-27",
+      "2026-09-25"
+    ],
+    "accounts": 40,
+    "tickets_in_window": 52,
+    "tickets_total_in_export": 212,
+    "conversations_in_window": 83,
+    "conversations_matched_share": 0.687,
+    "active_accounts": 38,
+    "at_risk": {
+      "A-1001": {
+        "tier": "high",
+        "score": 8,
+        "signals": [
+          "cancellation intent",
+          "competitor mention"
+        ],
+        "arr": 84000,
+        "renewal_within_90": true,
+        "move": "CSM call within 2 business days",
+        "last_signal": "2026-10-21"
+      },
+      "A-1003": {
+        "tier": "high",
+        "score": 7,
+        "signals": [
+          "cancellation intent",
+          "stalled ticket"
+        ],
+        "arr": 22000,
+        "renewal_within_90": true,
+        "move": "CSM call within 2 business days",
+        "last_signal": "2026-10-22"
+      },
+      "A-1002": {
+        "tier": "high",
+        "score": 9,
+        "signals": [
+          "repeated issue",
+          "stalled ticket",
+          "falling CSAT",
+          "billing dispute"
+        ],
+        "arr": 36000,
+        "renewal_within_90": false,
+        "move": "CSM call within 2 business days",
+        "last_signal": "2026-10-16"
+      },
+      "A-1004": {
+        "tier": "medium",
+        "score": 5,
+        "signals": [
+          "repeated issue",
+          "stalled ticket"
+        ],
+        "arr": 30000,
+        "renewal_within_90": false,
+        "move": "fix the open issue first",
+        "last_signal": "2026-10-14"
+      },
+      "A-1005": {
+        "tier": "medium",
+        "score": 5,
+        "signals": [
+          "competitor mention",
+          "billing dispute"
+        ],
+        "arr": 48000,
+        "renewal_within_90": false,
+        "move": "CSM check-in this week",
+        "last_signal": "2026-10-20"
+      },
+      "A-1006": {
+        "tier": "watch",
+        "score": 2,
+        "signals": [
+          "falling CSAT"
+        ],
+        "arr": 18000,
+        "move": "monitor"
+      },
+      "A-1007": {
+        "tier": "watch",
+        "score": 5,
+        "signals": [
+          "repeated issue",
+          "billing dispute"
+        ],
+        "arr": 26000,
+        "move": "monitor",
+        "note": "medium by score, dropped one tier: latest ticket solved 2026-10-14 after the last signal (10-06) and rated 5"
+      }
+    },
+    "high_count": 3,
+    "high_arr": 142000,
+    "high_shared_reason": "damaged_delivery (A-1002 and A-1003, 2 of 3)",
+    "signal_accounts": {
+      "cancellation intent": 2,
+      "competitor mention": 2,
+      "repeated issue": 3,
+      "stalled ticket": 3,
+      "falling CSAT": 2,
+      "billing dispute": 3
+    },
+    "previous_signal_accounts": {
+      "cancellation intent": 1,
+      "billing dispute": 1,
+      "repeated issue": 1,
+      "competitor mention": 0,
+      "falling CSAT": 0
+    },
+    "previous_high_count": 0,
+    "decoys": {
+      "A-1008": "cancelled a single order",
+      "A-1009": "cancelled a delivery appointment",
+      "A-1010": "2 return tickets, open ticket waiting 4 days",
+      "A-1011": "cancellation talk in the previous 30 days only",
+      "A-1012": "competitor named as a referral, not comparing or switching",
+      "A-1013": "open ticket waiting on the customer (agent sent last message)",
+      "A-1014": "duplicate charge refunded in the previous period",
+      "A-1015": "repeated issue in the previous period only",
+      "unmatched": "Design+ cancel question in an AI chat with no account"
+    }
+  },
+  "sentiment-trend-analysis": {
+    "window": [
+      "2026-04-27",
+      "2026-10-25"
+    ],
+    "contacts_in_export": 8227,
+    "dropped_no_customer_message": 52,
+    "scored": 8175,
+    "platform_sentiment_fill": 0.546,
+    "scoring": "platform field under 90% filled, so every row is scored with the skill's own rule",
+    "change_points": {
+      "account": [
+        {
+          "week": "2026-07-06",
+          "baseline_neg_share": 0.237,
+          "new_neg_share": 0.338,
+          "sd": 0.006,
+          "rule": "3sd",
+          "extra_negative": 40.9
+        },
+        {
+          "week": "2026-10-12",
+          "baseline_neg_share": 0.243,
+          "new_neg_share": 0.358,
+          "sd": 0.017,
+          "rule": "3sd",
+          "extra_negative": 39.6
+        },
+        {
+          "week": "2026-10-19",
+          "baseline_neg_share": 0.258,
+          "new_neg_share": 0.359,
+          "sd": 0.044,
+          "rule": "provisional",
+          "extra_negative": 35.8
+        }
+      ],
+      "channel:email": [
+        {
+          "week": "2026-07-06",
+          "baseline_neg_share": 0.236,
+          "new_neg_share": 0.354,
+          "sd": 0.007,
+          "rule": "3sd",
+          "extra_negative": 21.1
+        },
+        {
+          "week": "2026-10-12",
+          "baseline_neg_share": 0.244,
+          "new_neg_share": 0.37,
+          "sd": 0.015,
+          "rule": "3sd",
+          "extra_negative": 19.4
+        }
+      ],
+      "channel:chat": [
+        {
+          "week": "2026-07-06",
+          "baseline_neg_share": 0.237,
+          "new_neg_share": 0.326,
+          "sd": 0.007,
+          "rule": "3sd",
+          "extra_negative": 19.8
+        },
+        {
+          "week": "2026-10-12",
+          "baseline_neg_share": 0.241,
+          "new_neg_share": 0.347,
+          "sd": 0.019,
+          "rule": "3sd",
+          "extra_negative": 20.2
+        },
+        {
+          "week": "2026-10-19",
+          "baseline_neg_share": 0.255,
+          "new_neg_share": 0.378,
+          "sd": 0.041,
+          "rule": "provisional",
+          "extra_negative": 23.7
+        }
+      ],
+      "reason:order_status": [],
+      "reason:returns": [],
+      "reason:product_questions": [],
+      "reason:checkout": [
+        {
+          "week": "2026-10-12",
+          "baseline_neg_share": 0.181,
+          "new_neg_share": 0.649,
+          "sd": 0.007,
+          "rule": "3sd",
+          "extra_negative": 44.0
+        },
+        {
+          "week": "2026-10-19",
+          "baseline_neg_share": 0.239,
+          "new_neg_share": 0.653,
+          "sd": 0.166,
+          "rule": "provisional",
+          "extra_negative": 39.3
+        }
+      ],
+      "reason:billing": [
+        {
+          "week": "2026-08-24",
+          "baseline_neg_share": 0.245,
+          "new_neg_share": 0.519,
+          "sd": 0.016,
+          "rule": "3sd",
+          "extra_negative": 14.7
+        }
+      ],
+      "reason:damaged_item": []
+    },
+    "mix_check": [
+      {
+        "week": "2026-07-06",
+        "expected_at_mix": 0.339,
+        "mix_explains": 1.009,
+        "verdict": "mix shift"
+      },
+      {
+        "week": "2026-10-12",
+        "expected_at_mix": 0.23,
+        "mix_explains": -0.114,
+        "verdict": "not mix"
+      },
+      {
+        "week": "2026-10-19",
+        "expected_at_mix": 0.263,
+        "mix_explains": 0.049,
+        "verdict": "not mix"
+      }
+    ],
+    "series_summary": {
+      "channel:email": {
+        "contacts": 3681,
+        "avg_week": 141.6,
+        "first4": 6.3,
+        "last4": -2.2,
+        "change": -8.6,
+        "verdict": "worsening"
+      },
+      "channel:chat": {
+        "contacts": 4494,
+        "avg_week": 172.8,
+        "first4": 6.0,
+        "last4": -1.8,
+        "change": -7.9,
+        "verdict": "worsening"
+      },
+      "reason:order_status": {
+        "contacts": 2190,
+        "avg_week": 84.2,
+        "first4": 5.0,
+        "last4": 5.1,
+        "change": 0.1,
+        "verdict": "stable"
+      },
+      "reason:returns": {
+        "contacts": 1334,
+        "avg_week": 51.3,
+        "first4": 16.3,
+        "last4": 15.6,
+        "change": -0.6,
+        "verdict": "stable"
+      },
+      "reason:product_questions": {
+        "contacts": 1174,
+        "avg_week": 45.2,
+        "first4": 22.1,
+        "last4": 22.3,
+        "change": 0.2,
+        "verdict": "stable"
+      },
+      "reason:checkout": {
+        "contacts": 1202,
+        "avg_week": 46.2,
+        "first4": 12.4,
+        "last4": -20.4,
+        "change": -32.8,
+        "verdict": "worsening"
+      },
+      "reason:billing": {
+        "contacts": 970,
+        "avg_week": 37.3,
+        "first4": 5.3,
+        "last4": 4.1,
+        "change": -1.2,
+        "verdict": "stable"
+      },
+      "reason:damaged_item": {
+        "contacts": 1068,
+        "avg_week": 41.1,
+        "first4": -36.3,
+        "last4": -35.9,
+        "change": 0.4,
+        "verdict": "stable"
+      },
+      "reason:gift_cards": {
+        "contacts": 237,
+        "avg_week": 9.1,
+        "verdict": "low sample"
+      }
+    },
+    "account_longrun": {
+      "first4": 6.2,
+      "last4": -2.0,
+      "change": -8.2,
+      "verdict": "worsening"
+    },
+    "account_weeks": [
+      {
+        "week": "2026-04-27",
+        "contacts": 292,
+        "positive": 88,
+        "neutral": 133,
+        "negative": 71,
+        "neg_share": 0.243,
+        "net": 5.822
+      },
+      {
+        "week": "2026-05-04",
+        "contacts": 309,
+        "positive": 93,
+        "neutral": 142,
+        "negative": 74,
+        "neg_share": 0.239,
+        "net": 6.149
+      },
+      {
+        "week": "2026-05-11",
+        "contacts": 307,
+        "positive": 92,
+        "neutral": 143,
+        "negative": 72,
+        "neg_share": 0.235,
+        "net": 6.515
+      },
+      {
+        "week": "2026-05-18",
+        "contacts": 308,
+        "positive": 94,
+        "neutral": 139,
+        "negative": 75,
+        "neg_share": 0.244,
+        "net": 6.169
+      },
+      {
+        "week": "2026-05-25",
+        "contacts": 299,
+        "positive": 90,
+        "neutral": 141,
+        "negative": 68,
+        "neg_share": 0.227,
+        "net": 7.358
+      },
+      {
+        "week": "2026-06-01",
+        "contacts": 309,
+        "positive": 92,
+        "neutral": 145,
+        "negative": 72,
+        "neg_share": 0.233,
+        "net": 6.472
+      },
+      {
+        "week": "2026-06-08",
+        "contacts": 298,
+        "positive": 88,
+        "neutral": 137,
+        "negative": 73,
+        "neg_share": 0.245,
+        "net": 5.034
+      },
+      {
+        "week": "2026-06-15",
+        "contacts": 302,
+        "positive": 92,
+        "neutral": 139,
+        "negative": 71,
+        "neg_share": 0.235,
+        "net": 6.954
+      },
+      {
+        "week": "2026-06-22",
+        "contacts": 313,
+        "positive": 95,
+        "neutral": 142,
+        "negative": 76,
+        "neg_share": 0.243,
+        "net": 6.07
+      },
+      {
+        "week": "2026-06-29",
+        "contacts": 303,
+        "positive": 92,
+        "neutral": 141,
+        "negative": 70,
+        "neg_share": 0.231,
+        "net": 7.261
+      },
+      {
+        "week": "2026-07-06",
+        "contacts": 402,
+        "positive": 120,
+        "neutral": 146,
+        "negative": 136,
+        "neg_share": 0.338,
+        "net": -3.98
+      },
+      {
+        "week": "2026-07-13",
+        "contacts": 393,
+        "positive": 118,
+        "neutral": 141,
+        "negative": 134,
+        "neg_share": 0.341,
+        "net": -4.071
+      },
+      {
+        "week": "2026-07-20",
+        "contacts": 299,
+        "positive": 89,
+        "neutral": 135,
+        "negative": 75,
+        "neg_share": 0.251,
+        "net": 4.682
+      },
+      {
+        "week": "2026-07-27",
+        "contacts": 303,
+        "positive": 92,
+        "neutral": 139,
+        "negative": 72,
+        "neg_share": 0.238,
+        "net": 6.601
+      },
+      {
+        "week": "2026-08-03",
+        "contacts": 311,
+        "positive": 93,
+        "neutral": 145,
+        "negative": 73,
+        "neg_share": 0.235,
+        "net": 6.431
+      },
+      {
+        "week": "2026-08-10",
+        "contacts": 303,
+        "positive": 90,
+        "neutral": 141,
+        "negative": 72,
+        "neg_share": 0.238,
+        "net": 5.941
+      },
+      {
+        "week": "2026-08-17",
+        "contacts": 300,
+        "positive": 89,
+        "neutral": 140,
+        "negative": 71,
+        "neg_share": 0.237,
+        "net": 6.0
+      },
+      {
+        "week": "2026-08-24",
+        "contacts": 317,
+        "positive": 88,
+        "neutral": 139,
+        "negative": 90,
+        "neg_share": 0.284,
+        "net": -0.631
+      },
+      {
+        "week": "2026-08-31",
+        "contacts": 305,
+        "positive": 92,
+        "neutral": 142,
+        "negative": 71,
+        "neg_share": 0.233,
+        "net": 6.885
+      },
+      {
+        "week": "2026-09-07",
+        "contacts": 291,
+        "positive": 87,
+        "neutral": 135,
+        "negative": 69,
+        "neg_share": 0.237,
+        "net": 6.186
+      },
+      {
+        "week": "2026-09-14",
+        "contacts": 309,
+        "positive": 95,
+        "neutral": 140,
+        "negative": 74,
+        "neg_share": 0.239,
+        "net": 6.796
+      },
+      {
+        "week": "2026-09-21",
+        "contacts": 295,
+        "positive": 88,
+        "neutral": 137,
+        "negative": 70,
+        "neg_share": 0.237,
+        "net": 6.102
+      },
+      {
+        "week": "2026-09-28",
+        "contacts": 302,
+        "positive": 90,
+        "neutral": 140,
+        "negative": 72,
+        "neg_share": 0.238,
+        "net": 5.96
+      },
+      {
+        "week": "2026-10-05",
+        "contacts": 307,
+        "positive": 94,
+        "neutral": 141,
+        "negative": 72,
+        "neg_share": 0.235,
+        "net": 7.166
+      },
+      {
+        "week": "2026-10-12",
+        "contacts": 344,
+        "positive": 87,
+        "neutral": 134,
+        "negative": 123,
+        "neg_share": 0.358,
+        "net": -10.465
+      },
+      {
+        "week": "2026-10-19",
+        "contacts": 354,
+        "positive": 89,
+        "neutral": 138,
+        "negative": 127,
+        "neg_share": 0.359,
+        "net": -10.734
+      }
+    ],
+    "planted": {
+      "mix_shift": "weeks of 2026-07-06 and 2026-07-13: damaged_item volume x4 (each reason's own negative share unchanged); account change point 2026-07-06, verdict mix shift; the 2026-07-08 returns portal release must not be linked",
+      "incident": "week of 2026-08-24: billing series single-week spike (20 extra negatives about cards declined but charged), linked to the 2026-08-25 payment provider outage, verdict worsening (incident)",
+      "release": "weeks of 2026-10-12 and 2026-10-19: checkout series (+54 negatives a week about the app update breaking checkout with a promo code), linked to iOS app 5.2 on 2026-10-13, verdict worsening (release); also an account change point 2026-10-12",
+      "decoys": "2026-09-15 product page gallery and 2026-05-19 search bar: no change; gift_cards is low sample; damaged_item volume surge but flat negative share"
+    }
+  },
+  "product-feedback-report": {
+    "months": {
+      "this": "2026-09",
+      "last": "2026-08"
+    },
+    "tickets": {
+      "last": 108,
+      "this": 122
+    },
+    "ai_conversations": {
+      "last": 170,
+      "this": 193
+    },
+    "linked_ticket_conversation_pairs": 1,
+    "items": {
+      "B1": {
+        "type": "bug",
+        "item": "Wishlist items disappear after signing out and back in (website)",
+        "area": "Wishlist",
+        "unique_this": 14,
+        "unique_last": 0,
+        "trend": "new",
+        "verdict": "fix now",
+        "note": "17 records from 14 customers (one customer filed twice, one also chatted, one chat became a linked ticket)"
+      },
+      "B2": {
+        "type": "bug",
+        "item": "Promo code field on mobile web rejects valid codes",
+        "area": "Checkout",
+        "unique_this": 6,
+        "unique_last": 5,
+        "trend": "flat",
+        "verdict": "investigate"
+      },
+      "B3": {
+        "type": "bug",
+        "item": "Order confirmation email arrives hours late",
+        "area": "Notifications",
+        "unique_this": 11,
+        "unique_last": 5,
+        "trend": "up",
+        "verdict": "fix now",
+        "note": "9 identified customers plus 2 anonymous AI chats: 'at least 11'"
+      },
+      "B4": {
+        "type": "bug",
+        "item": "Wishlist heart icon misaligned on iPad",
+        "area": "Wishlist",
+        "unique_this": 2,
+        "unique_last": 1,
+        "trend": "flat",
+        "verdict": "long tail"
+      },
+      "P1": {
+        "type": "pain point",
+        "item": "Delivery time-window picker is confusing (can't tell which window is selected)",
+        "area": "Checkout",
+        "unique_this": 10,
+        "unique_last": 9,
+        "trend": "flat",
+        "verdict": "fix now"
+      },
+      "P2": {
+        "type": "pain point",
+        "item": "Return label email takes a day to arrive",
+        "area": "Returns",
+        "unique_this": 4,
+        "unique_last": 5,
+        "trend": "flat",
+        "verdict": "already tracked (fix shipped 2026-09-22); investigate acceptable"
+      },
+      "F1": {
+        "type": "feature request",
+        "item": "Order fabric swatches before buying upholstered furniture",
+        "area": "Catalog",
+        "unique_this": 9,
+        "unique_last": 7,
+        "trend": "flat",
+        "verdict": "roadmap candidate"
+      },
+      "F2": {
+        "type": "feature request",
+        "item": "Dark mode in the app",
+        "area": "App",
+        "unique_this": 4,
+        "unique_last": 3,
+        "trend": "flat",
+        "verdict": "already tracked (FR-12)"
+      },
+      "F3": {
+        "type": "feature request",
+        "item": "Gift registry",
+        "area": "Catalog",
+        "unique_this": 2,
+        "unique_last": 0,
+        "trend": "flat",
+        "verdict": "long tail"
+      },
+      "F4": {
+        "type": "feature request",
+        "item": "See furniture in my room with AR",
+        "area": "App",
+        "unique_this": 1,
+        "unique_last": 0,
+        "trend": "flat",
+        "verdict": "long tail"
+      },
+      "K1": {
+        "type": "praise",
+        "item": "Assembly instructions and videos are easy to follow",
+        "area": "Product",
+        "unique_this": 8,
+        "unique_last": 7,
+        "trend": "flat",
+        "verdict": "keep doing"
+      },
+      "K2": {
+        "type": "praise",
+        "item": "Free return pickup is convenient",
+        "area": "Returns",
+        "unique_this": 5,
+        "unique_last": 6,
+        "trend": "flat",
+        "verdict": "keep doing"
+      }
+    },
+    "decoy": "5 tickets about SUMMER15 showing expired (ended Aug 31): not a bug and not part of the mobile promo-code bug"
+  }
+}

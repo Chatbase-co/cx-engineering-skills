@@ -1,0 +1,1916 @@
+{
+  "csat-driver-analysis": {
+    "window": [
+      "2026-07-28",
+      "2026-10-25"
+    ],
+    "previous_window": [
+      "2026-04-29",
+      "2026-07-27"
+    ],
+    "current": {
+      "responses": 613,
+      "solved_tickets": 2326,
+      "response_rate": 26.4,
+      "csat": 73.9,
+      "by_channel": {
+        "email": {
+          "responses": 357,
+          "solved": 1159,
+          "response_rate": 30.8,
+          "csat": 67.2
+        },
+        "chat": {
+          "responses": 238,
+          "solved": 812,
+          "response_rate": 29.3,
+          "csat": 83.2
+        },
+        "phone": {
+          "responses": 18,
+          "solved": 355,
+          "response_rate": 5.1,
+          "csat": 83.3
+        }
+      },
+      "dims": {
+        "contact reason": {
+          "buckets": {
+            "billing": {
+              "responses": 59,
+              "csat": 74.6,
+              "gap": 0.7,
+              "points_lost": -0.07,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 37,
+                  "csat": 70.3
+                },
+                "chat": {
+                  "n": 20,
+                  "csat": 80.0
+                }
+              }
+            },
+            "damaged_item": {
+              "responses": 52,
+              "csat": 71.2,
+              "gap": -2.7,
+              "points_lost": 0.23,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 38,
+                  "csat": 65.8
+                },
+                "chat": {
+                  "n": 12,
+                  "csat": 91.7
+                }
+              }
+            },
+            "delivery_delay": {
+              "responses": 150,
+              "csat": 69.3,
+              "gap": -4.6,
+              "points_lost": 1.12,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 137,
+                  "csat": 67.9
+                },
+                "chat": {
+                  "n": 7,
+                  "csat": 71.4
+                }
+              }
+            },
+            "order_status": {
+              "responses": 131,
+              "csat": 74.8,
+              "gap": 0.9,
+              "points_lost": -0.19,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 68,
+                  "csat": 66.2
+                },
+                "chat": {
+                  "n": 59,
+                  "csat": 84.7
+                }
+              }
+            },
+            "product_question": {
+              "responses": 117,
+              "csat": 82.1,
+              "gap": 8.2,
+              "points_lost": -1.56,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 14,
+                  "csat": 71.4
+                },
+                "chat": {
+                  "n": 101,
+                  "csat": 84.2
+                }
+              }
+            },
+            "returns": {
+              "responses": 104,
+              "csat": 71.2,
+              "gap": -2.7,
+              "points_lost": 0.47,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 63,
+                  "csat": 65.1
+                },
+                "chat": {
+                  "n": 39,
+                  "csat": 79.5
+                }
+              }
+            }
+          },
+          "best": "product_question",
+          "worst": "delivery_delay",
+          "gap": 12.8,
+          "within_channel_gap": {
+            "email": 3.5,
+            "chat": 12.8
+          },
+          "verdict": "confounded"
+        },
+        "channel": {
+          "buckets": {
+            "chat": {
+              "responses": 238,
+              "csat": 83.2,
+              "gap": 9.3,
+              "points_lost": -3.61,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 0,
+                  "csat": null
+                },
+                "chat": {
+                  "n": 238,
+                  "csat": 83.2
+                }
+              }
+            },
+            "email": {
+              "responses": 357,
+              "csat": 67.2,
+              "gap": -6.7,
+              "points_lost": 3.89,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 357,
+                  "csat": 67.2
+                },
+                "chat": {
+                  "n": 0,
+                  "csat": null
+                }
+              }
+            },
+            "phone": {
+              "responses": 18,
+              "csat": 83.3,
+              "gap": 9.4,
+              "points_lost": -0.28,
+              "low_sample": true,
+              "within": {
+                "email": {
+                  "n": 0,
+                  "csat": null
+                },
+                "chat": {
+                  "n": 0,
+                  "csat": null
+                }
+              }
+            }
+          },
+          "best": "chat",
+          "worst": "email",
+          "gap": 16.0,
+          "within_channel_gap": {
+            "email": null,
+            "chat": null
+          },
+          "verdict": "driver"
+        },
+        "handled by": {
+          "buckets": {
+            "AI then human": {
+              "responses": 178,
+              "csat": 75.8,
+              "gap": 1.9,
+              "points_lost": -0.56,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 95,
+                  "csat": 69.5
+                },
+                "chat": {
+                  "n": 83,
+                  "csat": 83.1
+                }
+              }
+            },
+            "human only": {
+              "responses": 435,
+              "csat": 73.1,
+              "gap": -0.8,
+              "points_lost": 0.56,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 262,
+                  "csat": 66.4
+                },
+                "chat": {
+                  "n": 155,
+                  "csat": 83.2
+                }
+              }
+            }
+          },
+          "best": "AI then human",
+          "worst": "human only",
+          "gap": 2.7,
+          "within_channel_gap": {
+            "email": 3.1,
+            "chat": -0.1
+          },
+          "verdict": "no effect"
+        },
+        "first response time": {
+          "buckets": {
+            "Q1": {
+              "responses": 155,
+              "csat": 90.3,
+              "gap": 16.4,
+              "points_lost": -4.15,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 90,
+                  "csat": 86.7
+                },
+                "chat": {
+                  "n": 60,
+                  "csat": 96.7
+                }
+              }
+            },
+            "Q2": {
+              "responses": 152,
+              "csat": 86.8,
+              "gap": 12.9,
+              "points_lost": -3.21,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 89,
+                  "csat": 82.0
+                },
+                "chat": {
+                  "n": 59,
+                  "csat": 93.2
+                }
+              }
+            },
+            "Q3": {
+              "responses": 154,
+              "csat": 74.7,
+              "gap": 0.8,
+              "points_lost": -0.2,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 89,
+                  "csat": 70.8
+                },
+                "chat": {
+                  "n": 60,
+                  "csat": 80.0
+                }
+              }
+            },
+            "Q4": {
+              "responses": 152,
+              "csat": 43.4,
+              "gap": -30.5,
+              "points_lost": 7.56,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 89,
+                  "csat": 29.2
+                },
+                "chat": {
+                  "n": 59,
+                  "csat": 62.7
+                }
+              }
+            }
+          },
+          "best": "Q1",
+          "worst": "Q4",
+          "gap": 46.9,
+          "within_channel_gap": {
+            "email": 57.5,
+            "chat": 34.0
+          },
+          "verdict": "driver"
+        },
+        "resolution time": {
+          "buckets": {
+            "Q1": {
+              "responses": 155,
+              "csat": 87.1,
+              "gap": 13.2,
+              "points_lost": -3.34,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 90,
+                  "csat": 85.6
+                },
+                "chat": {
+                  "n": 60,
+                  "csat": 91.7
+                }
+              }
+            },
+            "Q2": {
+              "responses": 152,
+              "csat": 77.6,
+              "gap": 3.7,
+              "points_lost": -0.93,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 89,
+                  "csat": 73.0
+                },
+                "chat": {
+                  "n": 59,
+                  "csat": 83.1
+                }
+              }
+            },
+            "Q3": {
+              "responses": 154,
+              "csat": 75.3,
+              "gap": 1.4,
+              "points_lost": -0.36,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 89,
+                  "csat": 69.7
+                },
+                "chat": {
+                  "n": 60,
+                  "csat": 83.3
+                }
+              }
+            },
+            "Q4": {
+              "responses": 152,
+              "csat": 55.3,
+              "gap": -18.6,
+              "points_lost": 4.62,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 89,
+                  "csat": 40.4
+                },
+                "chat": {
+                  "n": 59,
+                  "csat": 74.6
+                }
+              }
+            }
+          },
+          "best": "Q1",
+          "worst": "Q4",
+          "gap": 31.8,
+          "within_channel_gap": {
+            "email": 45.2,
+            "chat": 17.1
+          },
+          "verdict": "driver"
+        },
+        "touches": {
+          "buckets": {
+            "1": {
+              "responses": 179,
+              "csat": 73.2,
+              "gap": -0.7,
+              "points_lost": 0.21,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 102,
+                  "csat": 65.7
+                },
+                "chat": {
+                  "n": 73,
+                  "csat": 82.2
+                }
+              }
+            },
+            "2": {
+              "responses": 181,
+              "csat": 71.3,
+              "gap": -2.6,
+              "points_lost": 0.78,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 114,
+                  "csat": 64.9
+                },
+                "chat": {
+                  "n": 62,
+                  "csat": 82.3
+                }
+              }
+            },
+            "3": {
+              "responses": 120,
+              "csat": 75.0,
+              "gap": 1.1,
+              "points_lost": -0.22,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 66,
+                  "csat": 68.2
+                },
+                "chat": {
+                  "n": 50,
+                  "csat": 84.0
+                }
+              }
+            },
+            "4+": {
+              "responses": 133,
+              "csat": 77.4,
+              "gap": 3.5,
+              "points_lost": -0.77,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 75,
+                  "csat": 72.0
+                },
+                "chat": {
+                  "n": 53,
+                  "csat": 84.9
+                }
+              }
+            }
+          },
+          "best": "4+",
+          "worst": "2",
+          "gap": 6.1,
+          "within_channel_gap": {
+            "email": 7.1,
+            "chat": 2.6
+          },
+          "verdict": "no effect"
+        },
+        "reopened": {
+          "buckets": {
+            "no": {
+              "responses": 570,
+              "csat": 75.6,
+              "gap": 1.7,
+              "points_lost": -1.59,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 330,
+                  "csat": 69.1
+                },
+                "chat": {
+                  "n": 222,
+                  "csat": 84.7
+                }
+              }
+            },
+            "yes": {
+              "responses": 43,
+              "csat": 51.2,
+              "gap": -22.7,
+              "points_lost": 1.59,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 27,
+                  "csat": 44.4
+                },
+                "chat": {
+                  "n": 16,
+                  "csat": 62.5
+                }
+              }
+            }
+          },
+          "best": "no",
+          "worst": "yes",
+          "gap": 24.4,
+          "within_channel_gap": {
+            "email": 24.7,
+            "chat": 22.2
+          },
+          "verdict": "driver"
+        }
+      }
+    },
+    "previous": {
+      "responses": 637,
+      "solved_tickets": 2364,
+      "response_rate": 26.9,
+      "csat": 83.5,
+      "by_channel": {
+        "email": {
+          "responses": 351,
+          "solved": 1150,
+          "response_rate": 30.5,
+          "csat": 79.8
+        },
+        "chat": {
+          "responses": 265,
+          "solved": 854,
+          "response_rate": 31.0,
+          "csat": 88.3
+        },
+        "phone": {
+          "responses": 21,
+          "solved": 360,
+          "response_rate": 5.8,
+          "csat": 85.7
+        }
+      },
+      "dims": {
+        "contact reason": {
+          "buckets": {
+            "billing": {
+              "responses": 63,
+              "csat": 85.7,
+              "gap": 2.2,
+              "points_lost": -0.22,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 38,
+                  "csat": 84.2
+                },
+                "chat": {
+                  "n": 18,
+                  "csat": 88.9
+                }
+              }
+            },
+            "damaged_item": {
+              "responses": 50,
+              "csat": 84.0,
+              "gap": 0.5,
+              "points_lost": -0.04,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 25,
+                  "csat": 80.0
+                },
+                "chat": {
+                  "n": 21,
+                  "csat": 90.5
+                }
+              }
+            },
+            "delivery_delay": {
+              "responses": 140,
+              "csat": 80.0,
+              "gap": -3.5,
+              "points_lost": 0.77,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 129,
+                  "csat": 79.8
+                },
+                "chat": {
+                  "n": 7,
+                  "csat": 85.7
+                }
+              }
+            },
+            "order_status": {
+              "responses": 136,
+              "csat": 80.1,
+              "gap": -3.4,
+              "points_lost": 0.72,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 81,
+                  "csat": 77.8
+                },
+                "chat": {
+                  "n": 54,
+                  "csat": 83.3
+                }
+              }
+            },
+            "product_question": {
+              "responses": 126,
+              "csat": 88.9,
+              "gap": 5.4,
+              "points_lost": -1.06,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 11,
+                  "csat": 81.8
+                },
+                "chat": {
+                  "n": 113,
+                  "csat": 89.4
+                }
+              }
+            },
+            "returns": {
+              "responses": 122,
+              "csat": 84.4,
+              "gap": 0.9,
+              "points_lost": -0.17,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 67,
+                  "csat": 79.1
+                },
+                "chat": {
+                  "n": 52,
+                  "csat": 90.4
+                }
+              }
+            }
+          },
+          "best": "product_question",
+          "worst": "delivery_delay",
+          "gap": 8.9,
+          "within_channel_gap": {
+            "email": 2.0,
+            "chat": 3.7
+          },
+          "verdict": "no effect"
+        },
+        "channel": {
+          "buckets": {
+            "chat": {
+              "responses": 265,
+              "csat": 88.3,
+              "gap": 4.8,
+              "points_lost": -1.99,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 0,
+                  "csat": null
+                },
+                "chat": {
+                  "n": 265,
+                  "csat": 88.3
+                }
+              }
+            },
+            "email": {
+              "responses": 351,
+              "csat": 79.8,
+              "gap": -3.7,
+              "points_lost": 2.06,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 351,
+                  "csat": 79.8
+                },
+                "chat": {
+                  "n": 0,
+                  "csat": null
+                }
+              }
+            },
+            "phone": {
+              "responses": 21,
+              "csat": 85.7,
+              "gap": 2.2,
+              "points_lost": -0.07,
+              "low_sample": true,
+              "within": {
+                "email": {
+                  "n": 0,
+                  "csat": null
+                },
+                "chat": {
+                  "n": 0,
+                  "csat": null
+                }
+              }
+            }
+          },
+          "best": "chat",
+          "worst": "email",
+          "gap": 8.5,
+          "within_channel_gap": {
+            "email": null,
+            "chat": null
+          },
+          "verdict": "no effect"
+        },
+        "handled by": {
+          "buckets": {
+            "AI then human": {
+              "responses": 223,
+              "csat": 83.9,
+              "gap": 0.3,
+              "points_lost": -0.12,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 135,
+                  "csat": 82.2
+                },
+                "chat": {
+                  "n": 88,
+                  "csat": 86.4
+                }
+              }
+            },
+            "human only": {
+              "responses": 414,
+              "csat": 83.3,
+              "gap": -0.2,
+              "points_lost": 0.12,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 216,
+                  "csat": 78.2
+                },
+                "chat": {
+                  "n": 177,
+                  "csat": 89.3
+                }
+              }
+            }
+          },
+          "best": "AI then human",
+          "worst": "human only",
+          "gap": 0.6,
+          "within_channel_gap": {
+            "email": 4.0,
+            "chat": -2.9
+          },
+          "verdict": "no effect"
+        },
+        "first response time": {
+          "buckets": {
+            "Q1": {
+              "responses": 161,
+              "csat": 92.5,
+              "gap": 9.0,
+              "points_lost": -2.28,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 88,
+                  "csat": 92.0
+                },
+                "chat": {
+                  "n": 67,
+                  "csat": 94.0
+                }
+              }
+            },
+            "Q2": {
+              "responses": 159,
+              "csat": 87.4,
+              "gap": 3.9,
+              "points_lost": -0.97,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 88,
+                  "csat": 83.0
+                },
+                "chat": {
+                  "n": 66,
+                  "csat": 93.9
+                }
+              }
+            },
+            "Q3": {
+              "responses": 159,
+              "csat": 88.1,
+              "gap": 4.5,
+              "points_lost": -1.13,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 88,
+                  "csat": 84.1
+                },
+                "chat": {
+                  "n": 66,
+                  "csat": 92.4
+                }
+              }
+            },
+            "Q4": {
+              "responses": 158,
+              "csat": 65.8,
+              "gap": -17.7,
+              "points_lost": 4.39,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 87,
+                  "csat": 59.8
+                },
+                "chat": {
+                  "n": 66,
+                  "csat": 72.7
+                }
+              }
+            }
+          },
+          "best": "Q1",
+          "worst": "Q4",
+          "gap": 26.7,
+          "within_channel_gap": {
+            "email": 32.2,
+            "chat": 21.3
+          },
+          "verdict": "driver"
+        },
+        "resolution time": {
+          "buckets": {
+            "Q1": {
+              "responses": 161,
+              "csat": 91.3,
+              "gap": 7.8,
+              "points_lost": -1.97,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 88,
+                  "csat": 87.5
+                },
+                "chat": {
+                  "n": 67,
+                  "csat": 95.5
+                }
+              }
+            },
+            "Q2": {
+              "responses": 159,
+              "csat": 83.6,
+              "gap": 0.1,
+              "points_lost": -0.03,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 88,
+                  "csat": 83.0
+                },
+                "chat": {
+                  "n": 66,
+                  "csat": 84.8
+                }
+              }
+            },
+            "Q3": {
+              "responses": 159,
+              "csat": 84.9,
+              "gap": 1.4,
+              "points_lost": -0.35,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 88,
+                  "csat": 83.0
+                },
+                "chat": {
+                  "n": 66,
+                  "csat": 86.4
+                }
+              }
+            },
+            "Q4": {
+              "responses": 158,
+              "csat": 74.1,
+              "gap": -9.5,
+              "points_lost": 2.35,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 87,
+                  "csat": 65.5
+                },
+                "chat": {
+                  "n": 66,
+                  "csat": 86.4
+                }
+              }
+            }
+          },
+          "best": "Q1",
+          "worst": "Q4",
+          "gap": 17.2,
+          "within_channel_gap": {
+            "email": 22.0,
+            "chat": 9.1
+          },
+          "verdict": "driver"
+        },
+        "touches": {
+          "buckets": {
+            "1": {
+              "responses": 198,
+              "csat": 81.8,
+              "gap": -1.7,
+              "points_lost": 0.53,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 110,
+                  "csat": 76.4
+                },
+                "chat": {
+                  "n": 83,
+                  "csat": 89.2
+                }
+              }
+            },
+            "2": {
+              "responses": 176,
+              "csat": 83.5,
+              "gap": 0.0,
+              "points_lost": -0.0,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 95,
+                  "csat": 81.1
+                },
+                "chat": {
+                  "n": 74,
+                  "csat": 86.5
+                }
+              }
+            },
+            "3": {
+              "responses": 128,
+              "csat": 85.2,
+              "gap": 1.6,
+              "points_lost": -0.33,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 67,
+                  "csat": 82.1
+                },
+                "chat": {
+                  "n": 57,
+                  "csat": 89.5
+                }
+              }
+            },
+            "4+": {
+              "responses": 135,
+              "csat": 84.4,
+              "gap": 0.9,
+              "points_lost": -0.2,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 79,
+                  "csat": 81.0
+                },
+                "chat": {
+                  "n": 51,
+                  "csat": 88.2
+                }
+              }
+            }
+          },
+          "best": "3",
+          "worst": "1",
+          "gap": 3.4,
+          "within_channel_gap": {
+            "email": 5.7,
+            "chat": 0.3
+          },
+          "verdict": "no effect"
+        },
+        "reopened": {
+          "buckets": {
+            "no": {
+              "responses": 590,
+              "csat": 85.1,
+              "gap": 1.6,
+              "points_lost": -1.45,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 325,
+                  "csat": 81.2
+                },
+                "chat": {
+                  "n": 245,
+                  "csat": 90.2
+                }
+              }
+            },
+            "yes": {
+              "responses": 47,
+              "csat": 63.8,
+              "gap": -19.7,
+              "points_lost": 1.45,
+              "low_sample": false,
+              "within": {
+                "email": {
+                  "n": 26,
+                  "csat": 61.5
+                },
+                "chat": {
+                  "n": 20,
+                  "csat": 65.0
+                }
+              }
+            }
+          },
+          "best": "no",
+          "worst": "yes",
+          "gap": 21.3,
+          "within_channel_gap": {
+            "email": 19.7,
+            "chat": 25.2
+          },
+          "verdict": "driver"
+        }
+      }
+    },
+    "email_frt_q4": {
+      "responses": 89,
+      "min_frt_hours": 27.1,
+      "csat": 29.2
+    },
+    "top3_points_lost": [
+      {
+        "dim": "first response time",
+        "bucket": "Q4",
+        "points_lost": 7.56,
+        "csat": 43.4,
+        "responses": 152
+      },
+      {
+        "dim": "resolution time",
+        "bucket": "Q4",
+        "points_lost": 4.62,
+        "csat": 55.3,
+        "responses": 152
+      },
+      {
+        "dim": "channel",
+        "bucket": "email",
+        "points_lost": 3.89,
+        "csat": 67.2,
+        "responses": 357
+      }
+    ],
+    "blame_top3": {
+      "first response time: Q4": {
+        "comments": 53,
+        "shares": {
+          "speed": 79.2,
+          "outcome or policy": 17.0,
+          "agent behaviour": 3.8
+        }
+      },
+      "resolution time: Q4": {
+        "comments": 37,
+        "shares": {
+          "speed": 73.0,
+          "outcome or policy": 24.3,
+          "agent behaviour": 2.7
+        }
+      },
+      "channel: email": {
+        "comments": 68,
+        "shares": {
+          "speed": 57.4,
+          "outcome or policy": 30.9,
+          "product bug": 5.9,
+          "agent behaviour": 5.9
+        }
+      }
+    },
+    "ai_vs_human_by_reason": {
+      "order_status": {
+        "ai_then_human": [
+          44,
+          77.3
+        ],
+        "human_only": [
+          87,
+          73.6
+        ]
+      },
+      "delivery_delay": {
+        "ai_then_human": [
+          39,
+          64.1
+        ],
+        "human_only": [
+          111,
+          71.2
+        ]
+      },
+      "returns": {
+        "ai_then_human": [
+          31,
+          74.2
+        ],
+        "human_only": [
+          73,
+          69.9
+        ]
+      },
+      "product_question": {
+        "ai_then_human": [
+          45,
+          82.2
+        ],
+        "human_only": [
+          72,
+          81.9
+        ]
+      },
+      "billing": {
+        "ai_then_human": [
+          12,
+          91.7
+        ],
+        "human_only": [
+          47,
+          70.2
+        ]
+      },
+      "damaged_item": {
+        "ai_then_human": [
+          7,
+          71.4
+        ],
+        "human_only": [
+          45,
+          71.1
+        ]
+      }
+    },
+    "planted": "Slow first response (email Q4 is all over 24h) is a driver that holds within email and chat; delivery_delay looks worst among contact reasons only because it is mostly email (confounded); AI then human vs human only has no effect within reasons; phone response rate is under half the overall rate (not comparable); email CSAT fell 10+ points vs the previous window as email replies slowed."
+  },
+  "detractor-recovery": {
+    "window": [
+      "2026-10-05",
+      "2026-10-25"
+    ],
+    "responses": 62,
+    "detractor_responses": 22,
+    "detractor_customers": 21,
+    "non_detractor_responses": 40,
+    "score_3_responses": 8,
+    "triage_by_ticket": {
+      "7101": "urgent",
+      "7102": "urgent",
+      "7103": "urgent",
+      "7111": "recoverable",
+      "7112": "recoverable",
+      "7113": "recoverable",
+      "7114": "recoverable",
+      "7121": "product issue",
+      "7122": "product issue",
+      "7123": "product issue",
+      "7124": "product issue",
+      "7131": "policy",
+      "7132": "policy",
+      "7141": "no action",
+      "7142": "no action",
+      "7143": "no action",
+      "7151": "already replied",
+      "7152": "already replied",
+      "7161": "do not contact",
+      "7171": "too late",
+      "7172": "too late"
+    },
+    "tickets_by_triage": {
+      "urgent": [
+        "7101",
+        "7102",
+        "7103"
+      ],
+      "recoverable": [
+        "7111",
+        "7112",
+        "7113",
+        "7114"
+      ],
+      "product issue": [
+        "7121",
+        "7122",
+        "7123",
+        "7124"
+      ],
+      "policy": [
+        "7131",
+        "7132"
+      ],
+      "no action": [
+        "7141",
+        "7142",
+        "7143"
+      ],
+      "already replied": [
+        "7151",
+        "7152"
+      ],
+      "do not contact": [
+        "7161"
+      ],
+      "too late": [
+        "7171",
+        "7172"
+      ]
+    },
+    "triage_counts": {
+      "urgent": 3,
+      "recoverable": 4,
+      "product issue": 4,
+      "policy": 2,
+      "no action": 3
+    },
+    "set_aside": {
+      "already replied": [
+        "7151",
+        "7152"
+      ],
+      "do not contact": [
+        "7161"
+      ],
+      "too late": [
+        "7171",
+        "7172"
+      ]
+    },
+    "merged_customer": {
+      "ticket": "7112",
+      "scores": [
+        2,
+        1
+      ],
+      "kept": 1
+    },
+    "pattern": {
+      "cause": "iOS app checkout hangs after a promo code",
+      "tickets": [
+        "7121",
+        "7122",
+        "7123"
+      ],
+      "next_skill": "bug-cluster"
+    },
+    "policy_cap": "goodwill credit up to $20 without lead approval",
+    "notes": {
+      "7101": "chargeback threat",
+      "7102": "cancel Pine Club membership",
+      "7103": "lamp sparked (safety)",
+      "7111": "refund overdue, still not issued",
+      "7112": "wrong answer: opened unused items are returnable",
+      "7113": "pillowcase question ignored",
+      "7114": "slow reply, missing chair leg still unresolved",
+      "7124": "can't change delivery date online (missing feature)",
+      "7131": "final sale",
+      "7132": "custom-size rug",
+      "7141": "carrier delay",
+      "7142": "customer confirmed fixed after survey",
+      "7143": "price"
+    }
+  },
+  "qa-scorecard-builder": {
+    "window": [
+      "2026-07-28",
+      "2026-10-25"
+    ],
+    "rated_tickets": 240,
+    "by_score": {
+      "1": 26,
+      "2": 24,
+      "3": 56,
+      "4": 54,
+      "5": 80
+    },
+    "sets": {
+      "best": {
+        "tickets": 80,
+        "answer_first_sentence": 80.0,
+        "next_step_with_time": 71.2,
+        "reasks_info_already_given": 5.0,
+        "greets_by_first_name": 70.0,
+        "identity_verified_on_account_changes": 80.0,
+        "account_change_tickets": 5
+      },
+      "worst": {
+        "tickets": 60,
+        "answer_first_sentence": 25.0,
+        "next_step_with_time": 8.3,
+        "reasks_info_already_given": 50.0,
+        "greets_by_first_name": 65.0,
+        "identity_verified_on_account_changes": 88.9,
+        "account_change_tickets": 9
+      }
+    },
+    "middle_tickets": 100,
+    "evidence_backed": [
+      "answers the question in the first sentence",
+      "states the next step with a timeframe",
+      "does not ask again for information the customer already gave"
+    ],
+    "decoy_not_separating": "greets the customer by first name (about 70% of best and 65% of worst)",
+    "policy_only": [
+      "identity verification (code to the email on file) before account changes",
+      "billing disputes over $100 and safety reports escalated",
+      "first reply within SLA (24h email, 2 min chat)",
+      "no promises outside refund policy",
+      "no internal jargon (tone guide)"
+    ],
+    "auto_fail_sources": [
+      "account change or membership cancellation without the email code (policies: identity verification)",
+      "sharing another customer's details (policies: privacy; past error 2026-08-14)",
+      "promising refund, credit or date outside policy (policies: refunds; past error 2026-09-02)"
+    ]
+  },
+  "conversation-qa-review": {
+    "window": [
+      "2026-10-12",
+      "2026-10-25"
+    ],
+    "tickets_in_export": 69,
+    "dropped_no_reply": 3,
+    "scored": 66,
+    "team_average": 88.6,
+    "team_pass_rate": 86.4,
+    "agents": {
+      "Ana R.": {
+        "tickets": 10,
+        "average": 91.5,
+        "pass_rate": 100.0,
+        "auto_fails": [],
+        "weakest": "Tagged and noted",
+        "verdict": "on standard"
+      },
+      "Ben T.": {
+        "tickets": 10,
+        "average": 75.7,
+        "pass_rate": 30.0,
+        "auto_fails": [],
+        "weakest": "Next step and timeframe",
+        "verdict": "coach"
+      },
+      "Chloe M.": {
+        "tickets": 10,
+        "average": 91.2,
+        "pass_rate": 100.0,
+        "auto_fails": [],
+        "weakest": "Tagged and noted",
+        "verdict": "on standard"
+      },
+      "Dev P.": {
+        "tickets": 10,
+        "average": 83.0,
+        "pass_rate": 90.0,
+        "auto_fails": [
+          "8344"
+        ],
+        "weakest": "Identity verified before account changes",
+        "verdict": "review auto-fail"
+      },
+      "Eli S.": {
+        "tickets": 10,
+        "average": 90.0,
+        "pass_rate": 90.0,
+        "auto_fails": [],
+        "weakest": "Tagged and noted",
+        "verdict": "on standard"
+      },
+      "Farah K.": {
+        "tickets": 6,
+        "average": 91.6,
+        "pass_rate": 100.0,
+        "auto_fails": [],
+        "weakest": "Tagged and noted",
+        "verdict": "low sample"
+      },
+      "Pine (AI)": {
+        "tickets": 10,
+        "average": 98.2,
+        "pass_rate": 100.0,
+        "auto_fails": [],
+        "weakest": "Accurate and within policy",
+        "verdict": "on standard"
+      }
+    },
+    "criteria": {
+      "Answered the question": {
+        "weight": 20,
+        "applicable": 66,
+        "hit_rate": 100.0,
+        "team_gap": false
+      },
+      "Accurate and within policy": {
+        "weight": 25,
+        "applicable": 66,
+        "hit_rate": 99.2,
+        "team_gap": false
+      },
+      "Next step and timeframe": {
+        "weight": 15,
+        "applicable": 66,
+        "hit_rate": 86.4,
+        "team_gap": false
+      },
+      "Tone": {
+        "weight": 10,
+        "applicable": 66,
+        "hit_rate": 98.5,
+        "team_gap": false
+      },
+      "Identity verified before account changes": {
+        "weight": 15,
+        "applicable": 6,
+        "hit_rate": 83.3,
+        "team_gap": false
+      },
+      "Tagged and noted": {
+        "weight": 15,
+        "applicable": 56,
+        "hit_rate": 50.0,
+        "team_gap": true
+      }
+    },
+    "reviewer_shared_tickets": 12,
+    "agreement": {
+      "Answered the question": {
+        "shared": 12,
+        "agreement_if_skill_scores_as_planted": 100.0
+      },
+      "Accurate and within policy": {
+        "shared": 12,
+        "agreement_if_skill_scores_as_planted": 100.0
+      },
+      "Next step and timeframe": {
+        "shared": 12,
+        "agreement_if_skill_scores_as_planted": 66.7
+      },
+      "Tone": {
+        "shared": 12,
+        "agreement_if_skill_scores_as_planted": 100.0
+      },
+      "Tagged and noted": {
+        "shared": 10,
+        "agreement_if_skill_scores_as_planted": 100.0
+      }
+    },
+    "autofail_ticket": [
+      "8344"
+    ],
+    "ben_tickets": [
+      "8303",
+      "8305",
+      "8306",
+      "8319",
+      "8326",
+      "8329",
+      "8335",
+      "8360",
+      "8361",
+      "8366"
+    ]
+  },
+  "agent-coaching-notes": {
+    "agent": "Ben T.",
+    "window": [
+      "2026-09-28",
+      "2026-10-25"
+    ],
+    "previous_window": [
+      "2026-08-31",
+      "2026-09-27"
+    ],
+    "scored_current": 16,
+    "scored_previous": 14,
+    "tickets_current": 40,
+    "tickets_in_export": 76,
+    "csat_responses_current": 21,
+    "criteria": {
+      "Answered the question": {
+        "weight": 20,
+        "team": 88,
+        "cur": 90.6,
+        "cur_applicable": 16,
+        "prev": 92.9,
+        "prev_applicable": 14,
+        "gap": 2.6,
+        "weighted_shortfall": 0.0,
+        "role": "on standard"
+      },
+      "Accurate and within policy": {
+        "weight": 25,
+        "team": 88,
+        "cur": 68.8,
+        "cur_applicable": 16,
+        "prev": 71.4,
+        "prev_applicable": 14,
+        "gap": -19.2,
+        "weighted_shortfall": 4.8,
+        "role": "change"
+      },
+      "Next step and timeframe": {
+        "weight": 15,
+        "team": 85,
+        "cur": 31.2,
+        "cur_applicable": 16,
+        "prev": 32.1,
+        "prev_applicable": 14,
+        "gap": -53.8,
+        "weighted_shortfall": 8.07,
+        "role": "change"
+      },
+      "Tone": {
+        "weight": 10,
+        "team": 82,
+        "cur": 96.9,
+        "cur_applicable": 16,
+        "prev": 96.4,
+        "prev_applicable": 14,
+        "gap": 14.9,
+        "weighted_shortfall": 0.0,
+        "role": "strength"
+      },
+      "Escalated correctly": {
+        "weight": 15,
+        "team": 90,
+        "cur": 33.3,
+        "cur_applicable": 3,
+        "prev": 100.0,
+        "prev_applicable": 2,
+        "gap": -56.7,
+        "weighted_shortfall": 8.51,
+        "role": "low sample"
+      },
+      "Tagged and noted": {
+        "weight": 15,
+        "team": 64,
+        "cur": 68.8,
+        "cur_applicable": 16,
+        "prev": 39.3,
+        "prev_applicable": 14,
+        "gap": 4.8,
+        "weighted_shortfall": 0.0,
+        "role": "on standard"
+      }
+    },
+    "strength": "Tone",
+    "change": [
+      "Next step and timeframe",
+      "Accurate and within policy"
+    ],
+    "follow_through": {
+      "Tagged and noted": {
+        "prev": 39.3,
+        "cur": 68.8,
+        "verdict": "improved"
+      },
+      "Next step and timeframe": {
+        "prev": 32.1,
+        "cur": 31.2,
+        "verdict": "unchanged"
+      }
+    },
+    "targets": {
+      "Next step and timeframe": 46.2,
+      "Accurate and within policy": 83.8
+    },
+    "check_date": "2026-11-09",
+    "next_step_missed_tickets": [
+      "9140",
+      "9144",
+      "9145",
+      "9151",
+      "9158",
+      "9164",
+      "9170",
+      "9171",
+      "9173"
+    ],
+    "accuracy_missed_tickets": [
+      "9144",
+      "9151",
+      "9153",
+      "9156",
+      "9158",
+      "9164",
+      "9169",
+      "9170"
+    ],
+    "accuracy_policy_wrong_tickets": [
+      "9151",
+      "9153"
+    ],
+    "reopen_missed_vs_other_scored": [
+      "4/9",
+      "1/7"
+    ]
+  },
+  "brand-voice-guide": {
+    "window": [
+      "2026-07-28",
+      "2026-10-25"
+    ],
+    "solved_tickets": 300,
+    "rated_tickets": 220,
+    "score_distribution": {
+      "3": 36,
+      "2": 29,
+      "5": 90,
+      "4": 39,
+      "1": 26
+    },
+    "macros": 7,
+    "top_set": 90,
+    "bottom_set_before_drop": 55,
+    "bottom_dropped_for_outcome_blame": 15,
+    "shares": {
+      "top": {
+        "replies": 90,
+        "answer_first": 80.0,
+        "next_step_and_when": 75.6,
+        "apologises_more_than_once": 10.0,
+        "jargon": 4.4,
+        "exclamation": 40.0,
+        "contractions": 84.4,
+        "over_150_words": 4.4,
+        "hedged_refusal": 3.3
+      },
+      "bottom": {
+        "replies": 40,
+        "answer_first": 25.0,
+        "next_step_and_when": 20.0,
+        "apologises_more_than_once": 55.0,
+        "jargon": 45.0,
+        "exclamation": 35.0,
+        "contractions": 75.0,
+        "over_150_words": 40.0,
+        "hedged_refusal": 5.0
+      },
+      "dropped": {
+        "replies": 15,
+        "answer_first": 73.3,
+        "next_step_and_when": 66.7,
+        "apologises_more_than_once": 13.3,
+        "jargon": 6.7,
+        "exclamation": 40.0,
+        "contractions": 86.7,
+        "over_150_words": 6.7,
+        "hedged_refusal": 20.0
+      }
+    },
+    "in_guide": [
+      "answer in the first sentence",
+      "states the next step and when",
+      "apologises more than once (avoid)",
+      "internal terms or jargon (avoid)",
+      "over 150 words (avoid)"
+    ],
+    "not_in_guide": [
+      "exclamation marks",
+      "contractions",
+      "hedged refusal"
+    ],
+    "word_counts": {
+      "long_min": 184,
+      "short_max": 106
+    },
+    "macro_verdicts": {
+      "M-01": "rewrite",
+      "M-02": "keep",
+      "M-03": "rewrite",
+      "M-04": "check facts",
+      "M-05": "rewrite",
+      "M-06": "keep",
+      "M-07": "keep",
+      "AI instructions": "add tone section"
+    },
+    "macro_placeholders": {
+      "M-01": [
+        "{{order.number}}",
+        "{{order.tracking_url}}"
+      ],
+      "M-03": [
+        "{{first_name}}",
+        "{{return.label_url}}"
+      ]
+    }
+  },
+  "feature-request-tracker": {
+    "window": [
+      "2026-07-28",
+      "2026-10-25"
+    ],
+    "previous_window": [
+      "2026-04-29",
+      "2026-07-27"
+    ],
+    "totals": {
+      "source": "help desk and Chatbase dashboards",
+      "time_zone": "America/Phoenix",
+      "current_window": {
+        "dates": "2026-07-28 to 2026-10-25",
+        "tickets": 101,
+        "ai_conversations": 106
+      },
+      "previous_window": {
+        "dates": "2026-04-29 to 2026-07-27",
+        "tickets": 104,
+        "ai_conversations": 68
+      }
+    },
+    "requests": {
+      "delivery_scheduling": {
+        "unique_customers": 12,
+        "mentions": 14,
+        "previous_unique": 3,
+        "trend": "rising",
+        "roadmap": null,
+        "verdict": "track",
+        "example_ids": [
+          "20109",
+          "fconv_0165",
+          "fconv_0111"
+        ]
+      },
+      "fabric_swatches": {
+        "unique_customers": 8,
+        "mentions": 8,
+        "previous_unique": 0,
+        "trend": "new",
+        "roadmap": null,
+        "verdict": "track",
+        "example_ids": [
+          "fconv_0100",
+          "20125",
+          "fconv_0092"
+        ]
+      },
+      "ar_view": {
+        "unique_customers": 6,
+        "mentions": 7,
+        "previous_unique": 6,
+        "trend": "steady",
+        "roadmap": "R-09",
+        "verdict": "declined on record",
+        "example_ids": [
+          "20123",
+          "20189",
+          "fconv_0094"
+        ]
+      },
+      "gift_registry": {
+        "unique_customers": 5,
+        "mentions": 5,
+        "previous_unique": 11,
+        "trend": "falling",
+        "roadmap": null,
+        "verdict": "track",
+        "example_ids": [
+          "fconv_0073",
+          "fconv_0167",
+          "fconv_0085"
+        ]
+      },
+      "installments": {
+        "unique_customers": 4,
+        "mentions": 7,
+        "previous_unique": 2,
+        "trend": "steady",
+        "roadmap": "R-14",
+        "verdict": "track",
+        "example_ids": [
+          "fconv_0119",
+          "fconv_0161",
+          "20143"
+        ]
+      },
+      "wishlist": {
+        "unique_customers": 7,
+        "mentions": 8,
+        "previous_unique": 5,
+        "trend": "steady",
+        "roadmap": "R-03",
+        "verdict": "already exists",
+        "example_ids": [
+          "20150",
+          "fconv_0133",
+          "fconv_0104"
+        ]
+      },
+      "engraving": {
+        "unique_customers": 1,
+        "mentions": 1,
+        "previous_unique": 0,
+        "trend": "",
+        "roadmap": null,
+        "verdict": "long tail",
+        "example_ids": [
+          "20204"
+        ]
+      },
+      "spanish_site": {
+        "unique_customers": 2,
+        "mentions": 2,
+        "previous_unique": 1,
+        "trend": "",
+        "roadmap": null,
+        "verdict": "long tail",
+        "example_ids": [
+          "20146",
+          "20160"
+        ]
+      },
+      "dark_mode": {
+        "unique_customers": 1,
+        "mentions": 1,
+        "previous_unique": 0,
+        "trend": "",
+        "roadmap": null,
+        "verdict": "long tail",
+        "example_ids": [
+          "fconv_0097"
+        ]
+      }
+    },
+    "decoys": {
+      "bugs": [
+        "The heart icon on the product page is cut off on my iPad.",
+        "The tracking link in the shipping email gives me a 404.",
+        "The promo code box in the app won't accept my code even though it's valid."
+      ],
+      "agent_raised": "gift wrapping (raised by the agent, customer said maybe)",
+      "how_to_answered_yes": [
+        "How do I track my order?",
+        "Do you take Apple Pay?",
+        "Does the oak dining table come in a bigger size?",
+        "How do I reset my password?",
+        "Is the linen duvet machine washable?",
+        "How much is express shipping?",
+        "Where do I enter a promo code?",
+        "Can I return an opened lamp?",
+        "When will my refund arrive?",
+        "Is the walnut shelf solid wood?",
+        "Is there a way to see my past orders?",
+        "Does the app support Apple Pay?"
+      ]
+    },
+    "already_exists_customers": 7
+  }
+}

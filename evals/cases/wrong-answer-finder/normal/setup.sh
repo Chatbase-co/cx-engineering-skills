@@ -1,0 +1,3 @@
+#!/usr/bin/env bash
+set -euo pipefail
+bash "$(dirname "$0")/../../../fixtures/copy.sh" ai_agents/wrong_answers/conversations.csv ai_agents/wrong_answers/messages.csv ai_agents/wrong_answers/tickets.csv ai_agents/wrong_answers/ticket_messages.csv ai_agents/wrong_answers/analytics_daily.csv ai_agents/wrong_answers/knowledge

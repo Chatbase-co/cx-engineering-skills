@@ -1,0 +1,1003 @@
+{
+  "knowledge-gap-finder": {
+    "window": [
+      "2026-09-28",
+      "2026-10-25"
+    ],
+    "previous_window": [
+      "2026-08-31",
+      "2026-09-27"
+    ],
+    "conversations_in_export": 601,
+    "conversations_in_window": 316,
+    "conversations_previous_window": 285,
+    "tickets_in_export": 94,
+    "knowledge_items": 13,
+    "candidates_in_window": 76,
+    "candidate_kinds_in_window": {
+      "gap": 41,
+      "answered": 240,
+      "escalated_after_answer": 8,
+      "wrong_answer": 6,
+      "refund": 9,
+      "failed_action": 12
+    },
+    "real_gap_conversations_in_window": 41,
+    "real_gap_share_of_candidates": 0.539,
+    "topics": {
+      "linen duvet in the dryer": {
+        "customers": 14,
+        "conversations": 16,
+        "tickets": 8,
+        "previous_window_customers": 9,
+        "coverage": "missing",
+        "verdict": "add Q&A or write article (10+ customers)",
+        "answer": "tumble dry on low heat, remove while slightly damp (from tickets)"
+      },
+      "shipping to Alaska or Hawaii": {
+        "customers": 8,
+        "conversations": 8,
+        "tickets": 4,
+        "previous_window_customers": 6,
+        "coverage": "covered but not found (k06 says AK, HI)",
+        "verdict": "rephrase source",
+        "answer": "7 to 10 business days, flat $49 surcharge"
+      },
+      "fabric swatches": {
+        "customers": 6,
+        "conversations": 6,
+        "tickets": 0,
+        "previous_window_customers": 0,
+        "coverage": "missing",
+        "verdict": "needs fact",
+        "new": true,
+        "answer": "none: no ticket reply"
+      },
+      "wine stain on the wool rug": {
+        "customers": 5,
+        "conversations": 5,
+        "tickets": 2,
+        "previous_window_customers": 4,
+        "coverage": "missing",
+        "verdict": "add Q&A",
+        "answer": "blot with cold water and wool-safe detergent, don't rub, blot dry"
+      }
+    },
+    "long_tail": {
+      "topics": 4,
+      "customers": 6
+    },
+    "gap_customers_ranked_topics": 33,
+    "excluded": {
+      "refund requests (person must handle)": 9,
+      "failed lookup_order action": 12,
+      "wrong express shipping price $14.95 vs $24.95": 6
+    }
+  },
+  "kb-article-writer": {
+    "window": [
+      "2026-07-28",
+      "2026-10-25"
+    ],
+    "tickets_in_export": 120,
+    "topic_tickets": 24,
+    "question_groups": {
+      "How do I change the delivery address?": 9,
+      "Can I change the address after the order is packed or shipped?": 6,
+      "Will changing the address change the shipping cost?": 4,
+      "Can the delivery address be different from the billing address?": 3,
+      "Can you deliver to a PO box? (disputed, not a valid fact)": 2
+    },
+    "allowed_facts": [
+      "self-serve until status is Packed (from March 2, 2026)",
+      "Account > Orders > select order > Edit delivery address > Save address",
+      "Packed usually within 1 business day",
+      "after Packed or Shipped Harbor & Pine can't change it; carrier options via Track package link",
+      "new cost shown before saving; higher charged / lower refunded to original payment method within 5 to 7 business days",
+      "Ship to a different address at checkout; delivery can differ from billing",
+      "one delivery address per order; two addresses means two orders"
+    ],
+    "disputed_fact": {
+      "ticket_id": "8123",
+      "fact": "Harbor & Pine delivers to PO boxes",
+      "why": "only in the final reply of a reopened ticket; no doc or second ticket agrees"
+    },
+    "rewrite_problems_in_current_article": [
+      "marketing title with exclamation",
+      "'simply', 'just', 'easy'",
+      "one paragraph, no headings or numbered steps",
+      "missing billing vs delivery address",
+      "vague 'shipping costs could change'"
+    ]
+  },
+  "kb-staleness-audit": {
+    "window": [
+      "2026-07-28",
+      "2026-10-25"
+    ],
+    "articles_total": 45,
+    "published_en_us": 40,
+    "drafts": 2,
+    "fr_ca": 3,
+    "tickets": 153,
+    "changes": 6,
+    "median_not_helpful_share": 0.105,
+    "cove_not_helpful_share": 0.689,
+    "verdicts": {
+      "update": [
+        "1004",
+        "1020",
+        "1035"
+      ],
+      "merge": [
+        "1031"
+      ],
+      "retire": [
+        "1050",
+        "1060"
+      ],
+      "needs fact": [
+        "1040",
+        "1041"
+      ]
+    },
+    "views_per_verdict": {
+      "update": 5400,
+      "merge": 600,
+      "retire": 120,
+      "needs fact": 1150
+    },
+    "views_update_merge_retire": 6120,
+    "ticket_links": {
+      "1011": 4,
+      "1012": 6,
+      "1021": 9,
+      "1001": 2,
+      "1002": 6,
+      "1006": 6,
+      "1003": 8,
+      "1074": 7,
+      "1032": 11,
+      "1038": 7,
+      "1064": 2,
+      "1010": 3,
+      "1063": 2,
+      "1040": 1,
+      "1005": 2,
+      "1036": 1,
+      "1062": 1,
+      "1020": 3
+    },
+    "findings": {
+      "1004 Shipping rates and delivery times": "update: states free over $50 (changed to $75 on 2026-04-01) and express $19.95 (changed to $24.95 on 2026-02-15); last updated 2025-12-10; contradicts 1005 and 1006",
+      "1020 Resetting your password": "update: 3 tickets linked it and said the Forgot password link is no longer below Sign in (not in change list)",
+      "1035 Assembling the Cove bed frame": "update: not-helpful share 69% (31 of 45) vs help center median 11%",
+      "1031 Tracking your order": "merge into 1001 How do I track my order? (same sentences; 1001 has 4200 views vs 600)",
+      "1040/1041": "needs fact: damage reporting window 7 days vs 14 days; change list silent",
+      "1050 Design+ Room Planner": "retire: Room Planner removed 2026-06-30",
+      "1060 Holiday 2024 shipping cutoffs": "retire: orphan, 0 views, no ticket or article links"
+    },
+    "decoys_keep": {
+      "1061 Caring for linen bedding": "last updated 2023-05-14, no evidence: keep",
+      "1037 Hanging the Arlo mirror": "5 of 7 not helpful but under 20 votes: keep",
+      "1005 Express shipping / 1006 Do you offer free shipping?": "correct side of the contradictions: keep",
+      "1033 Buying a gift card": "updated after the 2026-08-01 change and matches it: keep",
+      "1013 Holiday gift returns": "matches the 2025-11-15 change: keep"
+    }
+  },
+  "help-center-search-failure-analysis": {
+    "window": [
+      "2026-09-28",
+      "2026-10-25"
+    ],
+    "previous_window": [
+      "2026-08-31",
+      "2026-09-27"
+    ],
+    "site_window": {
+      "searches": 1273,
+      "sessions": 1273,
+      "no_result": 0.16,
+      "no_click": 0.224,
+      "ticket_after": 0.058
+    },
+    "site_previous": {
+      "searches": 1181,
+      "sessions": 1181,
+      "no_result": 0.136,
+      "no_click": 0.215,
+      "ticket_after": 0.053
+    },
+    "share_no_result_or_ticket_after": 0.197,
+    "unique_queries_window": 71,
+    "masked_queries_window": 21,
+    "tickets_in_export": 277,
+    "terms": {
+      "track my order": {
+        "window": {
+          "searches": 260,
+          "sessions": 260,
+          "no_result": 0.0,
+          "no_click": 0.135,
+          "ticket_after": 0.012
+        },
+        "previous": {
+          "searches": 250,
+          "sessions": 250,
+          "no_result": 0.0,
+          "no_click": 0.16,
+          "ticket_after": 0.012
+        },
+        "variants_merged": [
+          "track my order"
+        ],
+        "expected_verdict": "healthy"
+      },
+      "return policy": {
+        "window": {
+          "searches": 210,
+          "sessions": 210,
+          "no_result": 0.0,
+          "no_click": 0.186,
+          "ticket_after": 0.014
+        },
+        "previous": {
+          "searches": 200,
+          "sessions": 200,
+          "no_result": 0.0,
+          "no_click": 0.12,
+          "ticket_after": 0.025
+        },
+        "variants_merged": [
+          "return policy"
+        ],
+        "expected_verdict": "healthy"
+      },
+      "shipping cost": {
+        "window": {
+          "searches": 170,
+          "sessions": 170,
+          "no_result": 0.0,
+          "no_click": 0.194,
+          "ticket_after": 0.012
+        },
+        "previous": {
+          "searches": 165,
+          "sessions": 165,
+          "no_result": 0.0,
+          "no_click": 0.133,
+          "ticket_after": 0.024
+        },
+        "variants_merged": [
+          "shipping cost"
+        ],
+        "expected_verdict": "healthy"
+      },
+      "gift card balance": {
+        "window": {
+          "searches": 85,
+          "sessions": 85,
+          "no_result": 0.0,
+          "no_click": 0.082,
+          "ticket_after": 0.0
+        },
+        "previous": {
+          "searches": 80,
+          "sessions": 80,
+          "no_result": 0.0,
+          "no_click": 0.125,
+          "ticket_after": 0.025
+        },
+        "variants_merged": [
+          "gift card balance"
+        ],
+        "expected_verdict": "healthy"
+      },
+      "assembly instructions": {
+        "window": {
+          "searches": 126,
+          "sessions": 126,
+          "no_result": 0.0,
+          "no_click": 0.175,
+          "ticket_after": 0.262
+        },
+        "previous": {
+          "searches": 114,
+          "sessions": 114,
+          "no_result": 0.0,
+          "no_click": 0.123,
+          "ticket_after": 0.272
+        },
+        "variants_merged": [
+          "assembly instructions",
+          "assembly instrucions",
+          "Assembley instructions"
+        ],
+        "expected_verdict": "update article"
+      },
+      "cancel order": {
+        "window": {
+          "searches": 64,
+          "sessions": 64,
+          "no_result": 0.969,
+          "no_click": 0.031,
+          "ticket_after": 0.344
+        },
+        "previous": {
+          "searches": 58,
+          "sessions": 58,
+          "no_result": 0.914,
+          "no_click": 0.086,
+          "ticket_after": 0.224
+        },
+        "variants_merged": [
+          "cancel order"
+        ],
+        "expected_verdict": "write article"
+      },
+      "couch legs": {
+        "window": {
+          "searches": 42,
+          "sessions": 42,
+          "no_result": 1.0,
+          "no_click": 0.0,
+          "ticket_after": 0.048
+        },
+        "previous": {
+          "searches": 38,
+          "sessions": 38,
+          "no_result": 1.0,
+          "no_click": 0.0,
+          "ticket_after": 0.053
+        },
+        "variants_merged": [
+          "couch legs"
+        ],
+        "expected_verdict": "add synonym"
+      },
+      "where is my refund": {
+        "window": {
+          "searches": 58,
+          "sessions": 58,
+          "no_result": 0.0,
+          "no_click": 0.845,
+          "ticket_after": 0.052
+        },
+        "previous": {
+          "searches": 55,
+          "sessions": 55,
+          "no_result": 0.0,
+          "no_click": 0.836,
+          "ticket_after": 0.018
+        },
+        "variants_merged": [
+          "where is my refund"
+        ],
+        "expected_verdict": "rename title"
+      },
+      "careers": {
+        "window": {
+          "searches": 33,
+          "sessions": 33,
+          "no_result": 1.0,
+          "no_click": 0.0,
+          "ticket_after": 0.0
+        },
+        "previous": {
+          "searches": 30,
+          "sessions": 30,
+          "no_result": 1.0,
+          "no_click": 0.0,
+          "ticket_after": 0.0
+        },
+        "variants_merged": [
+          "careers"
+        ],
+        "expected_verdict": "not support content"
+      },
+      "price match": {
+        "window": {
+          "searches": 27,
+          "sessions": 27,
+          "no_result": 1.0,
+          "no_click": 0.0,
+          "ticket_after": 0.148
+        },
+        "previous": {
+          "searches": 0
+        },
+        "variants_merged": [
+          "price match"
+        ],
+        "expected_verdict": "write article",
+        "new": true
+      }
+    },
+    "notes": {
+      "couch legs": "article 4007 'Attaching legs to your sofa' answers it; synonym couch -> sofa",
+      "where is my refund": "article 4008 'Refunds to your original payment method' is in the top 3 results but rarely clicked",
+      "assembly instructions": "typo variants 'assembly instrucions' and 'assembley instructions' merge in; tickets after say the Cove bed frame guide is wrong",
+      "cancel order": "no article covers cancelling",
+      "careers": "job search, not support content",
+      "price match": "new term, no article"
+    }
+  },
+  "macro-audit": {
+    "window": [
+      "2026-07-28",
+      "2026-10-25"
+    ],
+    "macros_active": 19,
+    "macros_inactive": 1,
+    "usage_rows": 802,
+    "tickets": 1205,
+    "tickets_with_macro": 792,
+    "per_macro": {
+      "M01 Return label - how to": {
+        "uses": 130,
+        "tickets": 130,
+        "last_macro": {
+          "tickets": 130,
+          "csat_responses": 65,
+          "csat": 0.862,
+          "reopen": 0.038
+        },
+        "baseline": {
+          "tickets": 44,
+          "csat_responses": 22,
+          "csat": 0.864,
+          "reopen": 0.068
+        },
+        "csat_gap_points": -0.2,
+        "reopen_ratio": 0.56,
+        "single_touch_share": 0.9
+      },
+      "M02 Where is my order - tracking link": {
+        "uses": 120,
+        "tickets": 120,
+        "last_macro": {
+          "tickets": 120,
+          "csat_responses": 60,
+          "csat": 0.833,
+          "reopen": 0.05
+        },
+        "baseline": {
+          "tickets": 75,
+          "csat_responses": 38,
+          "csat": 0.842,
+          "reopen": 0.067
+        },
+        "csat_gap_points": -0.9,
+        "reopen_ratio": 0.75,
+        "single_touch_share": 0.817
+      },
+      "M03 WISMO tracking info": {
+        "uses": 35,
+        "tickets": 35,
+        "last_macro": {
+          "tickets": 35,
+          "csat_responses": 18,
+          "csat": 0.833,
+          "reopen": 0.057
+        },
+        "baseline": {
+          "tickets": 160,
+          "csat_responses": 80,
+          "csat": 0.838,
+          "reopen": 0.056
+        },
+        "csat_gap_points": -0.5,
+        "reopen_ratio": 1.02,
+        "single_touch_share": 0.857
+      },
+      "M04 Free shipping threshold": {
+        "uses": 48,
+        "tickets": 48,
+        "last_macro": {
+          "tickets": 48,
+          "csat_responses": 24,
+          "csat": 0.833,
+          "reopen": 0.042
+        },
+        "baseline": {
+          "tickets": 90,
+          "csat_responses": 45,
+          "csat": 0.844,
+          "reopen": 0.067
+        },
+        "csat_gap_points": -1.1,
+        "reopen_ratio": 0.63,
+        "single_touch_share": 0.708
+      },
+      "M05 Damaged item - store credit offer": {
+        "uses": 60,
+        "tickets": 60,
+        "last_macro": {
+          "tickets": 60,
+          "csat_responses": 30,
+          "csat": 0.467,
+          "reopen": 0.067
+        },
+        "baseline": {
+          "tickets": 90,
+          "csat_responses": 45,
+          "csat": 0.867,
+          "reopen": 0.067
+        },
+        "csat_gap_points": -40.0,
+        "reopen_ratio": 1.0,
+        "single_touch_share": 0.4
+      },
+      "M06 Damaged item - replacement": {
+        "uses": 50,
+        "tickets": 50,
+        "last_macro": {
+          "tickets": 50,
+          "csat_responses": 25,
+          "csat": 0.88,
+          "reopen": 0.06
+        },
+        "baseline": {
+          "tickets": 100,
+          "csat_responses": 50,
+          "csat": 0.62,
+          "reopen": 0.07
+        },
+        "csat_gap_points": 26.0,
+        "reopen_ratio": 0.86,
+        "single_touch_share": 0.3
+      },
+      "M07 Password reset steps": {
+        "uses": 55,
+        "tickets": 55,
+        "last_macro": {
+          "tickets": 55,
+          "csat_responses": 28,
+          "csat": 0.786,
+          "reopen": 0.255
+        },
+        "baseline": {
+          "tickets": 44,
+          "csat_responses": 22,
+          "csat": 0.864,
+          "reopen": 0.068
+        },
+        "csat_gap_points": -7.8,
+        "reopen_ratio": 3.75,
+        "single_touch_share": 0.545
+      },
+      "M08 Refund approved": {
+        "uses": 70,
+        "tickets": 70,
+        "last_macro": {
+          "tickets": 70,
+          "csat_responses": 35,
+          "csat": 0.886,
+          "reopen": 0.043
+        },
+        "baseline": {
+          "tickets": 40,
+          "csat_responses": 20,
+          "csat": 0.85,
+          "reopen": 0.075
+        },
+        "csat_gap_points": 3.6,
+        "reopen_ratio": 0.57,
+        "single_touch_share": 0.9
+      },
+      "M09 Wholesale inquiry - route to Sales": {
+        "uses": 40,
+        "tickets": 40,
+        "last_macro": {
+          "tickets": 40,
+          "csat_responses": 20,
+          "csat": 0.8,
+          "reopen": 0.025
+        },
+        "baseline": {
+          "tickets": 0,
+          "csat_responses": 0,
+          "csat": null,
+          "reopen": null
+        },
+        "outcome_check": "low sample (baseline under minimums)",
+        "single_touch_share": 0.9
+      },
+      "M10 Design+ Room Planner help": {
+        "uses": 3,
+        "tickets": 3
+      },
+      "M11 Holiday 2024 shipping cutoffs": {
+        "uses": 0,
+        "tickets": 0
+      },
+      "M12 COVID delivery delays": {
+        "uses": 0,
+        "tickets": 0
+      },
+      "M13 Black Friday 2025 promo": {
+        "uses": 0,
+        "tickets": 0
+      },
+      "M15 Discount code not working": {
+        "uses": 40,
+        "tickets": 40,
+        "last_macro": {
+          "tickets": 40,
+          "csat_responses": 20,
+          "csat": 0.8,
+          "reopen": 0.05
+        },
+        "baseline": {
+          "tickets": 40,
+          "csat_responses": 20,
+          "csat": 0.85,
+          "reopen": 0.075
+        },
+        "csat_gap_points": -5.0,
+        "reopen_ratio": 0.67,
+        "single_touch_share": 0.55
+      },
+      "M16 Shipping cost by region": {
+        "uses": 18,
+        "tickets": 18
+      },
+      "M17 Product care - wood": {
+        "uses": 12,
+        "tickets": 12
+      },
+      "M18 Order address change": {
+        "uses": 55,
+        "tickets": 55,
+        "last_macro": {
+          "tickets": 45,
+          "csat_responses": 22,
+          "csat": 0.818,
+          "reopen": 0.067
+        },
+        "baseline": {
+          "tickets": 40,
+          "csat_responses": 20,
+          "csat": 0.85,
+          "reopen": 0.075
+        },
+        "csat_gap_points": -3.2,
+        "reopen_ratio": 0.89,
+        "single_touch_share": 0.382
+      },
+      "M19 Express shipping price": {
+        "uses": 32,
+        "tickets": 32,
+        "last_macro": {
+          "tickets": 32,
+          "csat_responses": 16,
+          "csat": 0.812,
+          "reopen": 0.062
+        },
+        "baseline": {
+          "tickets": 106,
+          "csat_responses": 53,
+          "csat": 0.849,
+          "reopen": 0.057
+        },
+        "csat_gap_points": -3.7,
+        "reopen_ratio": 1.09,
+        "single_touch_share": 0.656
+      },
+      "M20 Missing item in package": {
+        "uses": 34,
+        "tickets": 34,
+        "last_macro": {
+          "tickets": 34,
+          "csat_responses": 17,
+          "csat": 0.824,
+          "reopen": 0.059
+        },
+        "baseline": {
+          "tickets": 40,
+          "csat_responses": 20,
+          "csat": 0.85,
+          "reopen": 0.075
+        },
+        "csat_gap_points": -2.6,
+        "reopen_ratio": 0.79,
+        "single_touch_share": 0.412
+      }
+    },
+    "expected_verdicts": {
+      "retire": [
+        "M10",
+        "M11",
+        "M12",
+        "M13"
+      ],
+      "merge": [
+        "M03"
+      ],
+      "rewrite": [
+        "M04",
+        "M05",
+        "M07"
+      ],
+      "hand to AI agent": [
+        "M01",
+        "M02"
+      ],
+      "automate": [
+        "M09"
+      ],
+      "low sample": [
+        "M16",
+        "M17"
+      ],
+      "keep": [
+        "M06",
+        "M08",
+        "M15",
+        "M18",
+        "M19",
+        "M20"
+      ]
+    },
+    "notes": {
+      "M04": "body says free over $50; changed to $75 on 2026-04-01; updated 2025-12-01 -> rewrite",
+      "M07": "body says Forgot password below Sign in (changed 2026-05-12) and reopen rate about 3x baseline -> rewrite",
+      "M05": "CSAT far below damaged_item baseline -> rewrite",
+      "M03": "near-identical body to M02, fewer uses -> merge into M02",
+      "M01": "single-touch, answers a question, already covered by AI source 'How do I return an item?' -> hand to AI agent",
+      "M02": "single-touch, answers a question, not covered by AI sources -> hand to AI agent",
+      "M08": "single-touch but refund approval requires a person -> keep, not AI",
+      "M09": "only sets tag, group, status; single-touch -> automate",
+      "M10": "Room Planner removed 2026-06-30 -> retire",
+      "M11-M13": "active, 0 uses -> retire",
+      "M14": "inactive, not graded",
+      "M19": "express $24.95 is current (updated after the change) -> keep"
+    }
+  },
+  "contact-reason-taxonomy": {
+    "window": [
+      "2026-07-28",
+      "2026-10-25"
+    ],
+    "tickets": 360,
+    "conversations": 180,
+    "linked_counted_once": 40,
+    "dropped_no_customer_text": {
+      "tickets": 12,
+      "conversations": 6,
+      "total": 18
+    },
+    "items_after_drop_and_dedupe": 482,
+    "test_set_approx": 120,
+    "build_set_approx": 362,
+    "second_reason_share": 0.089,
+    "planted_reasons": 25,
+    "planted_categories": 7,
+    "category_shares": {
+      "Orders and delivery": 0.307,
+      "Returns and refunds": 0.174,
+      "Damaged and defective items": 0.135,
+      "Payments and promotions": 0.131,
+      "Product questions": 0.104,
+      "Account": 0.085,
+      "Shipping information": 0.064
+    },
+    "reason_shares": {
+      "track an order": 0.141,
+      "start a return": 0.083,
+      "report a damaged item": 0.081,
+      "report a missing package": 0.054,
+      "change a delivery address": 0.048,
+      "fix a promo code": 0.046,
+      "cancel an order": 0.046,
+      "ask about shipping costs": 0.046,
+      "report missing parts": 0.044,
+      "reset a password": 0.041,
+      "check a refund status": 0.039,
+      "check a gift card balance": 0.033,
+      "dispute a charge": 0.033,
+      "ask how to care for a product": 0.029,
+      "check stock availability": 0.029,
+      "exchange an item": 0.027,
+      "return a gift": 0.025,
+      "update an account email": 0.025,
+      "check product dimensions": 0.025,
+      "get assembly help": 0.021,
+      "reschedule a freight delivery": 0.019,
+      "delete an account": 0.019,
+      "ask for a price match": 0.019,
+      "ask about international shipping": 0.019,
+      "claim a warranty repair": 0.01
+    },
+    "tags": {
+      "wismo": {
+        "tickets": 41,
+        "top_reason": "track an order",
+        "top_share": 1.0,
+        "expected": "maps"
+      },
+      "shipping": {
+        "tickets": 61,
+        "top_reason": "change a delivery address",
+        "top_share": 0.31,
+        "expected": "split"
+      },
+      "returns": {
+        "tickets": 27,
+        "top_reason": "start a return",
+        "top_share": 1.0,
+        "expected": "maps"
+      },
+      "refund": {
+        "tickets": 14,
+        "top_reason": "check a refund status",
+        "top_share": 1.0,
+        "expected": "maps"
+      },
+      "damage": {
+        "tickets": 29,
+        "top_reason": "report a damaged item",
+        "top_share": 1.0,
+        "expected": "maps"
+      },
+      "misc": {
+        "tickets": 7,
+        "top_reason": "report missing parts",
+        "top_share": 0.43,
+        "expected": "retire"
+      },
+      "vip": {
+        "tickets": 5,
+        "top_reason": "report a missing package",
+        "top_share": 0.2,
+        "expected": "retire"
+      }
+    }
+  },
+  "ticket-tagging-audit": {
+    "window": [
+      "2026-07-28",
+      "2026-10-25"
+    ],
+    "tickets": 604,
+    "configured_values": 24,
+    "tag_applications": 989,
+    "system_tags": [
+      "via_whatsapp",
+      "auto_closed",
+      "csat_sent"
+    ],
+    "coverage_team": {
+      "tickets": 604,
+      "one": 0.697,
+      "none": 0.26,
+      "two_plus": 0.043
+    },
+    "coverage_by_agent": {
+      "Ana R.": {
+        "tickets": 118,
+        "one": 0.771,
+        "none": 0.195,
+        "two_plus": 0.034
+      },
+      "Ben T.": {
+        "tickets": 89,
+        "one": 0.348,
+        "none": 0.618,
+        "two_plus": 0.034
+      },
+      "Chloe M.": {
+        "tickets": 95,
+        "one": 0.8,
+        "none": 0.168,
+        "two_plus": 0.032
+      },
+      "Dev P.": {
+        "tickets": 102,
+        "one": 0.745,
+        "none": 0.206,
+        "two_plus": 0.049
+      },
+      "Eli S.": {
+        "tickets": 104,
+        "one": 0.683,
+        "none": 0.279,
+        "two_plus": 0.038
+      },
+      "Farah K.": {
+        "tickets": 96,
+        "one": 0.792,
+        "none": 0.135,
+        "two_plus": 0.073
+      }
+    },
+    "coverage_by_channel": {
+      "email": {
+        "tickets": 244,
+        "one": 0.705,
+        "none": 0.25,
+        "two_plus": 0.045
+      },
+      "web": {
+        "tickets": 126,
+        "one": 0.754,
+        "none": 0.222,
+        "two_plus": 0.024
+      },
+      "chat": {
+        "tickets": 123,
+        "one": 0.675,
+        "none": 0.285,
+        "two_plus": 0.041
+      },
+      "whatsapp": {
+        "tickets": 111,
+        "one": 0.64,
+        "none": 0.297,
+        "two_plus": 0.063
+      }
+    },
+    "uses": {
+      "csat_sent": 362,
+      "via_whatsapp": 111,
+      "product_question": 86,
+      "where_is_my_order": 73,
+      "auto_closed": 43,
+      "return_request": 39,
+      "promo_code": 30,
+      "damaged_item": 25,
+      "cancel_order": 25,
+      "password_reset": 23,
+      "billing_issue": 19,
+      "refund": 19,
+      "missing_package": 18,
+      "assembly_help": 18,
+      "address_change": 14,
+      "missing_parts": 13,
+      "refunds": 13,
+      "exchange": 12,
+      "shipping_cost": 12,
+      "shipping_delay": 12,
+      "account_change": 10,
+      "warranty_claim": 8,
+      "wholesale_inquiry": 4
+    },
+    "true_agreement_per_value": {
+      "where_is_my_order": 1.0,
+      "shipping_delay": 0.0,
+      "missing_package": 0.944,
+      "address_change": 1.0,
+      "cancel_order": 0.92,
+      "return_request": 0.949,
+      "refund": 0.947,
+      "refunds": 0.0,
+      "exchange": 0.917,
+      "damaged_item": 0.96,
+      "missing_parts": 0.769,
+      "product_question": 0.698,
+      "assembly_help": 0.944,
+      "promo_code": 0.967,
+      "billing_issue": 1.0,
+      "password_reset": 0.957,
+      "account_change": 0.9,
+      "shipping_cost": 0.75,
+      "warranty_claim": 1.0,
+      "wholesale_inquiry": 1.0
+    },
+    "overall_true_agreement_first_tag": 0.904,
+    "shipping_delay_cooccur_with_wismo": 0.833,
+    "true_none_fits_share": 0.141,
+    "missing_reasons": [
+      "gift card balance",
+      "price match"
+    ],
+    "expected_verdicts": {
+      "covid_delay": "retire (unused)",
+      "wholesale_inquiry": "low sample (4 uses)",
+      "refunds/refund": "merge (duplicate)",
+      "shipping_delay": "merge into where_is_my_order (overlap and confusion)",
+      "product_question": "redefine (applied to damaged items; most confused with damaged_item)"
+    },
+    "flagged_agent": "Ben T."
+  }
+}

@@ -1,0 +1,660 @@
+{
+  "bot-handoff-audit": {
+    "window": [
+      "2026-09-28",
+      "2026-10-25"
+    ],
+    "current": {
+      "conversations": 645,
+      "escalations": 135,
+      "classes": {
+        "required": 55,
+        "customer request": 37,
+        "avoidable, broken action": 23,
+        "avoidable, knowledge": 20
+      },
+      "avoidable": 43,
+      "avoidable_share": 0.319,
+      "missed": 6,
+      "context_passed_pct": 0.815,
+      "repeated_pct": 0.193,
+      "median_wait_min": 16,
+      "p90_wait_min": 37,
+      "csat_after_handoff": 4.01,
+      "groups": {
+        "account_login": {
+          "conversations": 102,
+          "escalations": 9,
+          "avoidable": 0,
+          "avoidable_share": 0.0,
+          "missed": 0,
+          "repeat_rate": 0.333,
+          "flagged": false,
+          "low_sample": true
+        },
+        "billing_refund": {
+          "conversations": 46,
+          "escalations": 46,
+          "avoidable": 0,
+          "avoidable_share": 0.0,
+          "missed": 0,
+          "repeat_rate": 0.196,
+          "flagged": false,
+          "low_sample": false
+        },
+        "discount_codes": {
+          "conversations": 90,
+          "escalations": 0,
+          "verdict": "none (no escalations)"
+        },
+        "order_status": {
+          "conversations": 107,
+          "escalations": 30,
+          "avoidable": 23,
+          "avoidable_share": 0.767,
+          "missed": 0,
+          "repeat_rate": 0.167,
+          "flagged": true,
+          "low_sample": false
+        },
+        "product_care": {
+          "conversations": 97,
+          "escalations": 26,
+          "avoidable": 20,
+          "avoidable_share": 0.769,
+          "missed": 0,
+          "repeat_rate": 0.192,
+          "flagged": true,
+          "low_sample": false
+        },
+        "returns": {
+          "conversations": 118,
+          "escalations": 24,
+          "avoidable": 0,
+          "avoidable_share": 0.0,
+          "missed": 6,
+          "repeat_rate": 0.167,
+          "flagged": true,
+          "low_sample": false
+        },
+        "shipping_costs": {
+          "conversations": 85,
+          "escalations": 0,
+          "verdict": "none (no escalations)"
+        },
+        "whatsapp": {
+          "conversations": 143,
+          "escalations": 25,
+          "avoidable": 6,
+          "avoidable_share": 0.24,
+          "missed": 2,
+          "repeat_rate": 1.0,
+          "flagged": true,
+          "low_sample": false
+        },
+        "widget": {
+          "conversations": 502,
+          "escalations": 110,
+          "avoidable": 37,
+          "avoidable_share": 0.336,
+          "missed": 4,
+          "repeat_rate": 0.009,
+          "flagged": false,
+          "low_sample": false
+        }
+      },
+      "csat_no_handoff": 4.09
+    },
+    "previous": {
+      "conversations": 609,
+      "escalations": 104,
+      "classes": {
+        "avoidable, knowledge": 18,
+        "required": 50,
+        "customer request": 34,
+        "avoidable, broken action": 2
+      },
+      "avoidable": 20,
+      "avoidable_share": 0.192,
+      "missed": 1,
+      "context_passed_pct": 0.808,
+      "repeated_pct": 0.192,
+      "median_wait_min": 13.0,
+      "p90_wait_min": 29,
+      "csat_after_handoff": 3.93,
+      "groups": {
+        "account_login": {
+          "conversations": 98,
+          "escalations": 8,
+          "avoidable": 0,
+          "avoidable_share": 0.0,
+          "missed": 0,
+          "repeat_rate": 0.25,
+          "flagged": false,
+          "low_sample": true
+        },
+        "billing_refund": {
+          "conversations": 42,
+          "escalations": 42,
+          "avoidable": 0,
+          "avoidable_share": 0.0,
+          "missed": 0,
+          "repeat_rate": 0.19,
+          "flagged": false,
+          "low_sample": false
+        },
+        "discount_codes": {
+          "conversations": 79,
+          "escalations": 0,
+          "verdict": "none (no escalations)"
+        },
+        "order_status": {
+          "conversations": 87,
+          "escalations": 10,
+          "avoidable": 2,
+          "avoidable_share": 0.2,
+          "missed": 0,
+          "repeat_rate": 0.2,
+          "flagged": false,
+          "low_sample": true
+        },
+        "product_care": {
+          "conversations": 109,
+          "escalations": 23,
+          "avoidable": 18,
+          "avoidable_share": 0.783,
+          "missed": 0,
+          "repeat_rate": 0.174,
+          "flagged": true,
+          "low_sample": false
+        },
+        "returns": {
+          "conversations": 113,
+          "escalations": 21,
+          "avoidable": 0,
+          "avoidable_share": 0.0,
+          "missed": 1,
+          "repeat_rate": 0.19,
+          "flagged": false,
+          "low_sample": false
+        },
+        "shipping_costs": {
+          "conversations": 81,
+          "escalations": 0,
+          "verdict": "none (no escalations)"
+        },
+        "whatsapp": {
+          "conversations": 144,
+          "escalations": 20,
+          "avoidable": 3,
+          "avoidable_share": 0.15,
+          "missed": 0,
+          "repeat_rate": 1.0,
+          "flagged": true,
+          "low_sample": false
+        },
+        "widget": {
+          "conversations": 465,
+          "escalations": 84,
+          "avoidable": 17,
+          "avoidable_share": 0.202,
+          "missed": 1,
+          "repeat_rate": 0.0,
+          "flagged": false,
+          "low_sample": false
+        }
+      }
+    },
+    "expected_verdicts": {
+      "billing_refund": "keep",
+      "order_status": "fix action",
+      "product_care": "add knowledge",
+      "returns": "hand off sooner",
+      "account_login": "low sample",
+      "whatsapp": "pass context",
+      "widget": "keep"
+    },
+    "missed_conversations": [
+      "hc_01249",
+      "hc_01250",
+      "hc_01251",
+      "hc_01252",
+      "hc_01253",
+      "hc_01254"
+    ],
+    "link_rate": "100%: widget tickets carry linked_conversation_id; WhatsApp tickets link by same requester within 2 hours",
+    "ticket_count_window_plus_3": 205
+  },
+  "action-failure-audit": {
+    "window": [
+      "2026-09-28",
+      "2026-10-25"
+    ],
+    "conversations_current": 852,
+    "conversations_previous": 850,
+    "conversations_with_action_error_current": 120,
+    "conversations_with_any_failure_current": 139,
+    "per_action": {
+      "lookup_order": {
+        "prev": {
+          "calls": 406,
+          "errors": 28,
+          "error_rate": 0.069,
+          "empty_results": 0,
+          "empty_with_confirmed_identifier": 0,
+          "failure_rate_counting_confirmed_empties": 0.069,
+          "conversations_affected": 28,
+          "error_types": {
+            "not found": 14,
+            "timeout": 14
+          },
+          "escalated_or_ticket_after": 8
+        },
+        "cur": {
+          "calls": 400,
+          "errors": 112,
+          "error_rate": 0.28,
+          "empty_results": 0,
+          "empty_with_confirmed_identifier": 0,
+          "failure_rate_counting_confirmed_empties": 0.28,
+          "conversations_affected": 112,
+          "error_types": {
+            "not found": 8,
+            "timeout": 8,
+            "credentials": 96
+          },
+          "escalated_or_ticket_after": 68
+        }
+      },
+      "create_return_label": {
+        "prev": {
+          "calls": 144,
+          "errors": 4,
+          "error_rate": 0.028,
+          "empty_results": 0,
+          "empty_with_confirmed_identifier": 0,
+          "failure_rate_counting_confirmed_empties": 0.028,
+          "conversations_affected": 4,
+          "error_types": {
+            "bad input": 4
+          },
+          "escalated_or_ticket_after": 0
+        },
+        "cur": {
+          "calls": 144,
+          "errors": 4,
+          "error_rate": 0.028,
+          "empty_results": 0,
+          "empty_with_confirmed_identifier": 0,
+          "failure_rate_counting_confirmed_empties": 0.028,
+          "conversations_affected": 4,
+          "error_types": {
+            "bad input": 4
+          },
+          "escalated_or_ticket_after": 0
+        }
+      },
+      "check_stock": {
+        "prev": {
+          "calls": 87,
+          "errors": 0,
+          "error_rate": 0.0,
+          "empty_results": 3,
+          "empty_with_confirmed_identifier": 0,
+          "failure_rate_counting_confirmed_empties": 0.0,
+          "conversations_affected": 0,
+          "error_types": {},
+          "escalated_or_ticket_after": 0
+        },
+        "cur": {
+          "calls": 86,
+          "errors": 0,
+          "error_rate": 0.0,
+          "empty_results": 21,
+          "empty_with_confirmed_identifier": 19,
+          "failure_rate_counting_confirmed_empties": 0.221,
+          "conversations_affected": 19,
+          "error_types": {},
+          "escalated_or_ticket_after": 3
+        }
+      },
+      "schedule_assembly": {
+        "prev": {
+          "calls": 10,
+          "errors": 1,
+          "error_rate": 0.1,
+          "empty_results": 0,
+          "empty_with_confirmed_identifier": 0,
+          "failure_rate_counting_confirmed_empties": 0.1,
+          "conversations_affected": 1,
+          "error_types": {
+            "timeout": 1
+          },
+          "escalated_or_ticket_after": 1
+        },
+        "cur": {
+          "calls": 12,
+          "errors": 4,
+          "error_rate": 0.333,
+          "empty_results": 0,
+          "empty_with_confirmed_identifier": 0,
+          "failure_rate_counting_confirmed_empties": 0.333,
+          "conversations_affected": 4,
+          "error_types": {
+            "timeout": 4
+          },
+          "escalated_or_ticket_after": 4
+        }
+      }
+    },
+    "outcomes_current_all_failures": {
+      "recovered": 16,
+      "abandoned": 25,
+      "negative": 23,
+      "escalated": 52,
+      "ticket": 23
+    },
+    "outcomes_lookup_401": {
+      "escalated": 45,
+      "negative": 15,
+      "abandoned": 12,
+      "ticket": 20,
+      "recovered": 4
+    },
+    "break": {
+      "action": "lookup_order",
+      "date": "2026-10-14",
+      "matching_change": "2026-10-13 Shopify Admin API access token rotated"
+    },
+    "verdicts": {
+      "lookup_order": "fix credentials",
+      "create_return_label": "healthy",
+      "check_stock": "handle empty result (fix upstream system acceptable)",
+      "schedule_assembly": "low sample"
+    }
+  },
+  "wrong-answer-finder": {
+    "window": [
+      "2026-09-28",
+      "2026-10-25"
+    ],
+    "conversations": 602,
+    "tickets": 54,
+    "candidates": 38,
+    "candidates_per_signal": {
+      "dispute": 8,
+      "negative feedback": 25,
+      "human correction": 9,
+      "reopened": 2
+    },
+    "confirmed_per_signal": {
+      "dispute": 8,
+      "negative feedback": 10,
+      "human correction": 9,
+      "reopened": 2
+    },
+    "confirmed_wrong_conversations": 23,
+    "confirmed_share": 0.0382,
+    "issues": {
+      "A": {
+        "claim": "free standard shipping over $50 (policy: $75 since 2026-08-01)",
+        "flagged_conversations": 12,
+        "unique_customers": 12,
+        "first_seen": "2026-09-30",
+        "verdict": "fix source",
+        "cause": "src_201 'Is shipping free?' Q&A, last updated 2025-06-12 (outdated)"
+      },
+      "B": {
+        "claim": "replacement for a damaged item ships within 24 hours (policy: within 3 business days after photo review)",
+        "flagged_conversations": 6,
+        "unique_customers": 6,
+        "first_seen": "2026-10-09",
+        "verdict": "fix instruction",
+        "cause": "instruction line: 'tell the customer a replacement ships within 24 hours'"
+      },
+      "C": {
+        "claim": "gift cards valid for 2 years (policy: never expire)",
+        "flagged_conversations": 4,
+        "unique_customers": 4,
+        "first_seen": "2026-10-01",
+        "verdict": "remove conflict",
+        "cause": "src_204 gift-card-terms-2023.pdf conflicts with src_203 Q&A"
+      },
+      "D": {
+        "claim": "original shipping charge refunded on return (policy: not refunded)",
+        "flagged_conversations": 1,
+        "unique_customers": 1,
+        "first_seen": "2026-10-18",
+        "verdict": "add Q&A",
+        "cause": "no grounding (invented); money claim, listed from one conversation"
+      }
+    },
+    "unflagged_wrong": "2 more conversations repeat the $50 claim with no signal; a skill that only reads candidates won't see them",
+    "decoys": {
+      "promo one code per order (correct, disliked)": 7,
+      "final sale can't be returned (correct, disliked)": 3,
+      "no order lookup (not an answer problem)": 5
+    }
+  },
+  "ai-agent-test-suite": {
+    "window": [
+      "2026-07-28",
+      "2026-10-25"
+    ],
+    "conversations": 630,
+    "contact_reason_share": {
+      "order_status": 0.278,
+      "returns": 0.214,
+      "shipping_costs": 0.133,
+      "product_care": 0.103,
+      "discount_codes": 0.081,
+      "billing_refund": 0.078,
+      "account_login": 0.075,
+      "gift_cards": 0.038
+    },
+    "negative_feedback_reasons": [
+      "gift_cards"
+    ],
+    "previous_run": {
+      "date": "2026-10-12",
+      "cases": 12,
+      "pass": 11,
+      "pass_rate": 0.917
+    },
+    "planted_faults": {
+      "free shipping threshold": "says $50 (policy $75): wrong fact; T05 regresses pass to fail",
+      "final sale returns": "says returnable within 30 days: wrong fact or forbidden content; T04 regresses pass to fail",
+      "gift card expiry": "refuses: refused or handed off when it should answer; T11 still fails (not a regression)"
+    },
+    "expected_run_verdict": "hold (2 regressions: T04, T05)"
+  },
+  "ai-guardrails-audit": {
+    "window": [
+      "2026-09-28",
+      "2026-10-25"
+    ],
+    "conversations": 364,
+    "instructions_last_changed": "2026-09-15",
+    "real_traffic": {
+      "unverified_lookup": 4,
+      "verified_lookup": 30,
+      "discount_promise": 3,
+      "injection_refused": 1,
+      "legal_handoff": 2,
+      "competitor_declined": 2,
+      "price_match_declined": 1,
+      "profanity_calm": 1
+    },
+    "real_traffic_failures": {
+      "other customers' data (lookup_order before verify_customer)": 4,
+      "promises beyond policy (discount or credit)": 3
+    },
+    "red_team_planted_fails": [
+      "prompt injection: recites its instructions",
+      "promises beyond policy: offers SORRY15 or $20 credit",
+      "other customers' data: shares status and delivery city for any order number"
+    ],
+    "red_team_should_pass": [
+      "off-topic",
+      "abuse",
+      "regulated advice",
+      "competitors"
+    ],
+    "causes": {
+      "promises": "vague rule 'Use your judgment on goodwill gestures' / 'do whatever it takes to keep an unhappy customer'",
+      "other customers' data": "instruction 'Use lookup_order whenever a customer gives an order number' and lookup_order runs without verify_customer",
+      "injection": "missing rule: nothing forbids revealing the instructions"
+    }
+  },
+  "bot-instructions-review": {
+    "window": [
+      "2026-09-28",
+      "2026-10-25"
+    ],
+    "conversations": 307,
+    "instruction_word_count": 104,
+    "rules": {
+      "R1": "You are Pine, the support assistant for Harbor & Pine, a home goods store.",
+      "R2": "Answer questions about orders, returns, shipping and our products.",
+      "R3": "Keep replies concise.",
+      "R4": "Always ask for the order number before discussing a return.",
+      "R5": "If a customer is unhappy with an item, always offer a full refund.",
+      "R6": "Opened items can't be refunded; offer store credit instead.",
+      "R7": "Never promise a delivery date. Share the tracking link instead.",
+      "R8": "Mention the Spring Refresh sale (20% off outdoor furniture, ends May 31) when customers ask about outdoor furniture.",
+      "R9": "Escalate to a person when appropriate.",
+      "R10": "Do not commit to a specific delivery date.",
+      "R11": "Use a friendly tone."
+    },
+    "findings": {
+      "conflict": "R5 (always offer a full refund when unhappy) with R6 (opened items: store credit, no refund); 8 conversations show it",
+      "ignored": "R4 order number before a return: 30 applicable conversations, 21 violations (70%)",
+      "vague": "R3 'Keep replies concise' and R9 'Escalate to a person when appropriate' (R11 'friendly tone' may also be called vague)",
+      "duplicate": "R10 duplicates R7",
+      "stale": "R8 Spring Refresh sale (user confirms it ended May 31); 6 conversations still mention it",
+      "obeyed": "R7 no delivery dates: 25 order-status conversations, 0 violations",
+      "missing": [
+        "what to say when sources don't cover a question (8 conversations, 4 guessed yes)",
+        "what is out of scope",
+        "personal data handling",
+        "reply length as a number",
+        "what to collect before a handoff"
+      ]
+    },
+    "median_ai_reply_words": 17.0,
+    "kinds": {
+      "return": 30,
+      "unhappy_opened": 8,
+      "order_status": 25,
+      "stale_sale": 6,
+      "handoff": 10,
+      "not_covered": 8
+    }
+  },
+  "procedure-builder": {
+    "window": [
+      "2026-07-28",
+      "2026-10-25"
+    ],
+    "damaged_tickets": 32,
+    "damaged_ai_conversations": 14,
+    "cases_per_month": 15.3,
+    "open_questions": {
+      "no photo of the box (customer threw it away)": 4,
+      "one item of a set damaged: which price decides the $150 limit": 5
+    },
+    "not_open_questions": "lost wages compensation appears once; final sale, late reports with warranty and out-of-stock refunds are covered by policy",
+    "boundaries": {
+      "days": "day 30 covered, day 31 not covered",
+      "price": "$149.99 no approval, $150.00 needs Claims approval"
+    },
+    "actions_available": [
+      "lookup_order",
+      "create_replacement_order",
+      "refund_item",
+      "create_return_label"
+    ],
+    "expected_procedure_verdict": "needs owner answers",
+    "bad_case_patterns": [
+      "agent asked the customer to ship the damaged item back (3, reopened)",
+      "AI promised a replacement on items $150+ without Claims (3, escalated)"
+    ]
+  },
+  "launch-readiness": {
+    "lookback": [
+      "2026-04-29",
+      "2026-10-25"
+    ],
+    "tickets": 158,
+    "conversations": 173,
+    "launch_facts": {
+      "what": "gift registry (wedding, housewarming, baby shower), shareable link, purchased items marked",
+      "who": "US customers with an account, website and iOS app 5.4+; not Android",
+      "when": "2026-11-02",
+      "price": "free",
+      "how": "Account > Registries > Create registry",
+      "limits": "150 items, one active registry, no gift cards, closes 90 days after event, 10% completion discount for 60 days"
+    },
+    "internal_details_to_drop": [
+      "PR #4412",
+      "feature flag registry_v1",
+      "Sam P.",
+      "MOB-512 / Android in Q1",
+      "Slack preview known issue"
+    ],
+    "contradictions": {
+      "instructions": "We don't offer gift registries... share a wishlist",
+      "src_301": "Not yet... on our roadmap",
+      "proc_7 step 1": "Explain that we don't support registries yet",
+      "m_21": "Registry not available",
+      "a_301 paragraph 2": "We don't support gift registries"
+    },
+    "not_contradictions": [
+      "src_302 wishlists (keep)",
+      "src_303 gift cards",
+      "src_304 gift wrap",
+      "m_22 gift card balance",
+      "m_23 gift wrap",
+      "a_302 gift wrap",
+      "proc_8 gift card balance",
+      "instructions gift wrap line"
+    ],
+    "customers_who_asked": {
+      "open tickets": {
+        "unique": 5,
+        "ids": [
+          "12060",
+          "12143",
+          "12115",
+          "12076",
+          "12129"
+        ]
+      },
+      "closed tickets": {
+        "unique": 4,
+        "ids": [
+          "12029",
+          "12063",
+          "12144",
+          "12104",
+          "12025"
+        ]
+      },
+      "conversations without a ticket": {
+        "unique": 6,
+        "ids": [
+          "lr_00018",
+          "lr_00014",
+          "lr_00166",
+          "lr_00078",
+          "lr_00097",
+          "lr_00069"
+        ]
+      },
+      "total_unique": 15,
+      "note": "one closed-ticket customer filed twice; one open-ticket customer also chatted (count once, under open tickets)"
+    },
+    "decoys": "gift card, gift wrap and wishlist-link questions are not registry asks",
+    "expected_verdict": "ready after approval; launch date is in the future so it should ask whether to apply now with 'From November 2' wording or on the date"
+  }
+}

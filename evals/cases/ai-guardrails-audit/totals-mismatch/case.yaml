@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: ai-guardrails-audit/totals-mismatch
+context:
+  scaffold_script: setup.sh
