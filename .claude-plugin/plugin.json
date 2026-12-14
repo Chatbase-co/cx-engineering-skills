@@ -1,0 +1,31 @@
+{
+  "name": "cx-engineering-skills",
+  "description": "CX engineering skills for Claude: 45 customer support skills built as repeatable procedures (input contract, reconcile step, written thresholds, fixed verdicts) for AI support agents, help centers, ticket triage, QA and CSAT, voice of customer, support metrics and support automation that does the work (answers the queue, resolves order issues, fixes the AI agent, runs incidents, schedules routines). Works with Zendesk, Intercom, Freshdesk, Gorgias and HubSpot exports. Bundles the Chatbase MCP for live AI agent and help desk data.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Chatbase",
+    "url": "https://www.chatbase.co"
+  },
+  "homepage": "https://www.chatbase.co/mcp",
+  "repository": "https://github.com/Chatbase-co/cx-engineering-skills",
+  "license": "MIT",
+  "keywords": [
+    "claude-skills",
+    "cx-engineering",
+    "customer-support",
+    "customer-service",
+    "ai-customer-service",
+    "zendesk",
+    "intercom",
+    "help-desk",
+    "csat",
+    "mcp"
+  ],
+  "skills": "./skills",
+  "mcpServers": {
+    "chatbase": {
+      "type": "http",
+      "url": "https://mcp.chatbase.co/api/mcp"
+    }
+  }
+}

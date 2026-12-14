@@ -1,0 +1,15 @@
+{
+  "name": "chatbase-cx",
+  "description": "Chatbase CX engineering skills: 45 free Claude skills for customer support and CX teams.",
+  "owner": {
+    "name": "Chatbase",
+    "url": "https://www.chatbase.co"
+  },
+  "plugins": [
+    {
+      "name": "cx-engineering-skills",
+      "source": "./",
+      "description": "CX engineering skills for Claude: 45 customer support skills built as repeatable procedures (input contract, reconcile step, written thresholds, fixed verdicts) for AI support agents, help centers, ticket triage, QA and CSAT, voice of customer, support metrics and support automation that does the work (answers the queue, resolves order issues, fixes the AI agent, runs incidents, schedules routines). Works with Zendesk, Intercom, Freshdesk, Gorgias and HubSpot exports. Bundles the Chatbase MCP for live AI agent and help desk data."
+    }
+  ]
+}
