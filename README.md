@@ -1,8 +1,8 @@
-# CX Engineering Skills: 45 customer support skills for Claude, ChatGPT, Codex and Grok
+# CX Engineering Skills: 45 customer support skills for Claude Code, Codex and Grok Bot
 
 [![Customer support skills by Chatbase: connect the Chatbase MCP](assets/header.png)](https://www.chatbase.com/mcp?utm_source=github&utm_content=cx-engineering-skills)
 
-Connect the Chatbase MCP and your AI assistant reads your AI agent's conversations and your Chatbase Helpdesk tickets live, in Claude, ChatGPT, Codex, Grok or any tool that speaks MCP. Sign in with your Chatbase account; no API key.
+Connect the Chatbase MCP and your AI assistant reads your AI agent's conversations and your Chatbase Helpdesk tickets live, in Claude Code, Codex, Grok Bot or any tool that speaks MCP. Sign in with your Chatbase account; no API key.
 
 **[Connect Chatbase in one click →](https://www.chatbase.com/mcp?utm_source=github&utm_content=cx-engineering-skills)**
 
@@ -19,7 +19,7 @@ Skills that only analyse never change anything. Skills that act (send a reply, c
 | Claude (claude.ai or Desktop) | Settings → Connectors → Add custom connector → paste `https://mcp.chatbase.co/api/mcp` |
 | Claude Code | `claude mcp add --transport http chatbase https://mcp.chatbase.co/api/mcp` |
 | ChatGPT and Codex | Add the Chatbase plugin: [steps on chatbase.com/mcp](https://www.chatbase.com/mcp?utm_source=github&utm_content=cx-engineering-skills) |
-| Grok | Add the Chatbase app from the Grok directory: [steps on chatbase.com/mcp](https://www.chatbase.com/mcp?utm_source=github&utm_content=cx-engineering-skills) |
+| Grok Bot | Add the Chatbase app from the Grok Bot directory: [steps on chatbase.com/mcp](https://www.chatbase.com/mcp?utm_source=github&utm_content=cx-engineering-skills) |
 | Anything else that speaks MCP | Add the server `https://mcp.chatbase.co/api/mcp` |
 
 [Full setup guide →](https://www.chatbase.com/docs/developer-guides/mcp?utm_source=github&utm_content=cx-engineering-skills)
@@ -35,7 +35,7 @@ Skills that only analyse never change anything. Skills that act (send a reply, c
 
 - **Claude (claude.ai or Desktop):** zip a skill's folder and upload it in the Skills section of your settings.
 - **Codex:** copy the skill folders into `~/.agents/skills/` (or `.agents/skills/` in a repo).
-- **ChatGPT, Grok and other tools:** each skill is one Markdown file. Add a skill's `SKILL.md` to your project, or paste it in as instructions.
+- **Grok Bot, ChatGPT and other tools:** each skill is one Markdown file. Add a skill's `SKILL.md` to your project, or paste it in as instructions.
 
 Get the files with `git clone https://github.com/Chatbase-co/cx-engineering-skills`, or download everything: [all-cx-skills.zip](https://github.com/Chatbase-co/cx-engineering-skills/blob/main/all-cx-skills.zip).
 
@@ -55,7 +55,7 @@ Get the files with `git clone https://github.com/Chatbase-co/cx-engineering-skil
 | Support metrics and staffing | weekly-support-report, support-anomaly-detection, staffing-forecast, response-time-breakdown, cost-per-resolution |
 | Support automation | queue-clearer, order-issue-resolver, bot-fix-loop, incident-commander, support-ops-autopilot |
 
-Each skill is in `skills/<name>/SKILL.md`. The same files, numbered and grouped by area, are in the `Claude skills for …` folders.
+Each skill is in `skills/<name>/SKILL.md`. The same files, numbered and grouped by area, are in the `CX skills for …` folders.
 
 ---
 
@@ -63,7 +63,7 @@ Each skill is in `skills/<name>/SKILL.md`. The same files, numbered and grouped 
 
 **What is CX engineering?** Running customer support work as defined procedures: fixed inputs, checks that the data adds up, written rules and a fixed output, so the result does not depend on who (or which model run) did it.
 
-**Which AI tools do they work in?** Claude, Claude Code, ChatGPT, Codex, Grok and any tool that connects to MCP servers. The skills are plain Markdown and the Chatbase MCP is the same server everywhere.
+**Which AI tools do they work in?** Claude Code, Codex, Grok Bot, Claude, ChatGPT and any tool that connects to MCP servers. The skills are plain Markdown and the Chatbase MCP is the same server everywhere.
 
 **Do they work with Zendesk, Intercom, Freshdesk or Gorgias?** Yes. Every skill lists the fields it needs by meaning (ticket ID, created time, contact reason, first reply time) and maps your export's column names first, so any help desk export works.
 
@@ -81,7 +81,7 @@ Each skill is in `skills/<name>/SKILL.md`. The same files, numbered and grouped 
 
 ## Requirements
 
-- An AI assistant that connects to MCP servers: Claude (Pro, Max, Team or Enterprise), Claude Code, ChatGPT, Codex or Grok
+- An AI assistant that connects to MCP servers: Claude Code, Codex, Grok Bot, Claude or ChatGPT
 - The [Chatbase MCP](https://www.chatbase.com/mcp?utm_source=github&utm_content=cx-engineering-skills) for live AI agent and help desk data (skills also run on exports)
 
 ## More from Chatbase
