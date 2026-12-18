@@ -1,6 +1,6 @@
 {
   "name": "chatbase-cx",
-  "description": "Chatbase CX engineering skills: 45 free customer support skills for Claude Code, Codex and Grok Bot.",
+  "description": "Chatbase CX engineering skills: 54 free customer support and sales skills for Claude Code, Codex and Grok Bot.",
   "owner": {
     "name": "Chatbase",
     "url": "https://www.chatbase.co"
@@ -9,7 +9,7 @@
     {
       "name": "cx-engineering-skills",
       "source": "./",
-      "description": "CX engineering skills for Claude Code, Codex and Grok Bot: 45 customer support skills built as repeatable procedures (input contract, reconcile step, written thresholds, fixed verdicts) for AI support agents, help centers, ticket triage, QA and CSAT, voice of customer, support metrics and support automation that does the work (answers the queue, resolves order issues, fixes the AI agent, runs incidents, schedules routines). Works with Zendesk, Intercom, Freshdesk, Gorgias and HubSpot exports. Bundles the Chatbase MCP for live AI agent and help desk data."
+      "description": "CX engineering skills for Claude Code, Codex and Grok Bot: 54 customer support and sales skills built as repeatable procedures (input contract, reconcile step, written thresholds, fixed verdicts) for AI support agents, help centers, ticket triage, QA and CSAT, voice of customer, support metrics and support automation that does the work (answers the queue, resolves order issues, fixes the AI agent, runs incidents, schedules routines), and sales from website conversations (lead digest, buying and outside signals, follow-ups, call prep). Works with Zendesk, Intercom, Freshdesk, Gorgias and HubSpot exports. Bundles the Chatbase MCP for live AI agent and help desk data."
     }
   ]
 }

@@ -1,4 +1,4 @@
-# CX Engineering Skills: 45 customer support skills for Claude Code, Codex and Grok Bot
+# CX Engineering Skills: 54 customer support and sales skills for Claude Code, Codex and Grok Bot
 
 [![Customer support skills by Chatbase: connect the Chatbase MCP](assets/header.png)](https://www.chatbase.com/mcp?utm_source=github&utm_content=cx-engineering-skills)
 
@@ -6,7 +6,7 @@ Connect the Chatbase MCP and your AI assistant reads your AI agent's conversatio
 
 **[Connect Chatbase in one click →](https://www.chatbase.com/mcp?utm_source=github&utm_content=cx-engineering-skills)**
 
-These 45 skills turn that data into finished support work. They audit your AI customer service agent, find gaps in the help center, triage and route tickets, score QA and CSAT, pull product feedback out of conversations and report on the team. Five of them do the work itself: they answer the queue, fix order issues, fix the bot, run incidents and schedule routine checks. Each skill is a plain Markdown file with written rules, so it runs the same way every time and you can change any threshold by editing a number. They also run on Zendesk, Intercom, Freshdesk, Gorgias, HubSpot and Help Scout exports. Built by [Chatbase](https://www.chatbase.com?utm_source=github&utm_content=cx-engineering-skills).
+These 54 skills turn that data into finished work. They audit your AI customer service agent, find gaps in the help center, triage and route tickets, score QA and CSAT, pull product feedback out of conversations and report on the team. Five of them do the work itself: they answer the queue, fix order issues, fix the bot, run incidents and schedule routine checks. Nine more turn your website agent's conversations into sales: a morning lead digest, buying signals, outside signals on each company, follow-up drafts, call prep, handoffs, objection fixes, a pipeline report and setting the agent up to sell. Each skill is a plain Markdown file with written rules, so it runs the same way every time and you can change any threshold by editing a number. They also run on Zendesk, Intercom, Freshdesk, Gorgias, HubSpot and Help Scout exports. Built by [Chatbase](https://www.chatbase.com?utm_source=github&utm_content=cx-engineering-skills).
 
 Skills that only analyse never change anything. Skills that act (send a reply, change the bot, refund an order) show you every change first and wait for your yes.
 
@@ -41,11 +41,11 @@ Skills that only analyse never change anything. Skills that act (send a reply, c
 
 Get the files with `git clone https://github.com/Chatbase-co/cx-engineering-skills`, or download everything: [all-cx-skills.zip](https://github.com/Chatbase-co/cx-engineering-skills/blob/main/all-cx-skills.zip).
 
-**3. Ask:** "what's our real AI resolution rate", "which answers does the bot get wrong", "what couldn't customers find in the help center this month", "build a QA scorecard for our team", "clear the queue".
+**3. Ask:** "morning lead digest", "which visitors showed buying intent this week", "what's our real AI resolution rate", "which answers does the bot get wrong", "what couldn't customers find in the help center this month", "build a QA scorecard for our team", "clear the queue".
 
 ---
 
-## The 45 skills
+## The 54 skills
 
 | Area | Skills |
 |------|--------|
@@ -56,6 +56,7 @@ Get the files with `git clone https://github.com/Chatbase-co/cx-engineering-skil
 | Voice of customer | bug-cluster, feature-request-tracker, churn-signal-finder, sentiment-trend-analysis, product-feedback-report |
 | Support metrics and staffing | weekly-support-report, support-anomaly-detection, staffing-forecast, response-time-breakdown, cost-per-resolution |
 | Support automation | queue-clearer, order-issue-resolver, bot-fix-loop, incident-commander, support-ops-autopilot |
+| Sales | lead-digest, buying-signals, outside-signals, lead-follow-up, call-prep, hot-lead-handoff, objections, pipeline-report, sales-agent-setup |
 
 Each skill is in `skills/<name>/SKILL.md`. The same files, numbered and grouped by area, are in the `CX skills for …` folders.
 
@@ -77,7 +78,7 @@ Each skill is in `skills/<name>/SKILL.md`. The same files, numbered and grouped 
 
 **Can I change a threshold?** Yes, edit the number in the SKILL.md. The rule is in the file, versioned in git.
 
-**Are they free?** Yes, all 45, MIT licensed, no signup.
+**Are they free?** Yes, all 54, MIT licensed, no signup.
 
 ---
 
