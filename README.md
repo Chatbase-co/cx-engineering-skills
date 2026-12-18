@@ -1,6 +1,6 @@
 # CX Engineering Skills: 54 customer support and sales skills for Claude Code, Codex and Grok Bot
 
-[![Customer support skills by Chatbase: connect the Chatbase MCP](assets/header.png)](https://www.chatbase.com/mcp?utm_source=github&utm_content=cx-engineering-skills)
+[![Support and sales skills by Chatbase: connect the Chatbase MCP](assets/header.png)](https://www.chatbase.com/mcp?utm_source=github&utm_content=cx-engineering-skills)
 
 Connect the Chatbase MCP and your AI assistant reads your AI agent's conversations and your Chatbase Helpdesk tickets live, in Claude Code, Codex, Grok Bot or any tool that speaks MCP. Sign in with your Chatbase account; no API key.
 
