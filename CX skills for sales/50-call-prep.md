@@ -38,22 +38,21 @@ If a field is missing, ask. Do not estimate.
 2. Match, in this order, and record how: email (the work email appears in the form or the chat); domain (another person whose work email has the same company domain; free-mail domains such as gmail.com never match by domain); company name (the company named in the form or chat, spelled the same after case and punctuation). A conversation found only by the person's name is a possible match: list it, leave it out of the brief, and ask the user. If nothing matches, say so and list what was searched.
 3. Read in full up to 6 conversations: email matches first, then domain, then company name, newest first within each. List the others by ID and date. Colleagues from the same company appear in the brief with the name and role they gave, else by conversation ID.
 4. From the conversations, form and CRM, fill each section; every claim carries its conversation ID or CRM record, and anything nobody said is "not stated":
-   - who: name, role, company, work email, first contact date, conversations, colleagues;
+   - who they are: name, role, company, work email, first contact date, conversations, colleagues, then their situation: team size, current tool, timeline, budget, decision process;
    - what they need: one or two lines in their own framing;
-   - their situation: team size, current tool, timeline, budget, decision process;
    - what they asked: at most 5 bullets, most important first;
-   - objections: at most 3 concerns they raised (price, security, a missing feature, switching effort);
+   - their objections: at most 3 concerns they raised (price, security, a missing feature, switching effort);
    - what the agent promised: every commitment the agent made (a callback, a price, a discount, a feature, a date, a document);
-   - CRM history: owner, deal stage and amount, and the last 3 activities, or "no CRM connected";
+   - CRM history: owner, deal stage and amount, and the last 3 activities; with no CRM connected, leave this section out and say so in the data check;
    - questions to ask: 3 or 4, each filling a "not stated" above;
    - next step: the one thing to aim for at the end of the call.
 5. Check each promise against the agent's instructions, a public page read in this session, and the CRM: stands (a written source supports it); correct on call (a source contradicts it, with what is true); unverified (no source either way). A price or discount only the agent stated is unverified.
 6. Keep the brief to one page: 350 words or fewer, quotes under 20 words.
-7. Offer to save the brief as a doc through a docs connector (Google Docs, Notion or similar), titled "Call prep: <company>, <call date>". Save only on the user's yes, then read the doc back and give its link. Without a docs connector, the brief in the reply is the result.
+7. Offer to save the brief as a doc through a docs connector (Google Docs, Notion or similar), titled "Call prep: <prospect's name>". Save only on the user's yes, then read the doc back and give its link. Without a docs connector, the brief in the reply is the result.
 
 ## Output
 Start with a data check: the prospect as given, time zone, agent, each field and where it came from, search terms with hits, submissions read, conversations matched and read, CRM read or not, and whether the counts reconcile. Use verdict words exactly as listed, with nothing added to them.
-Then the brief under these fixed headings, in this order: Who, What they need, Their situation, What they asked, Objections, What the agent promised, CRM history, Questions to ask, Next step.
+Then the brief under these fixed headings, in this order: Who they are, What they need, What they asked, Their objections, What the agent promised, CRM history (only when a CRM is connected), Questions to ask, Next step.
 Table 1, conversations, sorted by matched by (email, domain, company name, possible match), then newest first: conversation ID | date | person | matched by | read in full (yes or no).
 Table 2, promises, in the order made: promise | conversation ID | what the written source says | verdict.
 Table 3, after saving: doc title | result (saved, failed or not saved) | link.
